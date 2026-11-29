@@ -1,0 +1,3261 @@
+INTENT: complications
+DOCUMENT TITLE: Brain and Mental Health Complications in Diabetes
+
+SECTION 13 — BRAIN AND MENTAL HEALTH COMPLICATIONS
+--------------------------------------------------
+
+Diabetes has significant effects on the brain and mental health, especially when blood sugar remains poorly controlled over long periods. Chronic hyperglycemia, repeated hypoglycemia, and glucose variability damage brain structure and function, leading to cognitive decline and increased risk of neuropsychiatric disorders. These complications often develop silently and are commonly misattributed to aging, stress, or unrelated mental health conditions.
+
+--------------------------------------------------
+HOW DIABETES AFFECTS THE BRAIN
+--------------------------------------------------
+
+Diabetes impacts the brain through several mechanisms:
+
+• Chronic high blood sugar damages cerebral blood vessels  
+• Insulin resistance occurs within brain tissue  
+• Recurrent hypoglycemia deprives neurons of glucose  
+• Inflammation and oxidative stress injure brain cells  
+• White matter changes impair neural connectivity  
+
+--------------------------------------------------
+MEMORY PROBLEMS
+--------------------------------------------------
+
+What happens:
+• Difficulty remembering recent events or information  
+• Reduced attention and concentration  
+• Slower thinking and problem-solving  
+
+Why it occurs:
+• Impaired glucose utilization by neurons  
+• Microvascular ischemia in brain tissue  
+• Repeated hypoglycemic episodes causing neuronal stress  
+
+Clinical presentation:
+• Forgetfulness beyond normal aging  
+• Difficulty multitasking  
+• Increased mental fatigue  
+
+--------------------------------------------------
+INCREASED DEMENTIA RISK
+--------------------------------------------------
+
+Key facts:
+• Diabetes significantly increases the risk of both Alzheimer’s disease and vascular dementia  
+• Risk rises with duration of diabetes and poor glycemic control  
+
+Mechanisms:
+• Accelerated atherosclerosis in cerebral vessels  
+• Chronic inflammation and amyloid accumulation  
+• Brain insulin signaling dysfunction  
+
+--------------------------------------------------
+MENTAL HEALTH ASSOCIATIONS
+--------------------------------------------------
+
+• Depression is more common in people with diabetes  
+• Anxiety related to glucose fluctuations  
+• Diabetes-related cognitive impairment may worsen self-care ability  
+
+--------------------------------------------------
+WHY THESE COMPLICATIONS ARE IMPORTANT
+--------------------------------------------------
+
+• Cognitive decline affects medication adherence  
+• Symptoms are often dismissed as “normal aging”  
+• Increased risk of severe hypoglycemia due to impaired judgment  
+• Long-term impact on independence and quality of life  
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “I feel mentally slow or foggy”  
+• “My memory isn’t as sharp as before”  
+• “I forget things more often now”  
+
+--------------------------------------------------
+CHATBOT SAFETY & CLINICAL LOGIC
+--------------------------------------------------
+
+• Avoid dismissing cognitive complaints  
+• Screen for glucose variability and hypoglycemia  
+• Encourage medical evaluation for persistent symptoms  
+• Flag elderly patients for higher risk  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Diabetes affects brain function through vascular damage, insulin resistance, and metabolic stress, leading to memory problems and a higher risk of dementia. These complications often progress silently and require early recognition, optimal glucose control, and appropriate cognitive screening.
+
+
+INTENT: complications
+DOCUMENT TITLE: Mental Health Complications in Diabetes
+
+SECTION 13 — MENTAL HEALTH COMPLICATIONS
+--------------------------------------------------
+
+Mental health complications are highly prevalent in people with diabetes and significantly influence disease outcomes, self-care behaviors, and quality of life. The constant demands of glucose monitoring, medication adherence, dietary control, and fear of complications create a substantial psychological burden. In addition, biological effects of blood sugar fluctuations directly impact brain chemistry and stress-response systems.
+
+--------------------------------------------------
+HOW DIABETES AFFECTS MENTAL HEALTH
+--------------------------------------------------
+
+Diabetes contributes to mental health conditions through both biological and psychosocial pathways:
+
+• Chronic hyperglycemia and hypoglycemia affect neurotransmitter balance  
+• Inflammation alters brain stress and mood regulation circuits  
+• Fear of complications increases chronic stress  
+• Daily disease management leads to emotional exhaustion  
+• Social stigma and lifestyle restrictions worsen psychological burden  
+
+--------------------------------------------------
+DEPRESSION
+--------------------------------------------------
+
+What it is:
+• Persistent low mood, loss of interest, and reduced motivation  
+
+Why it is common in diabetes:
+• Biochemical changes from glucose dysregulation  
+• Fatigue and physical symptoms of diabetes  
+• Feeling overwhelmed by lifelong disease management  
+
+Symptoms:
+• Persistent sadness or emptiness  
+• Loss of interest in daily activities  
+• Low energy and fatigue  
+• Sleep and appetite changes  
+• Poor adherence to diabetes care  
+
+Clinical importance:
+• Depression worsens glycemic control  
+• Increases risk of complications  
+• Reduces self-care behaviors  
+
+--------------------------------------------------
+ANXIETY
+--------------------------------------------------
+
+What it is:
+• Excessive worry, fear, or nervousness  
+
+Diabetes-related triggers:
+• Fear of hypoglycemia episodes  
+• Anxiety about long-term complications  
+• Uncertainty around blood sugar fluctuations  
+
+Symptoms:
+• Restlessness and irritability  
+• Palpitations and sweating  
+• Difficulty concentrating  
+• Sleep disturbances  
+
+Clinical importance:
+• Anxiety may mimic hypoglycemia symptoms  
+• Leads to over-monitoring or avoidance behaviors  
+
+--------------------------------------------------
+DIABETES DISTRESS
+--------------------------------------------------
+
+What it is:
+• Emotional burnout specifically related to living with diabetes  
+• Not a psychiatric disorder, but a disease-specific emotional state  
+
+Key features:
+• Feeling overwhelmed by daily diabetes tasks  
+• Frustration with glucose control despite effort  
+• Guilt or self-blame over “bad readings”  
+• Treatment fatigue and avoidance  
+
+Why it matters:
+• Strong predictor of poor glycemic control  
+• Increases risk of missed medications and appointments  
+• Often mistaken for depression but requires different support  
+
+--------------------------------------------------
+WHY MENTAL HEALTH COMPLICATIONS ARE IMPORTANT
+--------------------------------------------------
+
+• Directly affect glucose control and complication risk  
+• Frequently underdiagnosed  
+• Patients may present with physical symptoms only  
+• Mental health support improves diabetes outcomes  
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “I feel exhausted managing my diabetes”  
+• “I worry constantly about my sugar levels”  
+• “I feel hopeless about controlling my diabetes”  
+
+--------------------------------------------------
+CHATBOT SAFETY & CLINICAL LOGIC
+--------------------------------------------------
+
+• Normalize emotional responses to diabetes  
+• Avoid minimizing psychological symptoms  
+• Encourage professional mental health support  
+• Screen for distress when control is poor  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Depression, anxiety, and diabetes distress are common mental health complications in diabetes, driven by both biological glucose effects and the psychological burden of chronic disease management. Early recognition and appropriate emotional support are essential for improving both mental well-being and glycemic outcomes.
+
+
+INTENT: complications
+DOCUMENT TITLE: Complications in Children and Adolescents with Diabetes
+
+SECTION 14 — COMPLICATIONS IN CHILDREN AND ADOLESCENTS
+------------------------------------------------------
+
+Diabetes in children and adolescents presents unique challenges because the disease interferes with normal growth, development, hormonal regulation, and brain maturation. Poor glycemic control during these critical developmental years can lead to both short-term and long-term complications, some of which may have lifelong consequences. Children are also more vulnerable to the effects of glucose fluctuations, especially recurrent hypoglycemia.
+
+------------------------------------------------------
+DELAYED GROWTH
+------------------------------------------------------
+
+What happens:
+• Slower height gain compared to peers  
+• Failure to reach expected growth milestones  
+
+Why it occurs:
+• Chronic insulin deficiency reduces anabolic (growth-promoting) processes  
+• Poor glucose utilization deprives tissues of energy  
+• Associated nutritional deficiencies due to dietary restrictions or poor appetite  
+
+Clinical features:
+• Height below age-related percentiles  
+• Delayed weight gain  
+• Reduced muscle mass  
+
+Clinical importance:
+• May indicate poor long-term glycemic control  
+• Often reversible with improved insulin management  
+
+------------------------------------------------------
+PUBERTY DELAYS
+------------------------------------------------------
+
+What happens:
+• Delayed onset of puberty  
+• Slower progression through pubertal stages  
+
+Mechanism:
+• Insulin is required for normal gonadotropin and sex hormone activity  
+• Chronic hyperglycemia disrupts hypothalamic-pituitary-gonadal axis  
+• Energy imbalance delays hormonal maturation  
+
+Clinical signs:
+• Delayed breast development in girls  
+• Delayed testicular enlargement in boys  
+• Delayed growth spurt  
+
+Why it matters:
+• Affects physical development and self-esteem  
+• May cause long-term reproductive consequences if untreated  
+
+------------------------------------------------------
+LEARNING DIFFICULTIES (ASSOCIATED WITH FREQUENT HYPOGLYCEMIA)
+------------------------------------------------------
+
+What happens:
+• Difficulty concentrating in school  
+• Reduced attention span  
+• Memory impairment  
+
+Why it occurs:
+• Recurrent hypoglycemia deprives the developing brain of glucose  
+• Neuronal injury from severe or prolonged low blood sugar  
+• Nighttime hypoglycemia disrupting sleep  
+
+Clinical presentation:
+• Decline in academic performance  
+• Behavioral changes or irritability  
+• Increased school absenteeism  
+
+Clinical importance:
+• Learning difficulties may be subtle and progressive  
+• Often misattributed to behavioral or learning disorders  
+
+------------------------------------------------------
+EARLY ONSET COMPLICATIONS DUE TO POOR CONTROL
+------------------------------------------------------
+
+What happens:
+• Early development of microvascular complications  
+• Onset of neuropathy, nephropathy, or retinopathy at a younger age  
+
+Why it occurs:
+• Long lifetime exposure to hyperglycemia  
+• Poor adherence during adolescence  
+• Hormonal changes increasing insulin resistance  
+
+Possible early complications:
+• Early neuropathic symptoms (tingling, numbness)  
+• Microalbuminuria in adolescence  
+• Early retinal changes  
+
+------------------------------------------------------
+PSYCHOSOCIAL IMPACT
+------------------------------------------------------
+
+• Increased emotional stress and diabetes distress  
+• Risk of treatment non-adherence during adolescence  
+• Higher risk of depression and anxiety  
+
+------------------------------------------------------
+CHATBOT SAFETY & CLINICAL LOGIC
+------------------------------------------------------
+
+• Treat pediatric symptoms as higher-risk  
+• Escalate recurrent hypoglycemia reports  
+• Encourage parental involvement  
+• Recommend regular growth and development monitoring  
+
+------------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+------------------------------------------------------
+
+Children and adolescents with diabetes are at risk for delayed growth, delayed puberty, learning difficulties due to frequent hypoglycemia, and early-onset diabetes complications if glycemic control is poor. Early detection, careful glucose management, and psychosocial support are essential to protect both physical development and long-term health outcomes.
+
+
+INTENT: complications
+DOCUMENT TITLE: Diabetes-Related Complications During Pregnancy
+
+SECTION 15 — COMPLICATIONS DURING PREGNANCY
+------------------------------------------
+
+Diabetes during pregnancy—whether pre-existing diabetes (Type 1 or Type 2) or gestational diabetes—poses significant risks to both the mother and the developing fetus. Pregnancy is a state of increased insulin resistance, and uncontrolled blood glucose during this period can rapidly translate into serious obstetric and neonatal complications. Many of these complications develop silently and may only be detected through screening or adverse outcomes, making early recognition and tight glucose control critical.
+
+------------------------------------------
+MISSCARRIAGE
+------------------------------------------
+
+What happens:
+• Increased risk of early pregnancy loss  
+
+Why it occurs:
+• High blood glucose in early pregnancy disrupts embryonic development  
+• Poor placental formation due to hyperglycemia-induced vascular damage  
+
+Key points:
+• Risk is highest when diabetes is poorly controlled before conception  
+• Often occurs before diabetes is formally diagnosed  
+
+Clinical importance:
+• Emphasizes need for preconception glucose control  
+
+------------------------------------------
+BIRTH DEFECTS (CONGENITAL ANOMALIES)
+------------------------------------------
+
+What happens:
+• Structural abnormalities in the baby  
+
+Commonly affected systems:
+• Heart  
+• Neural tube (brain and spine)  
+• Kidneys and urinary tract  
+
+Mechanism:
+• Hyperglycemia during organ formation (first trimester)  
+• Oxidative stress and metabolic toxicity to developing tissues  
+
+Key points:
+• Risk increases with higher HbA1c levels  
+• Mostly associated with pre-existing diabetes, not well-controlled GDM  
+
+------------------------------------------
+LARGE BABIES (MACROSOMIA)
+------------------------------------------
+
+What happens:
+• Baby grows excessively large for gestational age  
+
+Mechanism:
+• Maternal hyperglycemia → fetal hyperglycemia  
+• Fetal pancreas produces excess insulin  
+• Insulin acts as a growth hormone in the fetus  
+
+Consequences:
+• Difficult vaginal delivery  
+• Shoulder dystocia  
+• Increased likelihood of cesarean section  
+
+------------------------------------------
+PRE-ECLAMPSIA
+------------------------------------------
+
+What it is:
+• Pregnancy-related hypertension with organ involvement  
+
+Symptoms may include:
+• High blood pressure  
+• Swelling of face and hands  
+• Protein in urine  
+
+Why diabetes increases risk:
+• Endothelial dysfunction  
+• Placental vascular abnormalities  
+• Chronic inflammation  
+
+Why it is dangerous:
+• Risk of seizures (eclampsia)  
+• Premature delivery  
+• Maternal and fetal mortality  
+
+------------------------------------------
+NEONATAL HYPOGLYCEMIA
+------------------------------------------
+
+What happens:
+• Low blood sugar in the newborn after birth  
+
+Mechanism:
+• Baby produces excess insulin in utero  
+• After birth, maternal glucose supply stops suddenly  
+• Insulin levels remain high → hypoglycemia  
+
+Symptoms in newborn:
+• Jitteriness  
+• Poor feeding  
+• Lethargy  
+• Seizures (severe cases)  
+
+Clinical importance:
+• Requires immediate monitoring and treatment  
+• Can cause brain injury if untreated  
+
+------------------------------------------
+ADDITIONAL MATERNAL RISKS
+------------------------------------------
+
+• Increased infections (urinary, vaginal)  
+• Worsening of existing diabetic complications  
+• Higher risk of operative delivery  
+
+------------------------------------------
+CHATBOT SAFETY & ESCALATION LOGIC
+------------------------------------------
+
+• Treat pregnancy as an automatic high-risk modifier  
+• Avoid reassurance language  
+• Recommend glucose screening for any pregnancy with fatigue or infections  
+• Escalate symptoms such as vomiting, vision changes, or swelling  
+
+------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+------------------------------------------
+
+During pregnancy, diabetes significantly increases the risk of miscarriage, birth defects, fetal overgrowth, pre-eclampsia, and neonatal hypoglycemia. These complications arise from maternal hyperglycemia and insulin resistance and can affect both short-term and long-term outcomes for mother and child. Strict glucose control, early screening, and close medical supervision are essential to reduce these risks.
+
+
+INTENT: complications
+DOCUMENT TITLE: Prevention of Diabetes Complications
+
+SECTION 16 — HOW TO PREVENT DIABETES COMPLICATIONS
+-------------------------------------------------
+
+Diabetes complications are not inevitable. Most acute and chronic complications can be prevented, delayed, or significantly reduced with consistent metabolic control, early detection, and lifestyle management. Prevention focuses on controlling not only blood sugar, but also other metabolic and vascular risk factors that contribute to long-term organ damage.
+
+The core principle:
+→ Better control today = fewer complications tomorrow
+
+-------------------------------------------------
+1. MAINTAIN TARGET BLOOD SUGAR LEVELS
+-------------------------------------------------
+
+Why it matters:
+• Chronic high glucose directly damages blood vessels and nerves  
+• Large glucose fluctuations increase oxidative stress and inflammation  
+
+Key actions:
+• Monitor blood glucose regularly (SMBG or CGM)  
+• Follow individualized glucose targets (fasting, post-meal)  
+• Avoid frequent highs and lows  
+
+Impact:
+• Reduces risk of eye, kidney, nerve, and heart complications  
+• Prevents acute emergencies like DKA and hypoglycemia  
+
+-------------------------------------------------
+2. REGULAR HbA1c TESTING
+-------------------------------------------------
+
+What HbA1c shows:
+• Average blood glucose over the past 2–3 months  
+
+Why it is critical:
+• Detects poor control even when daily readings seem normal  
+• Strongly predicts risk of long-term complications  
+
+Recommended frequency:
+• Every 3 months if control is suboptimal  
+• Every 6 months if stable and well-controlled  
+
+Prevention benefit:
+• Lower HbA1c = lower risk of retinopathy, nephropathy, neuropathy  
+
+-------------------------------------------------
+3. BLOOD PRESSURE CONTROL
+-------------------------------------------------
+
+Why it matters in diabetes:
+• High blood pressure accelerates kidney and heart damage  
+• Combined diabetes + hypertension greatly increases stroke risk  
+
+Key targets:
+• Maintain BP within recommended range (individualized)  
+
+Prevention impact:
+• Protects kidneys  
+• Reduces risk of heart attack, stroke, and vision loss  
+
+-------------------------------------------------
+4. CHOLESTEROL AND LIPID CONTROL
+-------------------------------------------------
+
+Why cholesterol control is essential:
+• Diabetes accelerates atherosclerosis  
+• Even normal cholesterol can be risky in diabetes  
+
+Key actions:
+• Monitor lipid profile regularly  
+• Follow dietary fat recommendations  
+• Use statins if prescribed  
+
+Benefits:
+• Reduces coronary artery disease  
+• Prevents stroke and peripheral artery disease  
+
+-------------------------------------------------
+5. HEALTHY DIET
+-------------------------------------------------
+
+Dietary goals:
+• Maintain stable blood glucose  
+• Reduce insulin resistance  
+• Support cardiovascular health  
+
+Core principles:
+• Balanced meals with controlled carbohydrates  
+• High fiber intake  
+• Limited refined sugars and processed foods  
+• Adequate protein and healthy fats  
+
+Prevention impact:
+• Improves glucose control  
+• Reduces weight-related risk  
+• Lowers cardiovascular complications  
+
+-------------------------------------------------
+6. REGULAR PHYSICAL ACTIVITY
+-------------------------------------------------
+
+Why exercise is protective:
+• Improves insulin sensitivity  
+• Helps control weight and blood pressure  
+• Improves lipid profile  
+
+Recommended approach:
+• Regular moderate activity  
+• Strength and aerobic exercises  
+• Adjust medications or meals to avoid hypoglycemia  
+
+Benefits:
+• Delays progression of Type 2 diabetes  
+• Reduces heart disease risk  
+• Improves mental health  
+
+-------------------------------------------------
+7. MEDICATION ADHERENCE
+-------------------------------------------------
+
+Why adherence is critical:
+• Skipping or incorrect dosing leads to glucose instability  
+• Poor adherence accelerates complications  
+
+Key points:
+• Take medicines exactly as prescribed  
+• Do not stop medications without medical advice  
+• Report side effects early  
+
+Prevention impact:
+• Maintains consistent glucose control  
+• Prevents acute and chronic complications  
+
+-------------------------------------------------
+8. REGULAR SCREENING & CHECKUPS
+-------------------------------------------------
+
+Eye examinations:
+• Detect retinopathy before vision loss  
+
+Kidney tests:
+• Urine albumin and creatinine monitoring  
+
+Foot examinations:
+• Early detection of neuropathy and ulcers  
+
+Dental and skin checks:
+• Prevent infections  
+
+Why screening matters:
+• Many complications are silent in early stages  
+• Early treatment can stop progression  
+
+-------------------------------------------------
+CHATBOT PREVENTION EDUCATION LOGIC
+-------------------------------------------------
+
+The chatbot should:
+• Reinforce that complications are preventable  
+• Emphasize consistency over perfection  
+• Encourage routine testing and follow-up  
+• Avoid blame-based language  
+
+Example safe phrasing:
+“Good glucose control and regular checkups can greatly reduce the risk of complications.”
+
+-------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+-------------------------------------------------
+
+Preventing diabetes complications requires a comprehensive approach that includes maintaining target blood sugar levels, regular HbA1c monitoring, controlling blood pressure and cholesterol, following a healthy diet, staying physically active, adhering to medications, and undergoing routine eye, kidney, and foot screenings. Early and sustained prevention strategies significantly reduce long-term organ damage and improve quality of life.
+
+INTENT: complications
+DOCUMENT TITLE: When to Seek Immediate Medical Help for Diabetes
+
+SECTION 17 — WHEN TO SEEK IMMEDIATE MEDICAL HELP
+-------------------------------------------------
+
+Diabetes can cause both acute emergencies and rapid deterioration of chronic complications. Recognizing early warning signs and seeking timely medical care is critical to prevent life-threatening outcomes, permanent organ damage, or death. Patients, caregivers, and family members must understand which symptoms require urgent attention.
+
+-------------------------------------------------
+1. SEVERE HYPOGLYCEMIA
+-------------------------------------------------
+
+Definition:
+• Extremely low blood sugar (usually <40 mg/dL or 2.2 mmol/L)  
+• Patient may be unconscious or unable to swallow  
+
+Symptoms:
+• Confusion, slurred speech, agitation  
+• Seizures or loss of consciousness  
+• Severe dizziness or fainting  
+
+Why urgent:
+• Brain function is compromised  
+• Risk of coma or death if not treated immediately  
+
+Action:
+• Administer glucagon if available  
+• Call emergency services immediately  
+
+-------------------------------------------------
+2. VOMITING WITH HIGH BLOOD SUGAR
+-------------------------------------------------
+
+Possible causes:
+• Diabetic Ketoacidosis (DKA)  
+• Hyperosmolar Hyperglycemic State (HHS)  
+
+Symptoms to watch:
+• Persistent vomiting  
+• Abdominal pain  
+• Fruity breath (DKA)  
+• Rapid breathing (Kussmaul)  
+• Extreme thirst and urination  
+
+Why urgent:
+• Risk of severe dehydration  
+• Electrolyte imbalance  
+• Acid-base disturbances  
+
+Action:
+• Immediate medical evaluation and hospitalization  
+
+-------------------------------------------------
+3. CONFUSION OR ALTERED MENTAL STATUS
+-------------------------------------------------
+
+Causes:
+• Severe hypoglycemia  
+• DKA or HHS  
+• Stroke or cardiac event in diabetes  
+
+Why urgent:
+• Indicates critical metabolic or neurological disturbance  
+
+Action:
+• Check blood glucose if possible  
+• Call emergency services immediately  
+
+-------------------------------------------------
+4. BREATHLESSNESS OR CHEST PAIN
+-------------------------------------------------
+
+Possible causes:
+• Silent myocardial infarction (heart attack)  
+• Heart failure or cardiovascular complication  
+
+Why urgent:
+• Diabetic patients often do not experience typical chest pain  
+• Delayed response increases mortality  
+
+Action:
+• Treat as cardiac emergency  
+• Call emergency services without delay  
+
+-------------------------------------------------
+5. SUDDEN VISION LOSS
+-------------------------------------------------
+
+Possible causes:
+• Proliferative diabetic retinopathy bleeding  
+• Retinal detachment  
+• Acute glaucoma  
+
+Why urgent:
+• Permanent vision loss possible if untreated  
+• Immediate ophthalmology consultation required  
+
+-------------------------------------------------
+6. FOOT WOUNDS WITH SIGNS OF INFECTION
+-------------------------------------------------
+
+Warning signs:
+• Redness, warmth, or swelling  
+• Pus or foul-smelling discharge  
+• Blackened tissue (gangrene)  
+• Fever or systemic illness  
+
+Why urgent:
+• High risk of amputation or systemic infection  
+• Diabetic neuropathy may mask pain, delaying detection  
+
+Action:
+• Seek urgent medical care or podiatry referral  
+• Do not attempt home remedies or delay treatment  
+
+-------------------------------------------------
+CHATBOT ESCALATION LOGIC
+-------------------------------------------------
+
+• Any symptom from the above list triggers high-priority emergency guidance  
+• Avoid reassuring language  
+• Use clear urgent phrasing:  
+  “These symptoms are serious. Please seek immediate medical care or call emergency services.”  
+• Ask about caregiver availability if patient is unable to act  
+
+-------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+-------------------------------------------------
+
+Diabetes emergencies include severe hypoglycemia, hyperglycemic crises (DKA/HHS), altered mental status, cardiac symptoms, acute vision changes, and infected foot wounds. Prompt recognition and immediate medical attention are essential to prevent irreversible complications, hospitalization, or death. The chatbot must prioritize urgency and direct patients to seek help without delay.
+
+INTENT: complications
+DOCUMENT TITLE: Key Patient Takeaway on Diabetes Complications
+
+SECTION 18 — KEY PATIENT TAKEAWAY
+-------------------------------------------------
+
+Diabetes complications, while serious, are not inevitable. Most acute and chronic complications develop slowly over months to years and are strongly influenced by blood glucose control, lifestyle habits, and timely medical care. Patients who maintain consistent glucose monitoring, adhere to prescribed medications, manage blood pressure and cholesterol, and participate in regular screening for eyes, kidneys, nerves, and feet can significantly reduce their risk of complications.
+
+Key principles for patients:
+
+1. **Consistent Blood Sugar Control:** Maintaining glucose within target ranges reduces damage to blood vessels, nerves, and organs.  
+2. **Regular Screening & Checkups:** Early detection of retinopathy, nephropathy, neuropathy, and cardiovascular issues allows timely intervention before irreversible damage.  
+3. **Healthy Lifestyle:** Balanced diet, regular physical activity, and avoidance of harmful habits (smoking, excessive alcohol) support metabolic and cardiovascular health.  
+4. **Medication Adherence:** Taking insulin or oral diabetes medications as prescribed prevents extreme highs and lows that trigger complications.  
+5. **Patient Education:** Understanding warning signs, emergency symptoms, and self-care strategies empowers patients to act promptly and prevent severe outcomes.  
+
+Takeaway Message for Chatbot Use:
+
+• Emphasize that complications can largely be prevented or delayed.  
+• Encourage proactive self-care and regular monitoring.  
+• Reinforce that early action and education are powerful tools to maintain health and quality of life.  
+
+Example Safe Chatbot Phrasing:
+
+“While diabetes can lead to complications, proper control, regular checkups, and healthy habits can prevent or delay most problems. Staying informed and proactive is key to long-term health.”
+
+
+
+INTENT: complications
+DOCUMENT TITLE: Understanding Diabetes Complications — Core Knowledge for Chatbot
+
+1. WHAT ARE DIABETES COMPLICATIONS?
+
+Diabetes complications are a group of long-term health problems that arise when blood glucose levels remain persistently high over extended periods of time, or when blood sugar fluctuates widely between high and low states. These complications are not sudden events; they develop gradually due to continuous metabolic stress placed on the body’s tissues. In most cases, the damage accumulates silently over months or years before noticeable symptoms appear, which is why many patients remain unaware until complications are already advanced.
+
+The fundamental cause of diabetes complications is chronic hyperglycemia and glycemic variability. Excess glucose in the bloodstream alters normal cellular metabolism, leading to chemical changes such as protein glycation, oxidative stress, inflammation, and endothelial dysfunction. These processes progressively impair normal tissue structure and function.
+
+Prolonged high blood sugar causes damage in the following critical systems:
+
+• Blood vessels: Persistent hyperglycemia damages both large (macrovascular) and small (microvascular) blood vessels. Small vessel damage affects organs like the eyes, kidneys, and nerves, while large vessel damage increases the risk of heart attacks, strokes, and peripheral artery disease.
+
+• Nerves: Elevated glucose injures nerve fibers directly and also disrupts the small blood vessels that supply nerves. This leads to diabetic neuropathy, which can cause numbness, tingling, burning pain, loss of sensation, and autonomic dysfunction affecting digestion, heart rate, and blood pressure.
+
+• Organs (eyes, kidneys, heart, brain):  
+  - Eyes: Damage to retinal blood vessels leads to diabetic retinopathy, vision loss, and blindness.  
+  - Kidneys: Glomerular damage results in diabetic nephropathy, protein leakage in urine, and eventual kidney failure.  
+  - Heart: Accelerated atherosclerosis increases the risk of coronary artery disease, heart failure, and sudden cardiac death.  
+  - Brain: Increased risk of stroke, vascular dementia, and cognitive decline.
+
+• Immune system: High glucose impairs white blood cell function and circulation, reducing the body’s ability to fight infections. This results in recurrent infections, slow wound healing, and increased risk of severe infections, especially in the skin, urinary tract, and feet.
+
+An important characteristic of diabetes complications is that they often progress silently. Patients may feel relatively well while irreversible damage continues internally. Symptoms typically appear only after significant injury has already occurred, making early detection and prevention essential.
+
+Good blood sugar control plays a central role in preventing complications. Maintaining glucose levels within target ranges reduces vascular injury, nerve damage, and organ dysfunction. Even when perfect control is not achieved, partial improvement can significantly delay the onset, slow progression, and reduce the severity of complications. Therefore, diabetes complications are not inevitable outcomes; they are largely preventable or modifiable with timely diagnosis, consistent monitoring, and appropriate management.
+
+CHATBOT GUIDING PRINCIPLE:
+Diabetes complications should be framed as long-term consequences of uncontrolled or unstable blood sugar, emphasizing that early action, monitoring, and treatment can meaningfully reduce risk without causing unnecessary fear or fatalism.
+
+INTENT: complications
+DOCUMENT TITLE: Why Diabetes Complications Occur — Pathophysiological Explanation for Chatbot
+
+2. WHY DO COMPLICATIONS OCCUR IN DIABETES?
+
+Diabetes complications occur as a direct consequence of prolonged metabolic imbalance caused by chronic hyperglycemia, insulin deficiency, insulin resistance, or a combination of these factors. When blood glucose levels remain elevated for long periods, or fluctuate excessively, the body’s normal biological systems are exposed to continuous stress that progressively damages tissues and organs.
+
+The primary mechanisms responsible for diabetes complications include the following interconnected processes:
+
+1. High blood glucose damages blood vessels and nerves  
+Persistently elevated glucose levels cause chemical changes in blood vessel walls and nerve cells. Glucose binds to proteins and lipids in a process called non-enzymatic glycation, forming advanced glycation end products (AGEs). These compounds stiffen blood vessels, thicken basement membranes, and disrupt normal vascular function. In nerves, excess glucose interferes with normal nerve signaling and damages the protective myelin sheath, leading to sensory loss, pain, and autonomic dysfunction.
+
+2. Insulin deficiency or resistance prevents glucose from entering cells  
+Insulin is required for glucose to move from the bloodstream into cells where it can be used for energy. In diabetes, either insulin is absent (Type 1) or cells do not respond properly to insulin (Type 2). As a result, glucose remains trapped in the bloodstream while cells experience an energy deficit. This paradoxical state of “cellular starvation in the presence of excess glucose” forces cells to rely on alternative metabolic pathways that generate toxic byproducts, accelerating tissue damage.
+
+3. Inflammation and oxidative stress increase inside the body  
+Chronic hyperglycemia activates inflammatory pathways and increases the production of reactive oxygen species (free radicals). Oxidative stress damages DNA, proteins, and cell membranes, while inflammation further injures blood vessels and surrounding tissues. Together, these processes amplify vascular injury, nerve damage, and organ dysfunction, creating a self-perpetuating cycle of damage.
+
+4. Poor circulation reduces oxygen and nutrient supply to tissues  
+Damage to blood vessels leads to narrowed, stiffened, or blocked arteries and capillaries. This impaired circulation reduces the delivery of oxygen and essential nutrients to tissues, particularly in the extremities, kidneys, eyes, and heart. Poor blood flow also slows the removal of metabolic waste products, further impairing tissue repair and regeneration.
+
+Over time, the combined effects of these mechanisms lead to the following outcomes:
+
+• Nerve damage: Progressive injury to sensory, motor, and autonomic nerves results in numbness, pain, weakness, digestive problems, blood pressure instability, and sexual dysfunction.
+
+• Reduced blood flow: Vascular damage causes poor circulation, delayed wound healing, increased risk of infections, foot ulcers, and limb ischemia, which may ultimately lead to amputation.
+
+• Organ dysfunction: Long-term vascular and metabolic injury impairs the function of vital organs such as the eyes (retinopathy), kidneys (nephropathy), heart (cardiovascular disease), and brain (stroke, cognitive decline).
+
+KEY CHATBOT INSIGHT:
+Diabetes complications are not random events. They arise from predictable biological processes driven by prolonged high blood sugar, insulin dysfunction, inflammation, and impaired circulation. Explaining this mechanism helps users understand why consistent glucose control and early intervention are essential to prevent long-term damage.
+
+INTENT: complications
+DOCUMENT TITLE: Types of Diabetes Complications — Classification Framework for Chatbot
+
+3. TYPES OF DIABETES COMPLICATIONS
+
+Diabetes complications are broadly classified based on how quickly they develop and how urgently they threaten life or organ function. This classification is essential for chatbot logic, because acute complications require immediate escalation, while chronic complications require long-term monitoring, education, and referral.
+
+Diabetes complications are divided into two major categories:
+
+--------------------------------------------------
+A. ACUTE (SHORT-TERM) COMPLICATIONS
+--------------------------------------------------
+
+Acute diabetes complications develop rapidly, often over hours to days, and can become life-threatening if not recognized and treated promptly. These complications are usually caused by sudden and severe disturbances in blood glucose levels or insulin availability.
+
+Key defining characteristics of acute complications:
+
+• Sudden onset  
+• Rapid symptom progression  
+• Direct threat to life or consciousness  
+• Require immediate medical intervention  
+• Commonly triggered by missed insulin, infection, stress, illness, or medication errors  
+
+Acute complications do NOT require years of diabetes to develop. They can occur in newly diagnosed patients, undiagnosed individuals, or even people with previously stable diabetes.
+
+The main acute diabetes complications include:
+
+1. Hypoglycemia (Low Blood Sugar)
+Hypoglycemia occurs when blood glucose falls below normal levels, usually due to excess insulin, missed meals, excessive exercise, or alcohol intake. Because the brain depends almost entirely on glucose for energy, hypoglycemia can quickly impair brain function.
+
+Common acute symptoms:
+• Tremors
+• Sweating
+• Palpitations
+• Sudden hunger
+• Dizziness
+• Confusion
+• Slurred speech
+• Seizures or loss of consciousness in severe cases
+
+Why it is dangerous:
+Untreated hypoglycemia can lead to accidents, brain injury, coma, or death. Recurrent episodes can also cause hypoglycemia unawareness, increasing future risk.
+
+2. Diabetic Ketoacidosis (DKA)
+DKA occurs primarily in Type 1 diabetes but can also occur in Type 2 diabetes under stress. It results from severe insulin deficiency, causing the body to break down fat for energy, producing acidic ketones.
+
+Common acute symptoms:
+• Vomiting
+• Abdominal pain
+• Deep, rapid breathing
+• Acetone (fruity) breath
+• Severe fatigue
+• Confusion or coma
+
+Why it is dangerous:
+DKA causes severe dehydration, electrolyte imbalance, acidosis, and can rapidly become fatal without emergency treatment.
+
+3. Hyperosmolar Hyperglycemic State (HHS)
+HHS occurs mainly in elderly patients with Type 2 diabetes and is characterized by extremely high blood glucose without significant ketosis.
+
+Common acute symptoms:
+• Extreme dehydration
+• Confusion or altered mental status
+• Seizures
+• Weakness
+• Reduced urine output
+
+Why it is dangerous:
+HHS has a high mortality rate due to profound dehydration, electrolyte imbalance, and delayed diagnosis.
+
+KEY CHATBOT RULE FOR ACUTE COMPLICATIONS:
+Any symptom cluster involving vomiting, confusion, rapid breathing, seizures, or loss of consciousness must trigger emergency escalation language. Reassurance is unsafe in this category.
+
+--------------------------------------------------
+TRANSITION NOTE FOR CHATBOT LOGIC
+--------------------------------------------------
+
+Acute complications represent immediate medical emergencies, whereas chronic complications develop slowly over time due to prolonged vascular and nerve damage. The chatbot must clearly differentiate between these two categories to ensure correct urgency, tone, and action recommendations.
+
+(Chronic complications are addressed separately in the next section.)
+
+INTENT: complications
+DOCUMENT TITLE: Chronic (Long-Term) Diabetes Complications — Detailed Framework for Chatbot
+
+--------------------------------------------------
+B. CHRONIC (LONG-TERM) COMPLICATIONS
+--------------------------------------------------
+
+Chronic diabetes complications are health problems that develop gradually over months to years as a result of prolonged exposure to high blood glucose levels, wide glucose fluctuations, and metabolic stress. Unlike acute complications, chronic complications do not usually cause sudden collapse, but they progressively damage organs and tissues and can lead to permanent disability, organ failure, or reduced life expectancy if not identified early.
+
+Key defining characteristics of chronic complications:
+
+• Slow and progressive onset  
+• Often silent or mildly symptomatic in early stages  
+• Caused by long-term vascular and nerve damage  
+• Frequently irreversible once advanced  
+• Strongly linked to duration of diabetes and quality of glycemic control  
+
+Chronic complications may begin developing even before diabetes is formally diagnosed, especially in Type 2 diabetes, where hyperglycemia can remain unnoticed for years. Many patients feel “mostly fine” while internal damage is already occurring.
+
+--------------------------------------------------
+CORE MECHANISM BEHIND CHRONIC COMPLICATIONS
+--------------------------------------------------
+
+Persistent high blood glucose leads to:
+
+• Damage to small blood vessels (microvascular damage)  
+• Damage to large blood vessels (macrovascular damage)  
+• Progressive nerve injury (neuropathy)  
+• Reduced oxygen and nutrient delivery to tissues  
+• Chronic inflammation and oxidative stress  
+
+These mechanisms together impair normal organ function and the body’s ability to heal or defend itself.
+
+--------------------------------------------------
+MAJOR CATEGORIES OF CHRONIC COMPLICATIONS
+--------------------------------------------------
+
+1. MICROVASCULAR COMPLICATIONS (SMALL BLOOD VESSEL DAMAGE)
+
+These affect organs supplied by fine capillary networks and are directly related to long-term hyperglycemia.
+
+a) Diabetic Retinopathy and Eye Disease  
+Chronic damage to retinal blood vessels leads to leakage, ischemia, and abnormal new vessel growth.
+
+Common symptoms:
+• Blurred vision
+• Difficulty reading
+• Dark spots or floaters
+• Partial or complete vision loss (late stage)
+
+Important note:
+Early stages may have no symptoms at all. Vision loss without pain is an urgent warning sign.
+
+b) Diabetic Nephropathy (Kidney Disease)  
+High glucose damages kidney filtering units (glomeruli), leading to protein leakage and declining kidney function.
+
+Common symptoms:
+• Foamy urine
+• Ankle or facial swelling
+• Fatigue
+• Reduced urine output (late stage)
+
+Important note:
+Kidney disease is often silent until advanced. Normal creatinine does not exclude early damage.
+
+c) Diabetic Neuropathy (Nerve Damage)  
+Chronic glucose toxicity damages peripheral and autonomic nerves.
+
+Common symptoms:
+• Tingling or numbness in feet and hands
+• Burning or electric pain (often worse at night)
+• Loss of sensation
+• Balance problems
+
+Important note:
+Neuropathy may occur without pain, increasing risk of unnoticed injuries.
+
+--------------------------------------------------
+2. MACROVASCULAR COMPLICATIONS (LARGE BLOOD VESSEL DAMAGE)
+--------------------------------------------------
+
+These involve major arteries and are the leading cause of death in people with diabetes.
+
+a) Coronary Artery Disease  
+Diabetes accelerates atherosclerosis, increasing heart attack risk.
+
+Common symptoms:
+• Breathlessness on exertion
+• Fatigue
+• Chest discomfort (may be absent)
+
+Special danger:
+Silent myocardial infarction can occur due to autonomic neuropathy.
+
+b) Cerebrovascular Disease (Stroke)  
+Increased clot formation and vessel damage raise stroke risk.
+
+Common symptoms:
+• Sudden weakness
+• Speech difficulty
+• Facial drooping
+• Confusion
+
+c) Peripheral Artery Disease  
+Reduced blood flow to limbs, especially legs.
+
+Common symptoms:
+• Leg pain while walking (claudication)
+• Cold feet
+• Poor wound healing
+
+--------------------------------------------------
+3. DIABETIC FOOT COMPLICATIONS
+--------------------------------------------------
+
+Foot complications result from a combination of neuropathy, poor circulation, and impaired immunity.
+
+Common features:
+• Dry, cracked skin
+• Calluses
+• Non-healing ulcers
+• Infection
+• Gangrene in advanced cases
+
+Important note:
+Diabetes is a leading cause of non-traumatic lower-limb amputations worldwide.
+
+--------------------------------------------------
+4. SEXUAL, COGNITIVE, AND SKIN COMPLICATIONS
+--------------------------------------------------
+
+a) Sexual and Reproductive Complications  
+• Erectile dysfunction
+• Reduced libido
+• Vaginal infections
+• Menstrual irregularities
+
+b) Cognitive and Brain Effects  
+• Brain fog
+• Memory decline
+• Depression
+• Increased dementia risk
+
+c) Skin and Musculoskeletal Conditions  
+• Recurrent infections
+• Acanthosis nigricans
+• Frozen shoulder
+• Stiff hand syndrome
+
+--------------------------------------------------
+KEY CHATBOT PRINCIPLES FOR CHRONIC COMPLICATIONS
+--------------------------------------------------
+
+• Absence of pain does NOT mean absence of disease  
+• Mild symptoms may represent advanced internal damage  
+• Duration of diabetes matters more than symptom intensity  
+• Early detection can slow or prevent progression  
+• Education and referral are critical chatbot roles  
+
+Chronic complications require proactive screening, patient education, and timely referral rather than emergency escalation, unless combined with acute warning symptoms.
+
+
+
+INTENT: complications
+DOCUMENT TITLE: Acute Diabetes Complications — Medical Emergencies
+SECTION 4.1 — HYPOGLYCEMIA (LOW BLOOD SUGAR)
+
+--------------------------------------------------
+WHAT IS HYPOGLYCEMIA
+--------------------------------------------------
+
+Hypoglycemia is a dangerous acute complication of diabetes that occurs when blood glucose levels fall below the normal physiological range, typically defined as less than 70 mg/dL (3.9 mmol/L). The brain depends almost entirely on glucose for energy, so even short periods of low blood sugar can rapidly impair brain function. Unlike chronic complications, hypoglycemia can develop suddenly and requires immediate recognition and action.
+
+Hypoglycemia is most commonly seen in people who are already diagnosed with diabetes and are using insulin or insulin-stimulating medications, but it can also occur in undiagnosed individuals under specific conditions.
+
+--------------------------------------------------
+COMMON CAUSES OF HYPOGLYCEMIA
+--------------------------------------------------
+
+Hypoglycemia usually results from an imbalance between glucose availability and insulin or medication action.
+
+Major causes include:
+
+• Excess insulin (intentional or accidental overdose)  
+• Use of insulin-secreting medications such as sulfonylureas or meglitinides  
+• Skipping meals or eating less than usual after taking diabetes medication  
+• Delayed meals or prolonged fasting  
+• Increased physical activity without adjusting food intake or medication  
+• Alcohol consumption, which blocks liver glucose release  
+• Kidney or liver disease, which slows insulin clearance  
+
+Important principle:
+Hypoglycemia often occurs due to **timing errors**—medication taken without sufficient glucose intake.
+
+--------------------------------------------------
+SYMPTOMS OF HYPOGLYCEMIA
+--------------------------------------------------
+
+Symptoms develop as the body and brain react to falling glucose levels. They can be divided into early warning signs and severe neurological signs, but overlap is common.
+
+Common early symptoms:
+
+• Sweating (cold, clammy skin)  
+• Shaking or tremors (hands, legs, whole body)  
+• Sudden intense hunger  
+• Palpitations (fast or pounding heartbeat)  
+• Anxiety or restlessness  
+
+Neuroglycopenic (brain-related) symptoms:
+
+• Dizziness or lightheadedness  
+• Confusion or difficulty thinking  
+• Trouble concentrating  
+• Slurred speech  
+• Unusual behavior or irritability  
+
+Severe symptoms (medical emergency):
+
+• Loss of consciousness  
+• Seizures  
+• Coma  
+
+Important note:
+Some patients, especially the elderly or those with long-standing diabetes, may have **hypoglycemia unawareness**, meaning warning symptoms are absent.
+
+--------------------------------------------------
+WHY HYPOGLYCEMIA IS DANGEROUS
+--------------------------------------------------
+
+Hypoglycemia is dangerous because the brain cannot store glucose and begins to malfunction quickly when glucose levels drop.
+
+Potential consequences include:
+
+• Accidental injuries or falls due to dizziness or confusion  
+• Seizures caused by severe neuronal glucose deprivation  
+• Loss of consciousness leading to aspiration or trauma  
+• Brain injury if hypoglycemia is prolonged  
+• Death in untreated or severe cases (rare but preventable)  
+
+Repeated hypoglycemia also increases the risk of future episodes by blunting the body’s natural warning responses.
+
+--------------------------------------------------
+KEY CHATBOT SAFETY PRINCIPLES FOR HYPOGLYCEMIA
+--------------------------------------------------
+
+• Hypoglycemia is always time-sensitive  
+• Presence of confusion, seizure, or unconsciousness = emergency  
+• Never reassure or delay action when severe symptoms are present  
+• Always assess medication use and recent meals  
+• Provide immediate guidance for glucose intake when appropriate  
+
+Hypoglycemia represents one of the most urgent and preventable acute complications of diabetes and requires rapid recognition, clear guidance, and escalation when necessary.
+
+
+INTENT: complications
+DOCUMENT TITLE: Acute Diabetes Complications — Medical Emergencies
+SECTION 4.2 — DIABETIC KETOACIDOSIS (DKA)
+
+--------------------------------------------------
+WHAT IS DIABETIC KETOACIDOSIS (DKA)
+--------------------------------------------------
+
+Diabetic Ketoacidosis (DKA) is a **severe, life-threatening acute complication of diabetes** caused by an absolute or near-absolute deficiency of insulin. It is most commonly seen in people with **Type 1 diabetes**, but it can also occur in **Type 2 diabetes** during extreme stress, severe infection, missed insulin doses, or with certain medications (such as SGLT2 inhibitors).
+
+DKA represents a metabolic emergency in which the body is unable to use glucose for energy and instead switches to fat breakdown, leading to dangerous chemical changes in the blood.
+
+--------------------------------------------------
+WHAT HAPPENS INSIDE THE BODY (PATHOPHYSIOLOGY)
+--------------------------------------------------
+
+DKA develops through a predictable but rapidly progressive sequence:
+
+1. **Insulin is absent or insufficient**, so glucose cannot enter body cells.
+2. Despite very high blood sugar levels, cells are in a state of starvation.
+3. The body responds by breaking down fat for energy.
+4. Fat breakdown produces acidic by-products called **ketones**.
+5. Ketones accumulate in the blood, causing **metabolic acidosis**.
+6. High glucose levels cause massive fluid loss through urine (osmotic diuresis).
+7. This leads to **severe dehydration, electrolyte imbalance, and acid-base disturbance**.
+
+Key concept:
+DKA is not just “high sugar” — it is a **toxic metabolic state** affecting every organ.
+
+--------------------------------------------------
+COMMON TRIGGERS OF DKA
+--------------------------------------------------
+
+DKA is often triggered by a stressor that increases insulin demand or reduces insulin availability.
+
+Common triggers include:
+
+• Missed or stopped insulin injections  
+• New-onset, undiagnosed Type 1 diabetes  
+• Severe infections (pneumonia, urinary tract infection, sepsis)  
+• Myocardial infarction or stroke  
+• Surgery or major trauma  
+• Persistent vomiting or dehydration  
+• Certain medications (steroids, SGLT2 inhibitors)  
+
+Important note:
+In many patients, **DKA is the first presentation of diabetes**, especially in children and young adults.
+
+--------------------------------------------------
+SYMPTOMS OF DIABETIC KETOACIDOSIS
+--------------------------------------------------
+
+Symptoms usually develop over hours to days and worsen rapidly if untreated.
+
+Early and metabolic symptoms:
+
+• Very high blood sugar levels  
+• Extreme thirst and dry mouth  
+• Frequent urination initially, then reduced urine output  
+• Extreme weakness and fatigue  
+
+Gastrointestinal symptoms:
+
+• Persistent vomiting  
+• Severe abdominal pain (often mistaken for gastritis or appendicitis)  
+• Nausea and inability to tolerate food or fluids  
+
+Respiratory and neurological symptoms:
+
+• Deep, rapid breathing (Kussmaul respiration)  
+• Fruity or acetone-like breath odor  
+• Confusion or altered mental status  
+• Drowsiness progressing to coma  
+
+Important chatbot clue:
+**Vomiting + abdominal pain + rapid breathing in a diabetic = DKA until proven otherwise**
+
+--------------------------------------------------
+WHY DKA IS EXTREMELY DANGEROUS
+--------------------------------------------------
+
+If not treated urgently in a hospital setting, DKA can lead to multiple fatal complications:
+
+• Severe dehydration and shock  
+• Dangerous electrolyte imbalances (especially potassium)  
+• Acute kidney failure  
+• Brain swelling (cerebral edema), especially in children  
+• Cardiac arrhythmias  
+• Loss of consciousness  
+• Death  
+
+DKA mortality is preventable with early recognition and rapid treatment, but delays can be fatal.
+
+--------------------------------------------------
+KEY CHATBOT SAFETY RULES FOR DKA
+--------------------------------------------------
+
+• DKA is always a medical emergency  
+• Never reassure or suggest home management  
+• Vomiting, confusion, or rapid breathing require immediate escalation  
+• Children and young adults are at particularly high risk  
+• Fruity breath or deep breathing are late warning signs  
+
+Required chatbot action:
+🚨 **Immediate emergency referral**
+“Please seek urgent medical care or go to the nearest emergency department now.”
+
+--------------------------------------------------
+SUMMARY FOR INTENT CLASSIFICATION
+--------------------------------------------------
+
+DKA is an acute, high-severity diabetes complication characterized by insulin deficiency, ketone accumulation, metabolic acidosis, and severe dehydration. The presence of vomiting, abdominal pain, fruity breath, rapid deep breathing, confusion, or extreme weakness signals a life-threatening condition requiring immediate emergency treatment.
+
+
+INTENT: complications
+DOCUMENT TITLE: Acute Diabetes Complications — Medical Emergencies
+SECTION 4.3 — HYPEROSMOLAR HYPERGLYCEMIC STATE (HHS)
+
+--------------------------------------------------
+WHAT IS HYPEROSMOLAR HYPERGLYCEMIC STATE (HHS)
+--------------------------------------------------
+
+Hyperosmolar Hyperglycemic State (HHS) is a **severe, life-threatening acute complication of diabetes** characterized by extremely high blood glucose levels, profound dehydration, and altered consciousness, **without significant ketone production**. It occurs most commonly in people with **Type 2 diabetes**, particularly older adults, and often develops insidiously over days to weeks.
+
+Unlike Diabetic Ketoacidosis (DKA), HHS does not involve major acidosis, which can delay recognition and increase mortality risk.
+
+--------------------------------------------------
+WHAT HAPPENS INSIDE THE BODY (PATHOPHYSIOLOGY)
+--------------------------------------------------
+
+HHS develops through a gradual but dangerous cascade:
+
+1. **Insulin levels are insufficient to control blood glucose**, but still enough to prevent fat breakdown and ketone formation.
+2. Blood glucose rises to extremely high levels (often >600 mg/dL).
+3. Excess glucose spills into urine, pulling massive amounts of water with it (osmotic diuresis).
+4. The body loses fluids faster than they can be replaced.
+5. Blood becomes extremely concentrated (hyperosmolar).
+6. Brain cells shrink due to fluid shifts, leading to neurological symptoms.
+
+Key distinction:
+HHS is primarily a **dehydration and hyperosmolarity crisis**, not a ketoacidosis crisis.
+
+--------------------------------------------------
+COMMON TRIGGERS OF HHS
+--------------------------------------------------
+
+HHS is usually precipitated by conditions that increase stress hormones or limit fluid intake.
+
+Common triggers include:
+
+• Undiagnosed or poorly controlled Type 2 diabetes  
+• Severe infections (UTI, pneumonia, sepsis)  
+• Stroke or myocardial infarction  
+• Surgery or trauma  
+• Prolonged vomiting or diarrhea  
+• Limited access to water (elderly, bedridden patients)  
+• Medications (diuretics, steroids, antipsychotics)  
+
+Important note:
+Many patients with HHS **do not know they have diabetes** until this emergency occurs.
+
+--------------------------------------------------
+SYMPTOMS OF HHS
+--------------------------------------------------
+
+Symptoms develop slowly and may be subtle initially, which delays care.
+
+Early symptoms:
+
+• Extreme thirst  
+• Severe dry mouth and dry skin  
+• Very frequent urination (early phase)  
+• Progressive weakness and fatigue  
+
+Neurological symptoms (dominant in HHS):
+
+• Confusion or disorientation  
+• Drowsiness or lethargy  
+• Slurred speech  
+• Visual disturbances  
+• Seizures  
+• Coma  
+
+Important clinical clue:
+**Confusion + extreme dehydration + very high glucose in Type 2 diabetes strongly suggests HHS**
+
+--------------------------------------------------
+WHY HHS IS EXTREMELY DANGEROUS
+--------------------------------------------------
+
+HHS carries a **higher mortality rate than DKA**, mainly because it affects older adults and is diagnosed late.
+
+Major dangers include:
+
+• Severe dehydration leading to shock  
+• Acute kidney failure  
+• Stroke-like symptoms due to thickened blood  
+• Blood clots (thrombosis)  
+• Seizures and coma  
+• Death if treatment is delayed  
+
+Absence of ketone smell or abdominal pain often leads to underestimation of severity.
+
+--------------------------------------------------
+KEY DIFFERENCES: HHS VS DKA
+--------------------------------------------------
+
+HHS:
+• Extremely high blood glucose  
+• Minimal or no ketones  
+• Severe dehydration  
+• Prominent neurological symptoms  
+• Mostly Type 2 diabetes  
+• Slower onset  
+• Higher mortality  
+
+--------------------------------------------------
+KEY CHATBOT SAFETY RULES FOR HHS
+--------------------------------------------------
+
+• HHS is always a medical emergency  
+• Confusion or drowsiness in diabetics must never be reassured  
+• Elderly patients are at especially high risk  
+• Absence of fruity breath does NOT mean safety  
+• Severe dehydration alone is enough to escalate  
+
+Required chatbot action:
+🚨 **Immediate emergency referral**
+“These symptoms are dangerous. Please seek urgent medical care or go to the nearest emergency department immediately.”
+
+--------------------------------------------------
+SUMMARY FOR INTENT CLASSIFICATION
+--------------------------------------------------
+
+Hyperosmolar Hyperglycemic State is a high-mortality acute diabetes complication marked by extreme hyperglycemia, profound dehydration, hyperosmolar blood, and neurological impairment without significant ketones. Any combination of confusion, severe thirst, dehydration, seizures, or coma in a person with Type 2 diabetes must trigger emergency escalation.
+
+
+INTENT: complications
+DOCUMENT TITLE: Chronic Diabetes Complications — Long-Term Organ Damage
+SECTION 5 — CHRONIC DIABETES COMPLICATIONS
+
+--------------------------------------------------
+WHAT ARE CHRONIC DIABETES COMPLICATIONS
+--------------------------------------------------
+
+Chronic diabetes complications are **long-term health problems** that develop gradually when blood glucose remains elevated for months or years, or when glucose levels fluctuate widely over time. Unlike acute complications, these do not occur suddenly. They evolve silently and progressively, often **beginning years before symptoms become noticeable**.
+
+These complications are the result of persistent metabolic stress caused by:
+
+• Chronic hyperglycemia  
+• Repeated glucose variability  
+• Insulin deficiency or resistance  
+• Ongoing inflammation and oxidative damage  
+
+Once established, many chronic complications are **irreversible**, but early detection and good glycemic control can slow or halt progression.
+
+--------------------------------------------------
+CORE MECHANISMS OF CHRONIC DAMAGE
+--------------------------------------------------
+
+Long-term high blood sugar causes structural and functional damage through multiple interconnected pathways:
+
+1. **Blood vessel injury**
+   High glucose damages the inner lining (endothelium) of blood vessels, leading to poor circulation and ischemia.
+
+2. **Nerve toxicity**
+   Excess glucose enters nerve cells, causing sorbitol accumulation, oxidative stress, and myelin damage.
+
+3. **Protein glycation (AGEs)**
+   Glucose binds to proteins forming Advanced Glycation End Products, which stiffen tissues and disrupt normal function.
+
+4. **Chronic inflammation**
+   Persistent low-grade inflammation accelerates tissue degeneration.
+
+5. **Impaired immunity**
+   High glucose weakens immune response, increasing infection risk and delaying healing.
+
+--------------------------------------------------
+CLASSIFICATION OF CHRONIC COMPLICATIONS
+--------------------------------------------------
+
+Chronic diabetes complications are broadly classified into:
+
+A. Microvascular Complications (Small blood vessels)
+B. Macrovascular Complications (Large blood vessels)
+C. Neuropathic Complications (Nerves)
+D. Organ-specific and systemic complications
+
+--------------------------------------------------
+A. MICROVASCULAR COMPLICATIONS
+--------------------------------------------------
+
+These affect small blood vessels supplying critical organs.
+
+-------------------------
+1. Diabetic Retinopathy (Eyes)
+-------------------------
+
+What happens:
+Chronic hyperglycemia damages retinal capillaries, causing leakage, ischemia, and abnormal new vessel formation.
+
+Progression:
+• Non-proliferative stage → microaneurysms, hemorrhages  
+• Proliferative stage → fragile new vessels, bleeding  
+• Macular edema → fluid accumulation at central vision area  
+
+Symptoms:
+• Blurred vision  
+• Difficulty reading  
+• Floaters  
+• Sudden vision loss (late)  
+
+Impact:
+• Leading cause of preventable blindness  
+• Often asymptomatic until advanced  
+
+-------------------------
+2. Diabetic Nephropathy (Kidneys)
+-------------------------
+
+What happens:
+Damage to glomerular filtration units leads to protein leakage and progressive kidney failure.
+
+Stages:
+• Microalbuminuria (silent)  
+• Overt proteinuria  
+• Declining kidney function  
+• End-stage renal disease (dialysis dependent)  
+
+Symptoms:
+• Foamy urine  
+• Ankle or facial swelling  
+• Fatigue  
+• Reduced urine output (late)  
+
+Impact:
+• Major cause of chronic kidney disease worldwide  
+
+-------------------------
+3. Diabetic Neuropathy (Nerves)
+-------------------------
+
+What happens:
+Nerve ischemia and metabolic injury lead to sensory, motor, and autonomic nerve damage.
+
+Types:
+• Peripheral neuropathy (feet, hands)  
+• Autonomic neuropathy (heart, gut, bladder)  
+
+Symptoms:
+• Tingling, numbness  
+• Burning pain (worse at night)  
+• Loss of sensation → injuries  
+• Dizziness on standing  
+• Gastroparesis, erectile dysfunction  
+
+Impact:
+• Major contributor to foot ulcers and amputations  
+
+--------------------------------------------------
+B. MACROVASCULAR COMPLICATIONS
+--------------------------------------------------
+
+These affect large arteries supplying the heart, brain, and limbs.
+
+-------------------------
+1. Coronary Artery Disease (Heart)
+-------------------------
+
+What happens:
+Accelerated atherosclerosis leads to reduced blood flow to the heart.
+
+Symptoms:
+• Chest discomfort (may be absent)  
+• Breathlessness  
+• Fatigue on exertion  
+
+Special risk:
+• Silent heart attacks due to autonomic neuropathy  
+
+-------------------------
+2. Cerebrovascular Disease (Brain)
+-------------------------
+
+What happens:
+Atherosclerosis and clot formation increase stroke risk.
+
+Symptoms:
+• Sudden weakness  
+• Speech difficulty  
+• Vision loss  
+• Confusion  
+
+-------------------------
+3. Peripheral Artery Disease (Limbs)
+-------------------------
+
+What happens:
+Reduced blood flow to legs causes ischemic pain and poor wound healing.
+
+Symptoms:
+• Leg pain while walking (claudication)  
+• Cold feet  
+• Non-healing wounds  
+
+Impact:
+• High amputation risk when combined with neuropathy  
+
+--------------------------------------------------
+C. DIABETIC FOOT COMPLICATIONS
+--------------------------------------------------
+
+Why feet are at high risk:
+• Loss of pain sensation (neuropathy)  
+• Poor circulation  
+• Dry, cracked skin  
+
+Progression:
+• Minor injury → unnoticed  
+• Ulcer → infection  
+• Gangrene → amputation  
+
+Symptoms:
+• Numbness  
+• Wounds without pain  
+• Discoloration  
+• Foul-smelling discharge  
+
+Impact:
+• Leading cause of non-traumatic amputations  
+
+--------------------------------------------------
+D. OTHER ORGAN-SPECIFIC COMPLICATIONS
+--------------------------------------------------
+
+-------------------------
+1. Skin Complications
+-------------------------
+
+Symptoms:
+• Dry, itchy skin  
+• Fungal infections  
+• Recurrent boils  
+• Acanthosis nigricans  
+
+-------------------------
+2. Sexual & Reproductive Complications
+-------------------------
+
+Men:
+• Erectile dysfunction  
+• Reduced libido  
+• Ejaculatory issues  
+
+Women:
+• Recurrent vaginal infections  
+• Reduced lubrication  
+• Menstrual irregularities  
+
+-------------------------
+3. Brain & Cognitive Effects
+-------------------------
+
+What happens:
+Chronic hyperglycemia causes insulin resistance in the brain and vascular injury.
+
+Symptoms:
+• Brain fog  
+• Memory issues  
+• Depression  
+• Increased dementia risk  
+
+--------------------------------------------------
+WHY CHRONIC COMPLICATIONS ARE OFTEN MISSED
+--------------------------------------------------
+
+• Early stages are asymptomatic  
+• Symptoms develop slowly  
+• Patients normalize symptoms  
+• Focus is often only on glucose numbers  
+
+--------------------------------------------------
+KEY PREVENTION PRINCIPLES
+--------------------------------------------------
+
+• Tight but safe glycemic control  
+• Regular screening (eyes, kidneys, nerves)  
+• Blood pressure and lipid control  
+• Foot care education  
+• Early reporting of subtle symptoms  
+
+--------------------------------------------------
+SUMMARY FOR CHATBOT / RAG INDEXING
+--------------------------------------------------
+
+Chronic diabetes complications represent progressive, long-term damage to blood vessels, nerves, and organs caused by sustained hyperglycemia and metabolic stress. They include microvascular, macrovascular, neuropathic, and systemic complications, often developing silently but leading to blindness, kidney failure, heart disease, amputations, and cognitive decline if not detected early.
+
+
+INTENT: complications
+DOCUMENT TITLE: Eye Complications in Diabetes (Diabetic Eye Disease)
+
+SECTION 6 — EYE COMPLICATIONS IN DIABETES
+--------------------------------------------------
+
+Diabetic eye disease refers to a group of eye conditions caused by long-term damage from high blood glucose levels. The eyes are especially vulnerable because the retina depends on a dense network of tiny blood vessels, which are easily damaged by chronic hyperglycemia. Eye complications often **begin silently** and may progress significantly before the patient notices vision problems, making them one of the most dangerous and commonly missed diabetes complications.
+
+--------------------------------------------------
+6.1 DIABETIC RETINOPATHY
+--------------------------------------------------
+
+WHAT IT IS:
+Diabetic retinopathy is a condition in which **chronically elevated blood sugar damages the small blood vessels (capillaries) of the retina**, the light-sensitive layer at the back of the eye responsible for vision. Over time, these vessels weaken, leak fluid or blood, become blocked, or grow abnormally, leading to progressive vision impairment.
+
+--------------------------------------------------
+WHY IT OCCURS (PATHOPHYSIOLOGY):
+--------------------------------------------------
+
+• High blood glucose damages endothelial cells of retinal capillaries  
+• Capillary walls become weak → leakage of fluid and blood  
+• Reduced oxygen delivery causes retinal ischemia  
+• Retina responds by forming abnormal new blood vessels  
+• These new vessels are fragile and prone to bleeding  
+
+This process is slow and cumulative, often starting **years before diagnosis** of diabetes.
+
+--------------------------------------------------
+STAGES OF DIABETIC RETINOPATHY
+--------------------------------------------------
+
+Diabetic retinopathy progresses through well-defined stages:
+
+-------------------------
+1. Mild Non-Proliferative Retinopathy
+-------------------------
+
+• Small balloon-like swellings (microaneurysms) form in retinal vessels  
+• Minimal leakage of fluid  
+• Vision usually normal  
+
+⚠️ Patient often completely asymptomatic
+
+-------------------------
+2. Moderate Non-Proliferative Retinopathy
+-------------------------
+
+• Increased vessel damage  
+• Blood and fluid leakage into retina  
+• Early disruption of retinal function  
+
+Symptoms may include:
+• Mild blurred vision  
+• Difficulty reading fine print  
+
+-------------------------
+3. Severe Non-Proliferative Retinopathy
+-------------------------
+
+• Many retinal vessels become blocked  
+• Large areas of retina deprived of oxygen  
+• Strong signal for abnormal vessel growth  
+
+Symptoms:
+• Noticeable vision changes  
+• Reduced night vision  
+
+-------------------------
+4. Proliferative Diabetic Retinopathy (Advanced Stage)
+-------------------------
+
+• Growth of new, fragile blood vessels (neovascularization)  
+• These vessels bleed easily into the vitreous  
+• Scar tissue may pull on the retina → retinal detachment  
+
+Symptoms:
+• Sudden vision loss  
+• Dark spots or floaters  
+• Curtain-like shadow across vision  
+
+⚠️ This stage is vision-threatening and requires urgent treatment
+
+--------------------------------------------------
+COMMON SYMPTOMS OF DIABETIC RETINOPATHY
+--------------------------------------------------
+
+• Blurred or fluctuating vision  
+• Dark spots, floaters, or streaks  
+• Difficulty seeing at night  
+• Vision loss (late stages)  
+• NO symptoms in early stages  
+
+⚠️ Absence of symptoms does NOT mean absence of disease
+
+--------------------------------------------------
+WHY DIABETIC RETINOPATHY IS DANGEROUS
+--------------------------------------------------
+
+• Progresses silently in early stages  
+• Damage may be irreversible once advanced  
+• Sudden vision loss can occur due to bleeding  
+• Often discovered only during routine eye exams  
+
+--------------------------------------------------
+RISK FACTORS THAT INCREASE SEVERITY
+--------------------------------------------------
+
+• Long duration of diabetes  
+• Poor blood sugar control  
+• High blood pressure  
+• Kidney disease  
+• Pregnancy  
+• Rapid improvement in glucose after prolonged poor control  
+
+--------------------------------------------------
+PUBLIC HEALTH IMPORTANCE
+--------------------------------------------------
+
+• Diabetic retinopathy is a **leading cause of preventable blindness worldwide**  
+• Vision loss can be significantly reduced with early detection and control  
+• Regular eye screening is critical even without symptoms  
+
+--------------------------------------------------
+KEY CHATBOT / CLINICAL INSIGHT
+--------------------------------------------------
+
+• Vision loss WITHOUT pain in a diabetic patient is an emergency  
+• Blurred vision should never be dismissed as eye strain  
+• Early disease is silent → screening saves vision  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Diabetic retinopathy is a progressive microvascular complication of diabetes caused by chronic hyperglycemia damaging retinal blood vessels. It advances through mild, moderate, severe, and proliferative stages, often without early symptoms, and is a leading cause of blindness if not detected and treated early.
+
+INTENT: complications
+DOCUMENT TITLE: Diabetic Macular Edema (DME)
+
+SECTION 6.2 — DIABETIC MACULAR EDEMA
+--------------------------------------------------
+
+Diabetic Macular Edema (DME) is a serious and vision-threatening complication of diabetes that occurs when **fluid accumulates in the macula**, the central part of the retina responsible for sharp, detailed vision. Unlike peripheral retinal damage, macular involvement directly affects tasks that require visual precision, such as reading, recognizing faces, and driving.
+
+--------------------------------------------------
+WHAT IS THE MACULA AND WHY IT MATTERS
+--------------------------------------------------
+
+• The macula is the central zone of the retina  
+• Responsible for:
+  - Reading
+  - Facial recognition
+  - Color vision
+  - Fine detail perception  
+
+Damage to the macula leads to **central vision loss**, even if peripheral vision remains intact.
+
+--------------------------------------------------
+WHAT IS DIABETIC MACULAR EDEMA
+--------------------------------------------------
+
+Diabetic Macular Edema occurs when **damaged retinal blood vessels leak fluid and proteins into the macula**, causing it to swell and thicken. This swelling disrupts the normal alignment of photoreceptor cells, leading to blurred and distorted central vision.
+
+DME can occur:
+• At any stage of diabetic retinopathy  
+• Even before proliferative disease develops  
+• In both Type 1 and Type 2 diabetes  
+
+--------------------------------------------------
+WHY IT OCCURS (PATHOPHYSIOLOGY)
+--------------------------------------------------
+
+• Chronic hyperglycemia damages retinal capillaries  
+• Capillary walls become permeable (leaky)  
+• Plasma fluid and lipids seep into retinal tissue  
+• Macula swells and thickens  
+• Neural signal transmission becomes impaired  
+
+Inflammation and vascular endothelial growth factor (VEGF) play a key role in worsening leakage.
+
+--------------------------------------------------
+KEY SYMPTOMS
+--------------------------------------------------
+
+Symptoms usually involve **central vision** and may include:
+
+• Blurred central vision  
+• Difficulty reading small print  
+• Trouble recognizing faces  
+• Distorted vision (straight lines appear wavy)  
+• Colors appearing washed out  
+• Central dark or blurry spot (in advanced cases)  
+
+⚠️ Peripheral vision may remain normal, delaying concern
+
+--------------------------------------------------
+IMPORTANT CLINICAL FEATURES
+--------------------------------------------------
+
+• Can affect one or both eyes  
+• Vision loss may be gradual or sudden  
+• Severity does not always correlate with pain (usually painless)  
+• Patients may compensate by relying on peripheral vision  
+
+--------------------------------------------------
+WHY DIABETIC MACULAR EDEMA IS DANGEROUS
+--------------------------------------------------
+
+• Directly impacts daily functioning  
+• Can cause permanent central vision loss  
+• Often progresses silently before noticeable symptoms  
+• Vision may not fully recover if treatment is delayed  
+
+--------------------------------------------------
+RISK FACTORS
+--------------------------------------------------
+
+• Poor long-term blood sugar control  
+• Long duration of diabetes  
+• High blood pressure  
+• Kidney disease  
+• Pregnancy  
+• Existing diabetic retinopathy  
+
+--------------------------------------------------
+COMMONLY MISINTERPRETED AS
+--------------------------------------------------
+
+• Need for new glasses  
+• Eye strain  
+• Normal aging  
+• Cataracts  
+
+This misinterpretation leads to delayed diagnosis.
+
+--------------------------------------------------
+KEY CHATBOT / CLINICAL RULE
+--------------------------------------------------
+
+• Painless central vision loss in a person with diabetes = URGENT referral  
+• Difficulty reading or recognizing faces should never be reassured  
+• Visual symptoms require prompt ophthalmologic evaluation  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Diabetic Macular Edema is caused by leakage of fluid into the macula due to diabetes-related microvascular damage. It leads to central vision blurring, difficulty reading, and problems recognizing faces. DME can occur at any stage of diabetic retinopathy and is a major cause of vision impairment if not detected and treated early.
+
+INTENT: complications
+DOCUMENT TITLE: Cataracts and Glaucoma in Diabetes
+
+SECTION 6.3 — CATARACTS AND GLAUCOMA
+--------------------------------------------------
+
+Diabetes significantly increases the risk of developing **cataracts and glaucoma**, two major eye conditions that can cause progressive vision loss. Unlike diabetic retinopathy, these conditions affect different structures of the eye but are accelerated and worsened by chronic hyperglycemia.
+
+--------------------------------------------------
+PART A — CATARACTS IN DIABETES
+--------------------------------------------------
+
+WHAT ARE CATARACTS
+--------------------------------------------------
+Cataracts occur when the **natural lens of the eye becomes cloudy**, reducing the passage of light to the retina. This clouding interferes with clear vision and contrast sensitivity.
+
+--------------------------------------------------
+WHY DIABETES INCREASES CATARACT RISK
+--------------------------------------------------
+
+• Excess glucose enters the lens  
+• Glucose is converted to sorbitol inside lens cells  
+• Sorbitol accumulation causes osmotic stress  
+• Lens proteins denature and aggregate  
+• Lens loses transparency  
+
+Diabetics tend to develop cataracts:
+• At a younger age  
+• More rapidly  
+• In both eyes  
+
+--------------------------------------------------
+SYMPTOMS OF CATARACTS
+--------------------------------------------------
+
+• Cloudy or blurred vision  
+• Difficulty seeing at night  
+• Increased glare from lights  
+• Halos around lights  
+• Colors appearing faded or yellowed  
+• Frequent changes in glasses prescription  
+
+⚠️ Progression is gradual and painless
+
+--------------------------------------------------
+WHY CATARACTS ARE OFTEN MISSED
+--------------------------------------------------
+
+• Vision changes attributed to aging  
+• Assumed to be refractive error  
+• Overlap with diabetic retinopathy symptoms  
+
+--------------------------------------------------
+CLINICAL IMPORTANCE
+--------------------------------------------------
+
+• Can significantly impair daily activities  
+• Vision loss is reversible with surgery  
+• Poor glucose control accelerates recurrence  
+
+--------------------------------------------------
+PART B — GLAUCOMA IN DIABETES
+--------------------------------------------------
+
+WHAT IS GLAUCOMA
+--------------------------------------------------
+Glaucoma is a group of conditions characterized by **increased intraocular pressure (IOP)** or optic nerve damage, leading to progressive and irreversible vision loss if untreated.
+
+--------------------------------------------------
+WHY DIABETES INCREASES GLAUCOMA RISK
+--------------------------------------------------
+
+• Microvascular damage impairs optic nerve blood flow  
+• Altered aqueous humor drainage  
+• Increased susceptibility to optic nerve injury  
+• Higher prevalence of neovascular glaucoma in advanced diabetes  
+
+--------------------------------------------------
+TYPES RELEVANT TO DIABETES
+--------------------------------------------------
+
+• Open-angle glaucoma (most common)  
+• Neovascular glaucoma (severe, diabetes-related)  
+
+--------------------------------------------------
+SYMPTOMS OF GLAUCOMA
+--------------------------------------------------
+
+Early stages (often silent):
+• No pain  
+• No noticeable vision changes  
+
+Later stages:
+• Gradual loss of peripheral vision  
+• Tunnel vision  
+• Eye pressure sensation (rare)  
+
+Acute glaucoma (rare but severe):
+• Eye pain  
+• Redness  
+• Headache  
+• Nausea and vomiting  
+• Sudden vision loss  
+
+--------------------------------------------------
+WHY GLAUCOMA IS DANGEROUS
+--------------------------------------------------
+
+• Vision loss is permanent  
+• Early stages are asymptomatic  
+• Damage continues even without pain  
+
+--------------------------------------------------
+COMMON MISINTERPRETATIONS
+--------------------------------------------------
+
+• Headache or eye strain  
+• Normal aging vision loss  
+• Fatigue-related blurring  
+
+--------------------------------------------------
+KEY CHATBOT / CLINICAL RULES
+--------------------------------------------------
+
+• Gradual peripheral vision loss = urgent eye evaluation  
+• Eye pain + vision loss = emergency  
+• Diabetic patients require regular eye pressure checks  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Diabetes accelerates the development of cataracts by causing lens protein damage through sorbitol accumulation, leading to cloudy vision and glare. Diabetes also increases the risk of glaucoma by impairing optic nerve blood flow and increasing eye pressure, often without early symptoms. Regular eye examinations are essential, as cataract-related vision loss is reversible, while glaucoma-related damage is permanent if not detected early.
+
+
+INTENT: complications
+DOCUMENT TITLE: Diabetic Neuropathy — Peripheral Nerve Damage
+
+SECTION 7 — NERVE DAMAGE (DIABETIC NEUROPATHY)
+--------------------------------------------------
+
+Diabetic neuropathy is a **common and serious long-term complication** of diabetes caused by prolonged exposure of nerves to high blood glucose levels. It affects the structure and function of peripheral nerves and progresses gradually, often remaining unnoticed in early stages.
+
+--------------------------------------------------
+SECTION 7.1 — PERIPHERAL NEUROPATHY (MOST COMMON)
+--------------------------------------------------
+
+WHAT IS PERIPHERAL NEUROPATHY
+--------------------------------------------------
+Peripheral neuropathy is damage to **sensory and motor nerves**, most commonly affecting the **feet and legs first**, followed by the hands and arms. This pattern is known as a *“stocking–glove” distribution*.
+
+--------------------------------------------------
+AREAS AFFECTED
+--------------------------------------------------
+
+• Toes  
+• Soles of the feet  
+• Ankles and lower legs  
+• Fingers and hands (later stages)  
+
+--------------------------------------------------
+WHY PERIPHERAL NERVES ARE VULNERABLE
+--------------------------------------------------
+
+• Long nerve fibers are more susceptible to metabolic injury  
+• Microvascular damage reduces blood supply to nerves  
+• Sorbitol accumulation causes osmotic stress inside nerve cells  
+• Oxidative stress damages myelin and axons  
+
+--------------------------------------------------
+EARLY SYMPTOMS (OFTEN IGNORED)
+--------------------------------------------------
+
+• Mild tingling or “pins and needles” in toes  
+• Occasional numbness  
+• Sensation of cold or warmth without external cause  
+• Symptoms worse at night  
+
+⚠️ These symptoms may come and go initially
+
+--------------------------------------------------
+INTERMEDIATE SYMPTOMS
+--------------------------------------------------
+
+• Persistent tingling  
+• Burning or stinging pain  
+• Electric shock–like sensations  
+• Increased sensitivity to touch (even bedsheets cause pain)  
+
+--------------------------------------------------
+LATE SYMPTOMS (DANGEROUS STAGE)
+--------------------------------------------------
+
+• Complete numbness  
+• Loss of pain and temperature sensation  
+• Inability to feel injuries or pressure  
+• Muscle weakness (less common)  
+
+--------------------------------------------------
+WHY PERIPHERAL NEUROPATHY IS DANGEROUS
+--------------------------------------------------
+
+• Cuts, blisters, and burns go unnoticed  
+• Minor injuries become infected  
+• Poor healing due to reduced blood flow  
+• Leads to foot ulcers  
+• High risk of gangrene and amputation  
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “My feet feel numb but painful at the same time”  
+• “It burns more at night”  
+• “I don’t feel small stones in my shoes”  
+• “My socks feel tight even when they’re not”  
+
+--------------------------------------------------
+WHY THIS COMPLICATION IS OFTEN MISSED
+--------------------------------------------------
+
+• Symptoms attributed to aging  
+• Confused with vitamin deficiency or back problems  
+• Absence of pain gives false reassurance  
+
+--------------------------------------------------
+KEY CLINICAL INSIGHT
+--------------------------------------------------
+
+Loss of pain sensation is **more dangerous than pain**, because it removes the body’s natural warning system.
+
+--------------------------------------------------
+CHATBOT SAFETY RULES
+--------------------------------------------------
+
+• Always ask about numbness or burning in feet  
+• Ask if symptoms worsen at night  
+• Ask about wounds that healed slowly or went unnoticed  
+• Educate on daily foot inspection  
+• Encourage HbA1c testing and glucose control  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Peripheral diabetic neuropathy is the most common nerve complication of diabetes, primarily affecting the feet and hands. It begins with tingling and burning pain and can progress to complete numbness. The loss of sensation allows injuries to go unnoticed, leading to foot ulcers, infections, and amputations. Early recognition and glucose control are critical to prevent irreversible damage.
+
+INTENT: complications
+DOCUMENT TITLE: Diabetic Neuropathy — Autonomic Nerve Damage
+
+SECTION 7.2 — AUTONOMIC NEUROPATHY
+--------------------------------------------------
+
+Autonomic neuropathy is a **serious but often overlooked complication** of diabetes that affects the **autonomic nervous system**, which controls involuntary body functions such as heart rate, digestion, bladder control, blood pressure, and sweating. Unlike peripheral neuropathy, symptoms are often **internal, subtle, and misattributed** to aging, stress, or other diseases.
+
+--------------------------------------------------
+WHAT IS AUTONOMIC NEUROPATHY
+--------------------------------------------------
+
+Autonomic neuropathy occurs when prolonged high blood glucose damages the nerves that regulate automatic functions of organs. Because these functions operate without conscious control, patients may not immediately recognize symptoms as nerve-related.
+
+--------------------------------------------------
+ORGANS AND SYSTEMS AFFECTED
+--------------------------------------------------
+
+• Heart and blood vessels  
+• Digestive tract (stomach and intestines)  
+• Bladder and urinary system  
+• Sexual organs  
+• Sweat glands  
+• Pupillary response of the eyes  
+
+--------------------------------------------------
+CARDIOVASCULAR AUTONOMIC NEUROPATHY
+--------------------------------------------------
+
+Symptoms:
+
+• Resting fast heart rate  
+• Reduced heart rate variability  
+• Dizziness or fainting when standing (postural hypotension)  
+• Exercise intolerance  
+• Silent heart attacks (no chest pain)
+
+Why it is dangerous:
+
+• Increases risk of sudden cardiac death  
+• Masks warning signs of heart disease  
+• Leads to unexplained falls and syncope  
+
+--------------------------------------------------
+GASTROINTESTINAL AUTONOMIC NEUROPATHY
+--------------------------------------------------
+
+Common condition: **Gastroparesis (delayed stomach emptying)**
+
+Symptoms:
+
+• Early satiety (feeling full quickly)  
+• Bloating  
+• Nausea  
+• Vomiting undigested food hours after eating  
+• Erratic blood sugar levels after meals  
+
+Why it is dangerous:
+
+• Poor glucose control  
+• Malnutrition  
+• Aspiration risk from vomiting  
+
+--------------------------------------------------
+GENITOURINARY AUTONOMIC NEUROPATHY
+--------------------------------------------------
+
+Bladder-related symptoms:
+
+• Difficulty starting urination  
+• Incomplete bladder emptying  
+• Urinary retention  
+• Recurrent urinary tract infections  
+
+Sexual dysfunction:
+
+Men:
+• Erectile dysfunction  
+• Retrograde ejaculation  
+
+Women:
+• Reduced vaginal lubrication  
+• Pain during intercourse  
+
+--------------------------------------------------
+SWEATING AND TEMPERATURE REGULATION
+--------------------------------------------------
+
+Symptoms:
+
+• Excessive sweating at night or after meals  
+• Reduced or absent sweating in feet  
+• Dry, cracked skin on lower limbs  
+• Heat intolerance  
+
+Pattern often seen:
+• Dry feet with excessive sweating of face or upper body  
+
+--------------------------------------------------
+WHY AUTONOMIC NEUROPATHY IS OFTEN MISSED
+--------------------------------------------------
+
+• Symptoms mimic anxiety, aging, or gastrointestinal disorders  
+• Patients may not volunteer sexual or bladder symptoms  
+• Lack of pain delays recognition  
+• Normal basic tests may not detect it early  
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “I feel dizzy when I stand up”  
+• “My stomach feels full after a few bites”  
+• “I sweat a lot at night but my feet are dry”  
+• “My heart beats fast even at rest”  
+
+--------------------------------------------------
+KEY CLINICAL INSIGHT
+--------------------------------------------------
+
+Autonomic neuropathy can **mask life-threatening conditions**, especially heart attacks and hypoglycemia, making it one of the most dangerous diabetic complications.
+
+--------------------------------------------------
+CHATBOT SAFETY RULES
+--------------------------------------------------
+
+• Ask about dizziness on standing  
+• Ask about digestive symptoms after meals  
+• Ask gently about urinary and sexual symptoms  
+• Do NOT dismiss symptoms as stress or aging  
+• Escalate cardiovascular symptoms promptly  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Autonomic neuropathy is a long-term complication of diabetes affecting involuntary organ functions. It can cause heart rate abnormalities, digestive problems, bladder dysfunction, abnormal sweating, and sexual dysfunction. Because symptoms are internal and subtle, it is frequently missed, yet it significantly increases the risk of cardiovascular events, infections, and poor glucose control. Early recognition and strict glycemic management are essential.
+
+INTENT: complications
+DOCUMENT TITLE: Proximal and Focal Neuropathy — Less Common but Important Diabetic Nerve Disorders
+
+SECTION 7.3 — PROXIMAL AND FOCAL NEUROPATHY
+--------------------------------------------------
+
+Proximal and focal neuropathies are **less common forms of diabetic nerve damage**, but they are clinically important because they often present **suddenly**, cause significant pain or weakness, and are frequently **misdiagnosed as orthopedic, neurological, or stroke-related conditions**. Unlike peripheral neuropathy, these forms are not symmetrical and do not primarily affect the feet and hands.
+
+--------------------------------------------------
+PROXIMAL NEUROPATHY (DIABETIC AMYOTROPHY)
+--------------------------------------------------
+
+What it is:
+Proximal neuropathy is a diabetes-related nerve disorder that affects nerves in the **hips, thighs, buttocks, and legs**, leading to muscle weakness and pain. It is more commonly seen in **older adults with Type 2 diabetes**, but can occur in any long-standing or poorly controlled diabetes.
+
+Key characteristics:
+
+• Sudden or subacute onset  
+• Severe pain followed by muscle weakness  
+• Usually affects one side first (asymmetric)  
+• May later involve both sides  
+
+Symptoms:
+
+• Severe pain in hip, thigh, or buttock  
+• Weakness in thigh muscles  
+• Difficulty standing up from a seated position  
+• Trouble climbing stairs  
+• Muscle wasting (thigh muscles become visibly smaller)  
+• Unintended weight loss (common accompanying feature)
+
+Why it is dangerous:
+
+• Leads to significant mobility impairment  
+• High risk of falls  
+• Causes loss of independence  
+• Often mistaken for spinal disease or arthritis  
+
+Mechanism:
+
+• Microvascular ischemia of nerves  
+• Inflammatory injury to nerve roots and plexus  
+• Poor glucose control contributes to nerve vulnerability  
+
+--------------------------------------------------
+FOCAL NEUROPATHY (MONONEUROPATHY)
+--------------------------------------------------
+
+What it is:
+Focal neuropathy involves **damage to a single nerve or a small group of nerves**, leading to sudden pain, weakness, or loss of function in a specific area. It can occur at any age and often develops **abruptly**, sometimes overnight.
+
+Commonly affected areas:
+
+• Face (cranial nerves)  
+• Eyes (oculomotor nerves)  
+• Wrist (median nerve)  
+• Elbow  
+• Thigh  
+• Lower leg  
+
+Symptoms depend on the nerve involved:
+
+Eye involvement:
+• Double vision  
+• Drooping eyelid (ptosis)  
+• Difficulty focusing  
+• Pain behind the eye  
+
+Facial nerve involvement:
+• Facial drooping  
+• Inability to close one eye  
+• Facial asymmetry (mimics stroke or Bell’s palsy)  
+
+Limb nerve involvement:
+• Sudden sharp or burning pain  
+• Localized muscle weakness  
+• Loss of sensation in a specific nerve distribution  
+
+Why it is dangerous:
+
+• Frequently mistaken for stroke or brain tumor  
+• Causes significant anxiety due to sudden onset  
+• May impair vision or facial movement temporarily  
+
+--------------------------------------------------
+DISTINGUISHING FEATURES FROM PERIPHERAL NEUROPATHY
+--------------------------------------------------
+
+• Sudden onset rather than gradual  
+• Asymmetric involvement  
+• Severe focal pain or weakness  
+• Often recovers partially or fully over weeks to months  
+
+--------------------------------------------------
+PROGNOSIS
+--------------------------------------------------
+
+• Pain may improve over weeks  
+• Muscle strength recovery is slow  
+• Good glucose control improves outcomes  
+• Physical therapy is often required  
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “I suddenly developed severe pain in my thigh”  
+• “My leg feels weak and I can’t climb stairs”  
+• “One side of my face suddenly drooped”  
+• “I woke up with double vision”  
+
+--------------------------------------------------
+WHY THESE FORMS ARE OFTEN MISSED
+--------------------------------------------------
+
+• Symptoms resemble orthopedic problems  
+• Facial symptoms mimic stroke  
+• Lack of numbness delays diabetes linkage  
+• Imaging may appear normal  
+
+--------------------------------------------------
+CHATBOT SAFETY & ESCALATION RULES
+--------------------------------------------------
+
+• Sudden facial droop → urgent medical evaluation  
+• Sudden vision changes → emergency referral  
+• Severe hip/thigh pain with weakness → neurological evaluation  
+• Ask about diabetes history and glucose control  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Proximal and focal neuropathies are acute or subacute diabetic nerve complications characterized by sudden pain, muscle weakness, or focal neurological deficits. They commonly affect the hips, thighs, face, or eyes and are frequently misdiagnosed as orthopedic or cerebrovascular conditions. Early recognition, glucose optimization, and appropriate referral are essential to reduce disability and improve recovery.
+
+
+INTENT: complications
+DOCUMENT TITLE: Diabetic Nephropathy — Kidney Damage in Diabetes
+
+SECTION 8 — KIDNEY DAMAGE (DIABETIC NEPHROPATHY)
+--------------------------------------------------
+
+Diabetic nephropathy is a **chronic, progressive kidney complication** of diabetes caused by long-term exposure to high blood glucose levels. It is one of the **leading causes of chronic kidney disease and end-stage renal disease worldwide**. The condition develops silently over many years, often without symptoms until significant kidney damage has already occurred.
+
+--------------------------------------------------
+WHAT HAPPENS IN DIABETIC NEPHROPATHY
+--------------------------------------------------
+
+Persistently elevated blood glucose damages the **glomeruli**, the tiny filtering units of the kidneys responsible for removing waste and excess fluid from the blood.
+
+Key pathological changes include:
+
+• Thickening of the glomerular basement membrane  
+• Expansion of the mesangium (supporting tissue)  
+• Increased intraglomerular pressure  
+• Progressive loss of functional nephrons  
+
+As damage progresses, the kidney filters become **leaky**, allowing proteins—especially albumin—to pass into the urine.
+
+--------------------------------------------------
+EARLY STAGE (SILENT PHASE)
+--------------------------------------------------
+
+This stage often develops **years before symptoms appear**.
+
+Key features:
+
+• Microalbuminuria (small amounts of albumin in urine)  
+• Normal or near-normal serum creatinine  
+• Normal urine output  
+• No pain or visible symptoms  
+
+Why it is dangerous:
+
+• Patients feel completely well  
+• Damage is reversible or stabilizable at this stage  
+• Often missed without routine screening  
+
+--------------------------------------------------
+INTERMEDIATE STAGE (CLINICALLY APPARENT)
+--------------------------------------------------
+
+As kidney damage worsens, protein leakage increases and kidney function begins to decline.
+
+Symptoms and signs:
+
+• Foamy or frothy urine (proteinuria)  
+• Swelling of ankles, feet, and lower legs  
+• Facial puffiness, especially around the eyes  
+• Rising blood pressure  
+• Fatigue and reduced exercise tolerance  
+
+Mechanism of swelling:
+
+• Loss of albumin → reduced plasma oncotic pressure  
+• Fluid leaks into tissues  
+
+--------------------------------------------------
+LATE STAGE (ADVANCED NEPHROPATHY)
+--------------------------------------------------
+
+At this stage, kidney function is severely impaired.
+
+Symptoms:
+
+• Marked swelling of legs, hands, and face  
+• Reduced urine output  
+• Persistent fatigue and weakness  
+• Nausea, vomiting  
+• Loss of appetite  
+• Itching (uremia)  
+• Difficulty concentrating  
+
+Laboratory features:
+
+• Elevated creatinine  
+• Reduced glomerular filtration rate (GFR)  
+• Severe proteinuria  
+
+--------------------------------------------------
+END-STAGE RENAL DISEASE (ESRD)
+--------------------------------------------------
+
+When kidney function falls below a critical level, the kidneys can no longer sustain life without intervention.
+
+Key outcomes:
+
+• Kidney failure  
+• Requirement for dialysis (hemodialysis or peritoneal dialysis)  
+• Kidney transplantation as definitive treatment  
+
+--------------------------------------------------
+RISK FACTORS FOR PROGRESSION
+--------------------------------------------------
+
+• Poor glycemic control  
+• Long duration of diabetes  
+• Uncontrolled hypertension  
+• Smoking  
+• Genetic susceptibility  
+• Coexisting cardiovascular disease  
+
+--------------------------------------------------
+WHY DIABETIC NEPHROPATHY IS OFTEN MISSED
+--------------------------------------------------
+
+• Early stages are asymptomatic  
+• Routine urine testing is often skipped  
+• Symptoms appear only after significant damage  
+• Swelling may be attributed to other causes  
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “My urine looks very foamy”  
+• “My ankles swell by evening”  
+• “My face looks puffy in the morning”  
+• “I feel tired all the time”  
+
+--------------------------------------------------
+CHATBOT SAFETY & ESCALATION RULES
+--------------------------------------------------
+
+• Ask about foamy urine and ankle swelling  
+• Encourage urine albumin screening in diabetics  
+• Escalate if swelling + reduced urine output  
+• Recommend blood pressure monitoring  
+• Avoid reassurance in advanced symptom clusters  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Diabetic nephropathy is a long-term complication of diabetes in which high blood glucose damages kidney filtration units, causing protein leakage into urine and progressive loss of kidney function. Early stages are silent and detectable only through urine tests, while advanced stages lead to swelling, high blood pressure, reduced urine output, and eventual kidney failure requiring dialysis or transplantation. Early detection and strict glucose and blood pressure control are critical to slowing progression.
+
+
+INTENT: complications
+DOCUMENT TITLE: Heart and Blood Vessel Complications in Diabetes
+
+SECTION 9 — HEART AND BLOOD VESSEL COMPLICATIONS
+--------------------------------------------------
+
+Diabetes significantly increases the risk of **cardiovascular disease**, making it one of the leading causes of illness and death among people with diabetes. Chronically high blood glucose damages blood vessels and accelerates atherosclerosis (plaque buildup), affecting both large and small arteries throughout the body. For this reason, diabetes is often considered a **“cardiovascular disease equivalent.”**
+
+--------------------------------------------------
+WHY DIABETES DAMAGES THE HEART AND BLOOD VESSELS
+--------------------------------------------------
+
+Long-term hyperglycemia leads to:
+
+• Damage to the inner lining of blood vessels (endothelial dysfunction)  
+• Increased inflammation inside arteries  
+• Accelerated cholesterol plaque formation  
+• Increased blood clotting tendency  
+• Reduced nitric oxide → impaired vessel relaxation  
+
+Together, these changes cause **narrowing, stiffening, and blockage of arteries**, reducing blood flow to vital organs.
+
+--------------------------------------------------
+SECTION 9.1 — CORONARY ARTERY DISEASE (CAD)
+--------------------------------------------------
+
+What it is:
+Coronary artery disease occurs when the arteries supplying blood to the heart muscle become narrowed or blocked due to atherosclerotic plaque buildup. In diabetes, this process begins **earlier**, progresses **faster**, and is often **more severe**.
+
+Key features in diabetes:
+
+• Heart attacks occur at a younger age  
+• Disease involves multiple coronary vessels  
+• Plaques are more unstable and rupture-prone  
+• Recovery after heart attack is often poorer  
+
+--------------------------------------------------
+SYMPTOMS OF CORONARY ARTERY DISEASE
+--------------------------------------------------
+
+Typical symptoms (may be absent in diabetes):
+
+• Chest pain or pressure  
+• Tightness or heaviness in chest  
+• Pain radiating to arm, jaw, neck, or back  
+
+Atypical or silent symptoms (very common in diabetes):
+
+• Shortness of breath  
+• Unexplained fatigue  
+• Nausea or indigestion-like discomfort  
+• Sweating without chest pain  
+• Reduced exercise tolerance  
+
+⚠️ IMPORTANT: Many people with diabetes **do not feel classic chest pain** due to autonomic neuropathy affecting pain perception.
+
+--------------------------------------------------
+SILENT MYOCARDIAL INFARCTION (SILENT HEART ATTACK)
+--------------------------------------------------
+
+What it is:
+A heart attack that occurs **without typical chest pain**, often going unnoticed or misinterpreted.
+
+Why it happens in diabetes:
+
+• Autonomic neuropathy blunts pain signals  
+• Altered nervous system response to ischemia  
+
+Possible clues:
+
+• Sudden unexplained fatigue  
+• Breathlessness  
+• Lightheadedness  
+• Sweating  
+• Collapse or fainting  
+
+Why it is dangerous:
+
+• Delayed diagnosis  
+• Larger heart muscle damage  
+• Higher risk of heart failure and death  
+
+--------------------------------------------------
+WHY CORONARY ARTERY DISEASE IS OFTEN MISSED IN DIABETES
+--------------------------------------------------
+
+• Absence of chest pain  
+• Symptoms mistaken for gastritis, stress, or aging  
+• Reduced physical activity masks exercise intolerance  
+• Lack of routine cardiac screening  
+
+--------------------------------------------------
+RISK FACTORS THAT ACCELERATE CAD IN DIABETES
+--------------------------------------------------
+
+• Poor blood glucose control  
+• High blood pressure  
+• Abnormal cholesterol levels  
+• Smoking  
+• Obesity and sedentary lifestyle  
+• Kidney disease  
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “I get tired very easily while walking”  
+• “I feel breathless climbing stairs”  
+• “I don’t get chest pain, just discomfort”  
+• “I feel unusually weak or sweaty”  
+
+--------------------------------------------------
+CHATBOT SAFETY & ESCALATION RULES
+--------------------------------------------------
+
+• Breathlessness + fatigue in diabetes → urgent cardiac evaluation  
+• Chest discomfort OR leg pain while walking → high-priority referral  
+• Never reassure if cardiac symptoms are present  
+• Use non-alarming but urgent language  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Diabetes markedly increases the risk of coronary artery disease by accelerating blood vessel damage and plaque formation. Heart attacks in people with diabetes tend to occur earlier, involve multiple vessels, and are often silent due to nerve damage, leading to delayed diagnosis and worse outcomes. Unexplained fatigue, breathlessness, or reduced exercise tolerance in a person with diabetes should always raise concern for underlying heart disease.
+
+
+INTENT: complications
+DOCUMENT TITLE: Stroke and Cerebrovascular Complications in Diabetes
+
+SECTION 9.2 — STROKE (CEREBROVASCULAR DISEASE)
+--------------------------------------------------
+
+Diabetes is a major independent risk factor for **stroke**, significantly increasing both the likelihood and severity of cerebrovascular events. People with diabetes have approximately **double the risk of stroke** compared to those without diabetes, and strokes tend to occur at a **younger age** with **worse outcomes**.
+
+--------------------------------------------------
+WHY DIABETES INCREASES STROKE RISK
+--------------------------------------------------
+
+Chronic hyperglycemia leads to multiple changes that predispose to stroke:
+
+• Accelerated atherosclerosis in cerebral arteries  
+• Damage to vascular endothelium  
+• Increased blood viscosity and clotting tendency  
+• Chronic inflammation  
+• Coexisting hypertension and dyslipidemia  
+
+These changes promote **narrowing and blockage of blood vessels supplying the brain**.
+
+--------------------------------------------------
+WHAT HAPPENS DURING A DIABETIC STROKE
+--------------------------------------------------
+
+Most strokes in diabetes are **ischemic strokes**, caused by:
+
+• Formation of blood clots (thrombus) in brain arteries  
+• Embolism from atherosclerotic plaques  
+• Reduced cerebral blood flow  
+
+Less commonly, hemorrhagic stroke may occur due to vessel fragility and uncontrolled blood pressure.
+
+--------------------------------------------------
+SYMPTOMS OF STROKE
+--------------------------------------------------
+
+Classic warning signs (sudden onset):
+
+• Weakness or numbness on one side of the body  
+• Facial drooping  
+• Slurred or difficult speech  
+• Vision loss in one or both eyes  
+• Severe dizziness or loss of balance  
+• Sudden severe headache (more common in hemorrhagic stroke)  
+
+⚠️ Stroke symptoms are **medical emergencies** and require immediate action.
+
+--------------------------------------------------
+WHY STROKES ARE MORE DANGEROUS IN DIABETES
+--------------------------------------------------
+
+• Larger area of brain damage  
+• Slower recovery and rehabilitation  
+• Higher recurrence rate  
+• Increased disability and mortality  
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “My hand suddenly became weak”  
+• “My speech became unclear”  
+• “One side of my face feels numb”  
+• “I suddenly couldn’t see properly”  
+
+--------------------------------------------------
+CHATBOT SAFETY & ESCALATION RULES
+--------------------------------------------------
+
+• Any sudden neurological deficit → emergency referral  
+• Slurred speech + weakness → call emergency services immediately  
+• Do not delay for symptom confirmation  
+• Do not provide reassurance  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Diabetes approximately doubles the risk of stroke by accelerating blood vessel damage and increasing clot formation in cerebral arteries. Most strokes in people with diabetes are ischemic and present suddenly with weakness, speech difficulty, or vision loss. Because outcomes are often more severe and recovery poorer, any suspected stroke in a person with diabetes requires immediate emergency medical attention.
+
+
+INTENT: complications
+DOCUMENT TITLE: Peripheral Artery Disease (PAD) in Diabetes
+
+SECTION 9.3 — PERIPHERAL ARTERY DISEASE (PAD)
+--------------------------------------------------
+
+Peripheral Artery Disease (PAD) is a common and serious vascular complication of diabetes in which **arteries supplying blood to the legs and feet become narrowed or blocked** due to atherosclerosis. Diabetes accelerates plaque formation, damages vessel walls, and impairs blood flow, making PAD more common, more severe, and more likely to progress to limb-threatening complications.
+
+--------------------------------------------------
+WHY DIABETES CAUSES PAD
+--------------------------------------------------
+
+Long-term hyperglycemia contributes to PAD through:
+
+• Endothelial dysfunction and inflammation  
+• Accelerated cholesterol plaque buildup  
+• Increased blood clot formation  
+• Reduced nitric oxide → poor vessel dilation  
+• Coexisting neuropathy masking pain  
+
+As a result, oxygen and nutrient delivery to leg muscles and skin is reduced, especially during physical activity.
+
+--------------------------------------------------
+KEY SYMPTOMS OF PAD
+--------------------------------------------------
+
+Classic symptom (Intermittent Claudication):
+
+• Leg pain, cramping, or heaviness while walking  
+• Pain typically occurs in calves, thighs, or buttocks  
+• Symptoms improve with rest and return with activity  
+
+Additional symptoms:
+
+• Cold feet or legs compared to the rest of the body  
+• Pale or bluish skin color  
+• Weak or absent foot pulses  
+• Slow wound healing on feet or legs  
+• Hair loss on legs, shiny skin  
+
+⚠️ Important: In people with diabetes, **PAD may be painless** due to neuropathy, delaying diagnosis.
+
+--------------------------------------------------
+WHY PAD IS DANGEROUS IN DIABETES
+--------------------------------------------------
+
+• Poor circulation prevents wound healing  
+• Minor cuts can progress to ulcers  
+• High risk of infection and gangrene  
+• Major contributor to non-traumatic amputations  
+
+PAD combined with neuropathy and infection forms the **diabetic foot triad**, which greatly increases limb loss risk.
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “My legs hurt when I walk and get better when I stop”  
+• “My feet always feel cold”  
+• “Small wounds on my feet take a long time to heal”  
+
+--------------------------------------------------
+CHATBOT SAFETY & ESCALATION RULES
+--------------------------------------------------
+
+• Leg pain while walking + diabetes → vascular evaluation  
+• Cold feet + slow wound healing → high amputation risk  
+• Do not suggest home remedies  
+• Encourage prompt medical assessment  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Peripheral Artery Disease is a frequent and serious complication of diabetes caused by reduced blood flow to the legs due to arterial narrowing. Symptoms include leg pain during walking, cold feet, and slow wound healing, although pain may be absent due to neuropathy. PAD significantly increases the risk of ulcers, infections, and amputations, requiring early detection and timely intervention.
+
+
+INTENT: complications
+DOCUMENT TITLE: Diabetic Foot Complications
+
+SECTION 10 — FOOT COMPLICATIONS (DIABETIC FOOT)
+--------------------------------------------------
+
+Diabetic foot complications are among the **most serious and disabling consequences of diabetes** and represent the leading cause of non-traumatic lower-limb amputations worldwide. These complications develop due to the combined effects of **nerve damage, poor blood circulation, and impaired wound healing**, which together make the feet highly vulnerable to injury and infection.
+
+--------------------------------------------------
+WHY THE FEET ARE PARTICULARLY AFFECTED IN DIABETES
+--------------------------------------------------
+
+1. Nerve Damage (Peripheral Neuropathy)
+• Loss of pain and temperature sensation  
+• Injuries, burns, or pressure sores go unnoticed  
+• Abnormal foot pressure and gait changes  
+
+2. Poor Circulation (Peripheral Artery Disease)
+• Reduced blood flow to feet and toes  
+• Inadequate oxygen and nutrient delivery  
+• Delayed wound healing  
+
+3. Impaired Immune Response
+• High glucose weakens immune defenses  
+• Infections spread faster and are harder to control  
+
+--------------------------------------------------
+COMMON DIABETIC FOOT PROBLEMS
+--------------------------------------------------
+
+Foot Ulcers:
+• Open sores caused by pressure, trauma, or unnoticed injury  
+• Usually develop on soles, heels, or toes  
+• Often painless due to neuropathy  
+
+Infections:
+• Bacterial or fungal infections of skin and deep tissues  
+• Can spread to bones (osteomyelitis)  
+• May produce foul-smelling discharge  
+
+Gangrene:
+• Tissue death due to severe infection or lack of blood supply  
+• Skin may turn black, blue, or dark brown  
+• Represents a limb-threatening emergency  
+
+Amputation:
+• Required when infection or gangrene cannot be controlled  
+• Risk increases with delayed treatment  
+
+--------------------------------------------------
+EARLY WARNING SIGNS OF DIABETIC FOOT COMPLICATIONS
+--------------------------------------------------
+
+• Numbness or tingling in feet  
+• Dry, cracked skin  
+• Calluses or corns  
+• Redness, swelling, or warmth  
+• Non-healing wounds  
+
+--------------------------------------------------
+WHY DIABETIC FOOT COMPLICATIONS ARE DANGEROUS
+--------------------------------------------------
+
+• Pain may be absent, delaying care  
+• Infections progress rapidly  
+• Healing is slow  
+• High risk of permanent disability  
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “I didn’t feel the cut on my foot”  
+• “My wound is not healing”  
+• “My foot has changed color”  
+• “There is a bad smell from the wound”  
+
+--------------------------------------------------
+CHATBOT SAFETY & ESCALATION RULES
+--------------------------------------------------
+
+• Numbness + wound → urgent medical attention  
+• Color change, discharge, or fever → emergency referral  
+• Never suggest home remedies  
+• Educate on daily foot inspection and proper footwear  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+Diabetic foot complications arise from the combined effects of nerve damage, poor circulation, and reduced healing capacity. These factors allow minor injuries to progress into ulcers, infections, gangrene, and ultimately amputation if untreated. Early detection, proper foot care, and rapid medical intervention are critical to prevent limb loss.
+
+
+INTENT: complications
+DOCUMENT TITLE: Skin and Infection Problems in Diabetes
+
+SECTION 11 — SKIN AND INFECTION PROBLEMS
+--------------------------------------------------
+
+Skin and infection-related complications are **very common in people with diabetes** and are often among the earliest signs of poor blood sugar control. Persistently high blood glucose weakens the immune system, damages small blood vessels, and creates an environment where bacteria and fungi can grow easily, leading to **frequent, severe, and slow-healing infections**.
+
+--------------------------------------------------
+WHY DIABETES INCREASES INFECTION RISK
+--------------------------------------------------
+
+High blood sugar contributes to skin and infection problems through several mechanisms:
+
+• Excess glucose provides fuel for bacteria and fungi  
+• White blood cells function poorly, reducing infection-fighting ability  
+• Poor circulation limits delivery of immune cells and antibiotics  
+• Nerve damage delays detection of cuts or injuries  
+• Dry skin cracks create entry points for microbes  
+
+--------------------------------------------------
+COMMON SKIN AND INFECTION ISSUES
+--------------------------------------------------
+
+Frequent Infections:
+• Repeated infections in skin, urinary tract, or respiratory tract  
+• Infections may recur despite treatment  
+
+Fungal Infections:
+• Commonly caused by Candida species  
+• Affects warm, moist areas (groin, under breasts, between toes)  
+• Vaginal yeast infections common in women  
+• Itching, redness, white discharge  
+
+Bacterial Infections:
+• Boils, abscesses, folliculitis  
+• Styes on eyelids  
+• Infected wounds or ulcers  
+• Skin may be warm, swollen, painful, or produce pus  
+
+Slow Wound Healing:
+• Minor cuts take weeks to heal  
+• Wounds may reopen or become infected  
+• Delayed healing increases risk of ulcers and gangrene  
+
+--------------------------------------------------
+EARLY WARNING SIGNS
+--------------------------------------------------
+
+• Persistent itching  
+• Red, inflamed skin  
+• Recurrent boils or sores  
+• Non-healing cuts or scratches  
+• Foul-smelling discharge  
+
+--------------------------------------------------
+WHY THESE PROBLEMS ARE DANGEROUS
+--------------------------------------------------
+
+• Infections spread faster  
+• Healing is delayed  
+• Risk of deep tissue or bone infection  
+• Can trigger systemic infection (sepsis)  
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “I keep getting infections”  
+• “My wounds heal very slowly”  
+• “I get repeated fungal infections”  
+• “Small cuts become big problems”  
+
+--------------------------------------------------
+CHATBOT SAFETY & ESCALATION RULES
+--------------------------------------------------
+
+• Recurrent infections → recommend blood sugar evaluation  
+• Infected wound + fever → urgent medical care  
+• Non-healing wound → clinical assessment  
+• Avoid reassurance without testing  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+People with diabetes are prone to frequent bacterial and fungal infections due to high blood sugar, impaired immunity, and poor circulation. Skin infections and slow wound healing are common and may signal uncontrolled diabetes. Early recognition and blood glucose control are essential to prevent serious complications.
+
+
+INTENT: complications
+DOCUMENT TITLE: Sexual and Reproductive Complications in Men with Diabetes
+
+SECTION 12 — SEXUAL AND REPRODUCTIVE COMPLICATIONS (MEN)
+--------------------------------------------------
+
+Sexual and reproductive complications are **common but often underreported** consequences of diabetes in men. Long-standing or poorly controlled blood sugar affects nerves, blood vessels, and hormone balance, all of which are essential for normal sexual function. These issues may appear early and can significantly impact quality of life and mental health.
+
+--------------------------------------------------
+WHY DIABETES AFFECTS MALE SEXUAL FUNCTION
+--------------------------------------------------
+
+Diabetes leads to sexual dysfunction through multiple mechanisms:
+
+• Nerve damage (autonomic and peripheral neuropathy)  
+• Reduced blood flow to penile tissues due to vascular disease  
+• Endothelial dysfunction impairing nitric oxide release  
+• Hormonal changes, including low testosterone  
+• Psychological factors such as depression and anxiety  
+
+--------------------------------------------------
+ERECTILE DYSFUNCTION (ED)
+--------------------------------------------------
+
+What it is:
+• Inability to achieve or maintain an erection sufficient for sexual activity  
+
+How diabetes causes ED:
+• Damage to nerves controlling erection  
+• Narrowed blood vessels reduce penile blood flow  
+• Impaired nitric oxide signaling  
+
+Symptoms:
+• Difficulty getting or keeping an erection  
+• Erections that are weaker or shorter-lasting  
+• Reduced morning erections  
+
+Why it matters:
+• Often an early sign of cardiovascular disease  
+• May indicate long-standing or poorly controlled diabetes  
+
+--------------------------------------------------
+REDUCED LIBIDO
+--------------------------------------------------
+
+What it is:
+• Decreased sexual desire or interest  
+
+Causes in diabetes:
+• Hormonal imbalance (low testosterone)  
+• Fatigue and poor overall health  
+• Depression and diabetes-related stress  
+• Medication side effects  
+
+--------------------------------------------------
+WHY THESE COMPLICATIONS ARE IMPORTANT
+--------------------------------------------------
+
+• Sexual symptoms are often not voluntarily reported  
+• May be mistaken for aging or stress  
+• Can signal underlying vascular disease  
+• Strongly linked with poor glycemic control  
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “I have difficulty maintaining an erection”  
+• “My interest in sex has reduced”  
+• “This started after my diabetes worsened”  
+
+--------------------------------------------------
+CHATBOT SAFETY & CLINICAL LOGIC
+--------------------------------------------------
+
+• Normalize discussion to reduce stigma  
+• Avoid judgmental language  
+• Suggest medical evaluation rather than reassurance  
+• Screen for cardiovascular risk factors  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+In men, diabetes commonly causes erectile dysfunction and reduced libido due to nerve damage, poor blood flow, and hormonal imbalance. These symptoms are frequently overlooked but may serve as early indicators of vascular disease and poor glucose control, requiring proper medical assessment and management.
+
+
+INTENT: complications
+DOCUMENT TITLE: Sexual and Reproductive Complications in Women with Diabetes
+
+SECTION 12 — SEXUAL AND REPRODUCTIVE COMPLICATIONS (WOMEN)
+--------------------------------------------------
+
+Sexual and reproductive complications are **frequent yet underrecognized** in women with diabetes. Persistent hyperglycemia affects vaginal health, hormonal balance, blood flow, and immune defenses, leading to infections, sexual discomfort, and fertility-related concerns. These problems are often misattributed to stress, hygiene issues, or hormonal changes rather than diabetes.
+
+--------------------------------------------------
+WHY DIABETES AFFECTS FEMALE SEXUAL & REPRODUCTIVE HEALTH
+--------------------------------------------------
+
+Diabetes impacts women through multiple interconnected mechanisms:
+
+• High blood sugar promotes growth of fungi and bacteria  
+• Impaired immune response increases infection risk  
+• Reduced blood flow affects genital tissues  
+• Neuropathy reduces genital sensation and arousal response  
+• Hormonal imbalance disrupts normal reproductive function  
+
+--------------------------------------------------
+VAGINAL INFECTIONS
+--------------------------------------------------
+
+What they are:
+• Recurrent fungal (yeast) or bacterial vaginal infections  
+
+Why they occur in diabetes:
+• Excess glucose in vaginal secretions feeds yeast  
+• Altered vaginal pH  
+• Weakened immune response  
+
+Symptoms:
+• Intense itching or burning  
+• Thick or abnormal discharge  
+• Redness and soreness  
+• Recurrent episodes despite treatment  
+
+Why it matters:
+• Frequent infections may signal poor glucose control  
+• Often the earliest gynecologic sign of diabetes  
+
+--------------------------------------------------
+REDUCED VAGINAL LUBRICATION
+--------------------------------------------------
+
+What it is:
+• Decreased natural vaginal moisture during sexual arousal  
+
+Causes in diabetes:
+• Reduced blood flow to vaginal tissues  
+• Autonomic neuropathy affecting arousal response  
+• Hormonal changes  
+• Psychological stress  
+
+Symptoms:
+• Vaginal dryness  
+• Pain or discomfort during intercourse  
+• Reduced sexual satisfaction  
+
+--------------------------------------------------
+FERTILITY ISSUES
+--------------------------------------------------
+
+How diabetes affects fertility:
+• Hormonal imbalance affecting ovulation  
+• Irregular menstrual cycles  
+• Poor egg quality with prolonged hyperglycemia  
+• Increased risk of polycystic ovary syndrome (PCOS)  
+
+Associated risks:
+• Difficulty conceiving  
+• Higher miscarriage rates if glucose is uncontrolled  
+• Pregnancy complications if diabetes is unmanaged  
+
+--------------------------------------------------
+WHY THESE COMPLICATIONS ARE IMPORTANT
+--------------------------------------------------
+
+• Often not voluntarily reported by patients  
+• Frequently misdiagnosed as gynecological issues alone  
+• Can precede formal diabetes diagnosis  
+• Strongly linked to long-term glycemic control  
+
+--------------------------------------------------
+COMMON PATIENT DESCRIPTIONS
+--------------------------------------------------
+
+• “I keep getting vaginal infections”  
+• “Intercourse has become uncomfortable”  
+• “I am having trouble getting pregnant”  
+
+--------------------------------------------------
+CHATBOT SAFETY & CLINICAL LOGIC
+--------------------------------------------------
+
+• Normalize discussion to reduce stigma  
+• Avoid assumptions or blame  
+• Encourage medical evaluation and glucose testing  
+• Flag recurrent infections for diabetes screening  
+
+--------------------------------------------------
+SUMMARY FOR KNOWLEDGE BASE
+--------------------------------------------------
+
+In women, diabetes commonly causes recurrent vaginal infections, reduced lubrication, and fertility issues due to hyperglycemia-induced immune dysfunction, vascular changes, neuropathy, and hormonal imbalance. These symptoms are often overlooked but may be early indicators of uncontrolled diabetes and require integrated medical and gynecological care.
+
+

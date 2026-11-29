@@ -1,0 +1,3330 @@
+DOCUMENT 10
+HbA1c (GLYCATED HEMOGLOBIN)
+(INTENT: TEST / REPORTS / DIAGNOSIS)
+
+--------------------------------------------------
+DEFINITION
+
+HbA1c (glycated hemoglobin) measures the percentage of hemoglobin
+that has glucose attached to it.
+
+It reflects the average blood glucose level over the previous
+8–12 weeks (approximately 2–3 months).
+
+Red blood cells live for ~120 days,
+so HbA1c represents long-term glucose exposure.
+
+--------------------------------------------------
+WHY HbA1c EXISTS (CLINICAL PURPOSE)
+
+HbA1c answers the question:
+"How high has the blood sugar been over time?"
+
+It is used to:
+Diagnose diabetes
+Diagnose prediabetes
+Monitor long-term glucose control
+Assess effectiveness of treatment
+Estimate risk of complications
+
+--------------------------------------------------
+HOW HbA1c IS FORMED (BIOLOGICAL BASIS)
+
+Glucose in blood binds irreversibly to hemoglobin.
+Higher glucose → more glycation.
+Once hemoglobin is glycated, it stays that way
+until the red blood cell is destroyed.
+
+This process is:
+Non-enzymatic
+Proportional to glucose concentration
+Unaffected by daily fluctuations
+
+--------------------------------------------------
+WHEN HbA1c IS USED
+
+Initial diabetes screening
+Diagnosis of diabetes
+Follow-up of known diabetes
+Monitoring therapy response
+Assessing compliance to treatment
+Predicting complication risk
+
+--------------------------------------------------
+WHEN HbA1c IS PREFERRED OVER OTHER TESTS
+
+When fasting is inconvenient
+When daily glucose varies widely
+When long-term control needs assessment
+When patient has fluctuating sugars
+
+--------------------------------------------------
+WHEN HbA1c SHOULD NOT BE USED ALONE
+
+Suspected Type 1 diabetes with acute symptoms
+Pregnancy (gestational diabetes)
+Acute illness or stress
+Rapid-onset hyperglycemia
+Children with symptoms
+
+--------------------------------------------------
+DIAGNOSTIC INTERPRETATION (ADA / WHO)
+
+Normal glucose regulation:
+<5.7%
+
+Prediabetes:
+5.7–6.4%
+
+Diabetes mellitus:
+≥6.5%
+
+--------------------------------------------------
+IMPORTANT DIAGNOSTIC RULE
+
+In asymptomatic individuals:
+Diagnosis requires repeat testing on another day.
+
+In symptomatic individuals:
+One HbA1c ≥6.5% may be sufficient.
+
+--------------------------------------------------
+WHAT HbA1c TELLS ABOUT GLUCOSE LEVELS
+
+Approximate correlation:
+HbA1c 6% → Average glucose ~126 mg/dL
+HbA1c 7% → Average glucose ~154 mg/dL
+HbA1c 8% → Average glucose ~183 mg/dL
+HbA1c 9% → Average glucose ~212 mg/dL
+
+Each 1% rise in HbA1c
+≈ 28–30 mg/dL increase in average glucose.
+
+--------------------------------------------------
+CLINICAL MEANING OF HbA1c VALUES
+
+Low HbA1c:
+Good control or frequent hypoglycemia
+
+High HbA1c:
+Poor long-term control
+Higher complication risk
+
+Very high HbA1c (>10%):
+Severe uncontrolled diabetes
+
+--------------------------------------------------
+ADVANTAGES OF HbA1c
+
+No fasting required
+Unaffected by short-term diet
+Unaffected by stress or exercise
+Single blood sample
+Reflects long-term exposure
+
+--------------------------------------------------
+LIMITATIONS AND FALSE RESULTS
+
+HbA1c may be falsely LOW in:
+Hemolytic anemia
+Recent blood loss
+Chronic kidney disease (advanced)
+Pregnancy (late stages)
+
+HbA1c may be falsely HIGH in:
+Iron deficiency anemia
+Vitamin B12 deficiency
+Hemoglobin variants
+Alcoholism
+
+--------------------------------------------------
+HEMOGLOBINOPATHIES & HbA1c
+
+Conditions like:
+Sickle cell disease
+Thalassemia
+Hemoglobin variants
+
+May interfere with HbA1c accuracy.
+
+Chatbot rule:
+If HbA1c does not match glucose values,
+recommend alternative testing.
+
+--------------------------------------------------
+HbA1c VS OTHER TESTS
+
+HbA1c:
+Long-term average
+
+Fasting glucose:
+Snapshot value
+
+Post-meal glucose:
+Meal response
+
+OGTT:
+Early post-prandial abnormality
+
+CGM:
+Daily glucose patterns
+
+--------------------------------------------------
+MONITORING FREQUENCY (GENERAL GUIDANCE)
+
+Stable, well-controlled diabetes:
+Every 6 months
+
+Uncontrolled or therapy change:
+Every 3 months
+
+--------------------------------------------------
+CHATBOT SAFETY & EDUCATION RULES
+
+Explain HbA1c in simple terms:
+"Average sugar of last 3 months"
+
+Clarify that:
+One good day does not lower HbA1c
+One bad day does not raise HbA1c
+
+Do not reassure falsely if HbA1c is high
+Advise confirmatory testing if doubt exists
+
+--------------------------------------------------
+CHATBOT DECISION LOGIC
+
+IF HbA1c ≥6.5%
+→ Diagnose diabetes
+→ Recommend baseline evaluation
+
+IF HbA1c 5.7–6.4%
+→ Diagnose prediabetes
+→ Advise lifestyle modification
+
+IF HbA1c normal but symptoms present
+→ Recommend OGTT or CGM
+
+IF HbA1c inconsistent with glucose
+→ Suspect lab interference
+
+--------------------------------------------------
+PATIENT-FRIENDLY CHATBOT EXPLANATION
+
+"This test shows your average blood sugar
+over the last 2–3 months,
+not just one day."
+
+--------------------------------------------------
+COMMON USER QUESTIONS CHATBOT MUST HANDLE
+
+"What is HbA1c?"
+"Why fasting not needed for HbA1c?"
+"My sugar is normal today but HbA1c high"
+"How often should HbA1c be checked?"
+
+--------------------------------------------------
+INDEXING TAGS (FOR RAG)
+
+test:HbA1c
+test:glycated_hemoglobin
+diagnosis:prediabetes
+diagnosis:diabetes
+monitoring:long_term
+severity:low/moderate/high
+
+--------------------------------------------------
+END OF DOCUMENT 5
+HbA1c (GLYCATED HEMOGLOBIN)
+
+
+DOCUMENT 11
+URINE TESTS FOR DIABETES
+(INTENT: TEST / REPORTS / DIAGNOSIS)
+
+--------------------------------------------------
+PURPOSE OF URINE TESTS IN DIABETES
+
+Urine tests are supportive tests in diabetes.
+They do NOT diagnose diabetes on their own,
+but provide important clues about:
+
+Presence of high blood glucose
+Insulin deficiency
+Risk of diabetic ketoacidosis (DKA)
+Early kidney damage
+Disease severity and complications
+
+Urine tests are especially useful in:
+Emergency situations
+Resource-limited settings
+Initial screening
+Monitoring complications
+
+--------------------------------------------------
+WHY GLUCOSE AND KETONES APPEAR IN URINE
+
+Normal kidneys reabsorb all glucose.
+When blood glucose exceeds renal threshold
+(~180 mg/dL), glucose spills into urine.
+
+Ketones appear when:
+Insulin is absent or insufficient
+Body burns fat instead of glucose
+Acidic byproducts accumulate
+
+--------------------------------------------------
+URINE GLUCOSE TEST
+
+DEFINITION
+
+Detects presence of glucose in urine (glycosuria).
+
+MECHANISM
+
+Blood glucose rises above renal threshold
+Kidneys cannot reabsorb all glucose
+Glucose appears in urine
+
+INTERPRETATION
+
+Negative:
+Normal or controlled glucose
+
+Positive:
+Blood glucose usually >180 mg/dL
+
+Strongly positive:
+Severe hyperglycemia
+
+CLINICAL MEANING
+
+Suggests uncontrolled diabetes
+Suggests missed insulin or medication
+Suggests stress hyperglycemia
+
+LIMITATIONS
+
+Renal threshold varies by person
+Normal glucose may still appear in urine in pregnancy
+Does not detect mild hyperglycemia
+Cannot quantify exact blood glucose
+
+CHATBOT RULE
+
+Urine glucose ≠ diagnosis
+Blood tests are required
+
+--------------------------------------------------
+URINE KETONE TEST
+
+DEFINITION
+
+Detects ketone bodies in urine:
+Acetoacetate
+Acetone
+
+MECHANISM
+
+Insulin deficiency → fat breakdown
+Ketones produced in liver
+Excreted via urine
+
+WHEN KETONES APPEAR
+
+Type 1 diabetes
+Diabetic ketoacidosis (DKA)
+Prolonged fasting
+Severe illness or infection
+Missed insulin doses
+
+INTERPRETATION
+
+Negative:
+No ketone production
+
+Trace / Small:
+Early ketosis
+
+Moderate to Large:
+High risk of DKA
+Medical emergency
+
+CHATBOT EMERGENCY RULE
+
+High glucose + ketones
+→ Immediate medical attention
+
+--------------------------------------------------
+BLOOD VS URINE KETONES
+
+Blood ketones:
+More accurate
+Detect early DKA
+
+Urine ketones:
+Delayed reflection
+Useful for screening
+
+Chatbot insight:
+Blood ketones preferred in emergencies
+
+--------------------------------------------------
+MICROALBUMIN / PROTEINURIA TEST
+
+DEFINITION
+
+Detects small amounts of albumin in urine
+that are not visible on routine dipstick.
+
+PURPOSE
+
+Early detection of diabetic kidney disease
+Monitoring long-term complications
+Assess cardiovascular risk
+
+INTERPRETATION (ALBUMIN-TO-CREATININE RATIO)
+
+Normal:
+<30 mg/g
+
+Microalbuminuria:
+30–300 mg/g
+
+Macroalbuminuria:
+>300 mg/g
+
+CLINICAL SIGNIFICANCE
+
+Early nephropathy (reversible)
+Predicts future kidney failure
+Associated with hypertension
+
+--------------------------------------------------
+WHY MICROALBUMIN IS IMPORTANT
+
+Appears before creatinine rises
+Early intervention can prevent progression
+Guides ACE inhibitor or ARB therapy
+
+--------------------------------------------------
+LIMITATIONS OF URINE PROTEIN TESTS
+
+Affected by:
+Exercise
+Fever
+Infection
+Dehydration
+
+Requires repeat confirmation
+
+--------------------------------------------------
+WHEN URINE TESTS ARE USED
+
+Initial diabetes evaluation
+Emergency assessment
+Monitoring Type 1 diabetes
+Monitoring complications
+Pregnancy screening
+
+--------------------------------------------------
+WHEN URINE TESTS ARE NOT SUFFICIENT
+
+Diagnosis of diabetes
+Assessing long-term control
+Classifying diabetes type
+
+--------------------------------------------------
+CHATBOT GUIDANCE LOGIC
+
+IF urine glucose positive
+→ Recommend blood glucose testing
+
+IF urine ketones positive
+→ Assess symptoms urgently
+
+IF microalbumin positive
+→ Recommend repeat test and nephrology follow-up
+
+--------------------------------------------------
+COMMON USER QUESTIONS CHATBOT MUST HANDLE
+
+"Why is sugar coming in urine?"
+"Are urine tests enough to diagnose diabetes?"
+"What do ketones in urine mean?"
+"Is protein in urine dangerous?"
+
+--------------------------------------------------
+PATIENT-FRIENDLY CHATBOT EXPLANATION
+
+"Urine tests give warning signs,
+but blood tests confirm diabetes."
+
+--------------------------------------------------
+INDEXING TAGS (FOR RAG)
+
+test:urine_glucose
+test:urine_ketones
+test:microalbumin
+complication:kidney
+emergency:DKA
+severity:low/moderate/high
+
+--------------------------------------------------
+END OF DOCUMENT 11
+URINE TESTS FOR DIABETES
+
+
+DOCUMENT 12
+OTHER DIAGNOSTIC & MONITORING TESTS IN DIABETES
+(INTENT: TEST / REPORTS / DIAGNOSIS)
+
+--------------------------------------------------
+PURPOSE OF THESE TESTS
+
+These tests are used when:
+Routine glucose tests are insufficient
+Diabetes type is unclear
+Hypoglycemia needs explanation
+Glucose variability is suspected
+HbA1c is unreliable
+Advanced monitoring is required
+
+They help answer questions such as:
+How glucose behaves throughout the day
+Is diabetes autoimmune or not
+Is the pancreas producing insulin
+What is the short-term glucose trend
+
+--------------------------------------------------
+1. CONTINUOUS GLUCOSE MONITORING (CGM)
+
+DEFINITION
+
+CGM measures glucose continuously using
+interstitial fluid via a subcutaneous sensor.
+
+Readings are taken every 5–15 minutes
+and displayed as trends rather than single values.
+
+--------------------------------------------------
+WHAT CGM MEASURES
+
+24-hour glucose profile
+Post-meal glucose spikes
+Night-time glucose levels
+Dawn phenomenon
+Glycemic variability
+Time in range (TIR)
+
+--------------------------------------------------
+WHEN CGM IS USED
+
+Type 1 diabetes
+Insulin-treated Type 2 diabetes
+Recurrent hypoglycemia
+Hypoglycemia unawareness
+Unexplained glucose fluctuations
+Pregnancy with diabetes
+Suspected nocturnal hypoglycemia
+
+--------------------------------------------------
+DIAGNOSTIC VALUE OF CGM
+
+Normal fasting glucose but high post-meal spikes
+Asymptomatic hypoglycemia
+Hidden nocturnal hypoglycemia
+Stress-related glucose rises
+
+Chatbot insight:
+CGM identifies patterns, not diagnosis alone.
+
+--------------------------------------------------
+LIMITATIONS OF CGM
+
+Measures interstitial glucose, not blood
+Lag time during rapid glucose changes
+Requires calibration (some models)
+Cost and availability issues
+
+--------------------------------------------------
+CHATBOT SAFETY RULE
+
+CGM data should be interpreted by clinician
+if extreme highs or lows are present.
+
+--------------------------------------------------
+2. FRUCTOSAMINE TEST
+
+DEFINITION
+
+Measures glycated serum proteins
+(mainly albumin).
+
+Reflects average glucose over
+previous 2–3 weeks.
+
+--------------------------------------------------
+WHY FRUCTOSAMINE EXISTS
+
+Red blood cells live 120 days
+HbA1c may be unreliable in some conditions
+
+Fructosamine is used when:
+Rapid glucose changes occur
+Short-term control needs assessment
+HbA1c is inaccurate
+
+--------------------------------------------------
+WHEN FRUCTOSAMINE IS USED
+
+Hemoglobinopathies
+Anemia
+Recent blood transfusion
+Pregnancy
+Chronic kidney disease
+Rapid treatment changes
+
+--------------------------------------------------
+INTERPRETATION (GENERAL)
+
+Lower value:
+Better recent control
+
+Higher value:
+Poor short-term control
+
+--------------------------------------------------
+LIMITATIONS OF FRUCTOSAMINE
+
+Affected by:
+Low albumin
+Liver disease
+Nephrotic syndrome
+Thyroid disorders
+
+Not standardized globally
+
+--------------------------------------------------
+3. AUTOANTIBODY TESTS (TYPE 1 DIABETES)
+
+PURPOSE
+
+Detect autoimmune destruction of pancreatic
+beta cells.
+
+--------------------------------------------------
+MAJOR AUTOANTIBODIES
+
+GAD65 antibodies
+IA-2 antibodies
+ZnT8 antibodies
+Islet Cell Antibodies (ICA)
+
+--------------------------------------------------
+WHEN AUTOANTIBODIES ARE TESTED
+
+Children with diabetes
+Lean adults with diabetes
+Rapid progression to insulin
+Poor response to oral drugs
+Suspected LADA
+
+--------------------------------------------------
+INTERPRETATION
+
+Positive antibodies:
+Type 1 diabetes
+LADA
+
+Negative antibodies:
+Type 2 diabetes
+MODY (consider genetic testing)
+
+--------------------------------------------------
+CHATBOT RULE
+
+Autoantibodies indicate immune cause,
+not lifestyle-related diabetes.
+
+--------------------------------------------------
+4. C-PEPTIDE TEST
+
+DEFINITION
+
+C-peptide is released in equal amounts
+with endogenous insulin production.
+
+Injected insulin does not produce C-peptide.
+
+--------------------------------------------------
+WHY C-PEPTIDE IS IMPORTANT
+
+Determines whether pancreas
+is producing insulin.
+
+Answers:
+"Does the body make insulin?"
+
+--------------------------------------------------
+WHEN C-PEPTIDE IS USED
+
+Differentiating Type 1 vs Type 2 diabetes
+Early insulin requirement
+Recurrent hypoglycemia
+Suspected insulinoma
+Unclear diabetes classification
+
+--------------------------------------------------
+INTERPRETATION
+
+Low C-peptide:
+Type 1 diabetes
+Advanced Type 2 diabetes
+
+Normal C-peptide:
+Prediabetes
+Early Type 2 diabetes
+
+High C-peptide:
+Insulin resistance
+Obesity-related diabetes
+
+--------------------------------------------------
+FASTING VS STIMULATED C-PEPTIDE
+
+Fasting:
+Baseline insulin secretion
+
+Stimulated:
+Pancreatic reserve capacity
+
+--------------------------------------------------
+CHATBOT SAFETY LOGIC
+
+Low glucose + high insulin
+→ Dangerous hypoglycemia
+
+Low glucose + low C-peptide
+→ Insulin overdose unlikely
+
+--------------------------------------------------
+WHY MULTIPLE TESTS ARE NEEDED
+
+Each test answers a different question:
+Glucose level now
+Glucose trend over time
+Immune cause
+Insulin production
+Variability and patterns
+
+--------------------------------------------------
+COMMON USER QUESTIONS CHATBOT MUST HANDLE
+
+"Why do I need so many tests?"
+"Is CGM better than blood sugar tests?"
+"Why HbA1c is not enough?"
+"What does C-peptide mean?"
+
+--------------------------------------------------
+PATIENT-FRIENDLY CHATBOT EXPLANATION
+
+"No single test explains diabetes completely.
+Each test gives one piece of the full picture."
+
+--------------------------------------------------
+INDEXING TAGS (FOR RAG)
+
+test:CGM
+test:fructosamine
+test:autoantibodies
+test:c_peptide
+diagnosis:type1
+diagnosis:type2
+monitoring:advanced
+
+--------------------------------------------------
+END OF DOCUMENT 12
+OTHER DIAGNOSTIC & MONITORING TESTS
+
+
+DOCUMENT 13
+INTERPRETATION, FOLLOW-UP, AND URGENCY IN DIABETES TESTING
+(INTENT: TEST / REPORTS / DIAGNOSIS)
+
+--------------------------------------------------
+PURPOSE OF THIS DOCUMENT
+
+This document defines how test results should be:
+Interpreted
+Explained to users
+Triaged for urgency
+Mapped to follow-up actions
+
+It enables the chatbot to:
+Avoid false reassurance
+Prevent missed emergencies
+Guide next clinical steps
+Educate users clearly and safely
+
+--------------------------------------------------
+CORE INTERPRETATION PRINCIPLES
+
+Diabetes diagnosis is based on:
+Validated thresholds
+Clinical context
+Symptoms
+Repeat confirmation when needed
+
+No single test should be interpreted
+without considering symptoms and risk.
+
+--------------------------------------------------
+BASIC INTERPRETATION GUIDELINES
+
+FASTING PLASMA GLUCOSE (FPG)
+
+<100 mg/dL:
+Normal
+
+100–125 mg/dL:
+Prediabetes (Impaired fasting glucose)
+
+≥126 mg/dL:
+Diabetes (confirm on repeat testing)
+
+Chatbot rule:
+Asymptomatic → repeat test required
+Symptomatic → proceed to diagnosis
+
+--------------------------------------------------
+RANDOM PLASMA GLUCOSE (RPG / RBS)
+
+<140 mg/dL:
+Usually normal
+
+140–199 mg/dL:
+Indeterminate, needs further testing
+
+≥200 mg/dL WITH symptoms:
+Diagnostic for diabetes
+
+Chatbot rule:
+Symptoms + ≥200 mg/dL
+→ urgent medical attention
+
+--------------------------------------------------
+ORAL GLUCOSE TOLERANCE TEST (OGTT)
+
+2-hour value:
+
+<140 mg/dL:
+Normal
+
+140–199 mg/dL:
+Prediabetes (Impaired glucose tolerance)
+
+≥200 mg/dL:
+Diabetes confirmed
+
+Chatbot rule:
+OGTT ≥200 mg/dL
+→ diagnosis confirmed
+
+--------------------------------------------------
+HbA1c INTERPRETATION
+
+<5.7%:
+Normal
+
+5.7–6.4%:
+Prediabetes
+
+≥6.5%:
+Diabetes
+
+Chatbot rule:
+Confirm if asymptomatic
+Do not rely on HbA1c in pregnancy or anemia
+
+--------------------------------------------------
+URINE TEST INTERPRETATION
+
+Urine glucose:
+Suggests hyperglycemia
+Not diagnostic alone
+
+Urine ketones:
+Absent → low risk
+Present → assess urgently
+
+High ketones + symptoms
+→ medical emergency
+
+--------------------------------------------------
+EMERGENCY WARNING SIGNS (RED FLAGS)
+
+Any of the following require immediate action:
+
+Blood glucose ≥300 mg/dL
+Positive ketones
+Vomiting
+Abdominal pain
+Deep or rapid breathing
+Confusion or drowsiness
+Fruity breath
+Severe dehydration
+
+Chatbot rule:
+Do not provide reassurance
+Direct to emergency care
+
+--------------------------------------------------
+FOLLOW-UP PROTOCOLS
+
+MILDLY ABNORMAL RESULTS (PREDIABETES)
+
+Lifestyle counseling:
+Diet
+Exercise
+Weight management
+
+Repeat testing:
+Every 3–6 months
+
+Monitor progression risk
+
+--------------------------------------------------
+CLEARLY ABNORMAL RESULTS (DIABETES)
+
+Refer to physician
+Initiate monitoring plan
+Baseline complication screening
+Education on glucose monitoring
+
+--------------------------------------------------
+EMERGENCY SITUATIONS
+
+Suspected DKA or HHS
+Very high glucose
+Ketones present
+Altered mental status
+
+Immediate hospital referral
+No delay for repeat testing
+
+--------------------------------------------------
+CHATBOT ESCALATION LOGIC
+
+LOW RISK
+
+Normal tests
+No symptoms
+
+Action:
+Reassure
+Educate
+Preventive advice
+
+--------------------------------------------------
+MODERATE RISK
+
+Prediabetes
+Borderline results
+Risk factors present
+
+Action:
+Lifestyle guidance
+Scheduled follow-up
+Education
+
+--------------------------------------------------
+HIGH RISK
+
+Confirmed diabetes
+High glucose values
+Rapid progression
+
+Action:
+Medical referral
+Treatment discussion
+Monitoring guidance
+
+--------------------------------------------------
+EMERGENCY RISK
+
+Ketones present
+Severe symptoms
+Very high glucose
+
+Action:
+Immediate emergency care
+Stop further chatbot questioning
+
+--------------------------------------------------
+PATIENT-FRIENDLY CHATBOT EXPLANATION
+
+"Some results need monitoring,
+some need treatment,
+and some need urgent care."
+
+--------------------------------------------------
+CHATBOT SAFETY PRINCIPLES
+
+Never dismiss symptoms
+Never delay emergency referral
+Always explain next steps
+Use simple language
+Avoid medical jargon when possible
+
+--------------------------------------------------
+INDEXING TAGS (FOR RAG)
+
+interpretation:glucose
+followup:prediabetes
+followup:diabetes
+urgency:low
+urgency:moderate
+urgency:high
+urgency:emergency
+action:educate
+action:refer
+action:emergency
+
+--------------------------------------------------
+END OF DOCUMENT 13
+INTERPRETATION, FOLLOW-UP, AND URGENCY
+
+
+DOCUMENT 14
+DIABETES TERMINOLOGY, TESTS, REPORTS & DIAGNOSIS
+(PATIENT-FRIENDLY MASTER GLOSSARY & PROCESS GUIDE)
+(INTENT: TEST / REPORTS / DIAGNOSIS)
+
+--------------------------------------------------
+PURPOSE OF THIS DOCUMENT
+
+This document explains ALL common and advanced
+terms related to diabetes tests, reports, and diagnosis
+in very simple, patient-understandable language.
+
+It is designed so that:
+A patient understands their report
+A chatbot can explain any term on demand
+No medical background is required
+
+--------------------------------------------------
+SECTION 1: BASIC DIABETES TERMS
+
+DIABETES MELLITUS
+A condition where blood sugar remains high
+because insulin is absent or not working properly.
+
+BLOOD GLUCOSE
+Amount of sugar present in the blood at any moment.
+
+HYPERGLYCEMIA
+High blood sugar.
+
+HYPOGLYCEMIA
+Low blood sugar.
+
+INSULIN
+Hormone that moves sugar from blood into cells.
+
+INSULIN RESISTANCE
+Body produces insulin but cells do not respond properly.
+
+--------------------------------------------------
+SECTION 2: TEST-RELATED TERMINOLOGY
+
+FASTING
+No food or drink (except water) for 8–12 hours.
+
+FASTING PLASMA GLUCOSE (FPG / FBS)
+Blood sugar measured after fasting.
+
+RANDOM PLASMA GLUCOSE (RPG / RBS)
+Blood sugar measured at any time of day.
+
+POST-PRANDIAL BLOOD SUGAR (PPBS)
+Blood sugar measured 2 hours after eating.
+
+ORAL GLUCOSE TOLERANCE TEST (OGTT)
+Test that checks how body handles sugar load.
+
+HbA1c (GLYCATED HEMOGLOBIN)
+Average blood sugar over last 2–3 months.
+
+--------------------------------------------------
+SECTION 3: REPORT INTERPRETATION TERMS
+
+NORMAL RANGE
+Value expected in healthy individuals.
+
+BORDERLINE
+Value near abnormal limit; needs monitoring.
+
+PREDIABETES
+Sugar higher than normal but not yet diabetes.
+
+DIAGNOSTIC THRESHOLD
+Value at which disease is diagnosed.
+
+CONFIRMATORY TEST
+Repeat test done to confirm diagnosis.
+
+--------------------------------------------------
+SECTION 4: URINE TEST TERMS
+
+GLYCOSURIA
+Sugar present in urine.
+
+KETONES
+Acidic substances formed when fat is burned.
+
+MICROALBUMIN
+Small amount of protein in urine.
+
+PROTEINURIA
+Excess protein in urine, suggests kidney damage.
+
+--------------------------------------------------
+SECTION 5: ADVANCED TEST TERMINOLOGY
+
+C-PEPTIDE
+Marker showing body’s own insulin production.
+
+AUTOANTIBODIES
+Proteins attacking insulin-producing cells.
+
+LADA
+Slow-onset autoimmune diabetes in adults.
+
+MODY
+Genetic form of diabetes.
+
+FRUCTOSAMINE
+Short-term glucose average (2–3 weeks).
+
+--------------------------------------------------
+SECTION 6: MONITORING TERMINOLOGY
+
+CGM (CONTINUOUS GLUCOSE MONITOR)
+Device that tracks glucose all day.
+
+TIME IN RANGE (TIR)
+Percentage of time glucose stays in safe range.
+
+GLYCEMIC VARIABILITY
+How much glucose fluctuates.
+
+DAWN PHENOMENON
+Early morning sugar rise.
+
+--------------------------------------------------
+SECTION 7: EMERGENCY TERMS
+
+DKA (DIABETIC KETOACIDOSIS)
+Life-threatening insulin deficiency state.
+
+HHS
+Severe dehydration with extremely high sugar.
+
+KETONEMIA
+Ketones present in blood.
+
+--------------------------------------------------
+SECTION 8: DIAGNOSIS PROCESS TERMS
+
+SCREENING
+Testing before symptoms appear.
+
+DIAGNOSIS
+Confirming presence of disease.
+
+DIFFERENTIAL DIAGNOSIS
+Distinguishing between similar conditions.
+
+BASELINE TESTS
+Initial tests done at diagnosis.
+
+FOLLOW-UP
+Repeat testing to monitor condition.
+
+--------------------------------------------------
+SECTION 9: COMMON REPORT ABBREVIATIONS
+
+FBS / FPG
+RBS / RPG
+PPBS
+HbA1c
+ACR (Albumin-Creatinine Ratio)
+CGM
+OGTT
+
+--------------------------------------------------
+SECTION 10: PATIENT QUESTIONS CHATBOT CAN ANSWER
+
+"What does this term mean?"
+"Is my report normal?"
+"Why do I need this test?"
+"Is this dangerous?"
+"Do I need repeat testing?"
+
+--------------------------------------------------
+SECTION 11: CHATBOT EXPLANATION STYLE
+
+Use simple words
+Avoid medical jargon
+Explain step-by-step
+Provide reassurance when safe
+Highlight emergencies clearly
+
+--------------------------------------------------
+SECTION 12: PATIENT-FRIENDLY SUMMARY
+
+"Tests show sugar levels,
+reports explain the results,
+diagnosis confirms the condition,
+follow-up keeps you safe."
+
+--------------------------------------------------
+INDEXING TAGS (FOR RAG)
+
+glossary:diabetes
+terms:tests
+terms:reports
+terms:diagnosis
+education:patient
+safety:high
+
+--------------------------------------------------
+END OF DOCUMENT 14
+DIABETES TERMINOLOGY & DIAGNOSTIC GLOSSARY
+
+
+===============================
+DOCUMENT 1 — OVERVIEW OF DIABETES DIAGNOSIS
+===============================
+
+Purpose:
+This document provides the complete framework for understanding, explaining, and responding to any queries about diabetes diagnosis. It is designed for a chatbot with intent = "tests/diagnosis/reports". It includes definitions, rationale, categories, patient context considerations, and guidance for decision-making.
+
+-----------------------------------
+1. DEFINITION OF DIABETES DIAGNOSIS
+-----------------------------------
+
+Diabetes mellitus is diagnosed based on **objective measurements of blood glucose** using standardized tests. Diagnosis differentiates:
+
+- **Type 1 Diabetes (T1D)**: Autoimmune destruction of beta cells, leading to absolute insulin deficiency.
+- **Type 2 Diabetes (T2D)**: Insulin resistance combined with relative insulin deficiency.
+- **Gestational Diabetes (GDM)**: Hyperglycemia detected during pregnancy.
+
+The goal of diagnosis:
+
+1. Confirm presence of diabetes.
+2. Categorize type (T1D, T2D, GDM).
+3. Assess severity and risk of complications.
+4. Guide management and follow-up.
+
+-----------------------------------
+2. DIAGNOSTIC CRITERIA
+-----------------------------------
+
+According to **ADA (2024)** and **WHO (2023)**, diabetes can be diagnosed by **any one of the following**:
+
+1. **Fasting Plasma Glucose (FPG)** ≥ 126 mg/dL (7.0 mmol/L) after 8–12 hours fasting.
+2. **Random Plasma Glucose (RPG)** ≥ 200 mg/dL (11.1 mmol/L) with classic symptoms:
+   - Polyuria
+   - Polydipsia
+   - Unexplained weight loss
+3. **Oral Glucose Tolerance Test (OGTT)**: 2-hour plasma glucose ≥ 200 mg/dL (11.1 mmol/L) after 75g oral glucose.
+4. **HbA1c** ≥ 6.5% (48 mmol/mol).
+5. **In special cases**: Elevated urine glucose or presence of ketones (supporting T1D or DKA diagnosis).
+
+Notes:
+- **Two abnormal readings on separate days** are recommended to confirm diagnosis, except in cases with unequivocal hyperglycemia and symptoms.
+- Diagnostic thresholds may vary slightly in children, pregnant women, and patients with anemia or hemoglobinopathies.
+
+-----------------------------------
+3. IMPORTANCE OF PATIENT CONTEXT
+-----------------------------------
+
+Before interpreting results, the chatbot must consider:
+
+- **Age**
+  - Pediatric patients: Type 1 more likely; symptoms may appear suddenly.
+  - Adults >45: Type 2 more likely; often gradual onset.
+- **Pregnancy**
+  - Gestational diabetes requires special OGTT protocols.
+  - HbA1c not reliable for GDM.
+- **Medications**
+  - Corticosteroids, diuretics, antipsychotics may elevate glucose.
+  - Insulin or oral hypoglycemics may affect test interpretation.
+- **Comorbidities**
+  - Kidney, liver, or hematologic disorders can alter HbA1c or fasting glucose.
+
+-----------------------------------
+4. PURPOSE OF DIFFERENT TESTS
+-----------------------------------
+
+Each test answers a specific question:
+
+1. **Fasting Plasma Glucose (FPG)**
+   - Detects baseline glucose after fasting.
+   - Good for **Type 2 diabetes screening**.
+
+2. **Random Plasma Glucose (RPG)**
+   - Detects hyperglycemia during symptomatic episodes.
+   - Useful for **acute presentation**.
+
+3. **Oral Glucose Tolerance Test (OGTT)**
+   - Assesses **body’s ability to manage glucose load**.
+   - Especially used in **gestational diabetes**.
+
+4. **HbA1c**
+   - Reflects **average glucose control over 2–3 months**.
+   - Does not require fasting.
+
+5. **Urine Tests**
+   - Detect glucose, ketones, or protein.
+   - Early indicator for **Type 1 diabetes or kidney involvement**.
+
+6. **Advanced / Optional Tests**
+   - **C-peptide**: Insulin production level.
+   - **Autoantibodies**: GAD65, IA-2 for T1D.
+   - **Continuous Glucose Monitoring (CGM)**: 24-hour glucose trends.
+
+-----------------------------------
+5. TEST SELECTION LOGIC FOR CHATBOT
+-----------------------------------
+
+The chatbot must ask context questions before recommending or interpreting:
+
+1. Symptom presence: Polyuria, polydipsia, fatigue, weight loss, blurred vision, ketoacidosis signs.
+2. Age and risk factors: Obesity, family history, hypertension, pregnancy.
+3. Urgency: Acute symptoms → random glucose test first.
+4. Routine screening: Fasting glucose or HbA1c.
+5. Special populations: OGTT for pregnant women, children, or borderline cases.
+
+Example Chatbot Logic:
+
+- **User reports classic symptoms** → suggest Random Glucose test + urgent physician consult.
+- **Asymptomatic adult >40 with obesity** → recommend FPG or HbA1c.
+- **Pregnant woman 24–28 weeks** → OGTT protocol explanation.
+
+-----------------------------------
+6. EMERGENCY VS ROUTINE TESTING
+-----------------------------------
+
+- **Emergency triggers**:
+  - Hyperglycemia with vomiting, abdominal pain, or dehydration (possible DKA)
+  - Blood glucose ≥300 mg/dL
+  - Urine ketones present
+
+- **Routine monitoring**:
+  - Asymptomatic risk factor patients
+  - HbA1c every 3–6 months for diagnosed diabetics
+
+-----------------------------------
+7. CHATBOT RESPONSE STRATEGY
+-----------------------------------
+
+- Use **plain language**: Explain what the test is, why it is done, and what the results mean.
+- Ask **follow-up questions**:
+  - “Have you fasted before this test?”
+  - “Are you currently pregnant?”
+  - “Do you have any other medical conditions?”
+- Highlight **urgency if abnormal results likely**.
+- Provide **educational guidance**:
+  - Meaning of fasting vs random vs post-meal glucose
+  - Importance of HbA1c for long-term control
+  - Early detection prevents complications
+
+-----------------------------------
+8. INDEXING TAGS FOR CHATBOT
+-----------------------------------
+
+- intent: diagnosis / tests / reports
+- category: overview
+- action: explain / educate / guide
+- severity: normal / borderline / high / emergency
+- context: pediatric / adult / pregnancy / comorbidities
+
+-----------------------------------
+9. SUMMARY
+-----------------------------------
+
+Document 1 provides a **complete theoretical foundation** for diabetes diagnosis:
+
+- Defines tests and their purposes
+- Explains thresholds and interpretations
+- Guides chatbot in **context-aware questioning**
+- Differentiates **routine vs emergency testing**
+- Prepares the chatbot for **next documents** on individual test details
+
+
+
+
+===============================
+DOCUMENT 2 — FASTING PLASMA GLUCOSE (FPG / FBS)
+===============================
+
+Intent:
+diagnosis / tests / reports
+
+Purpose:
+This document provides a complete, end-to-end understanding of the Fasting Plasma Glucose (FPG / FBS) test. It enables the chatbot to explain the test, guide preparation, interpret reports, handle edge cases, answer patient doubts, and decide next actions.
+
+-----------------------------------
+1. WHAT IS FASTING PLASMA GLUCOSE (FPG / FBS)
+-----------------------------------
+
+Fasting Plasma Glucose (FPG), also called Fasting Blood Sugar (FBS), measures the concentration of glucose in the blood after a prolonged period of fasting.
+
+- The test reflects **baseline blood glucose regulation**
+- It primarily assesses **hepatic glucose output** and **basal insulin activity**
+- It is one of the most commonly used screening and diagnostic tests for diabetes
+
+Key definition:
+FPG measures blood glucose after **8–12 hours of no caloric intake**
+
+-----------------------------------
+2. WHY FASTING IS REQUIRED
+-----------------------------------
+
+During fasting:
+- Liver releases glucose to maintain blood sugar
+- Insulin suppresses excess glucose release
+
+In diabetes:
+- Insulin is insufficient or ineffective
+- Liver continues releasing glucose
+- Fasting glucose rises
+
+Reason fasting matters:
+- Eating increases glucose transiently
+- FPG isolates **endogenous glucose control**
+- Without fasting, interpretation becomes invalid
+
+-----------------------------------
+3. DIAGNOSTIC THRESHOLDS (ADA / WHO)
+-----------------------------------
+
+FPG Values (mg/dL):
+
+- Normal: 70–99
+- Impaired Fasting Glucose (Prediabetes): 100–125
+- Diabetes: ≥126
+
+FPG Values (mmol/L):
+
+- Normal: 3.9–5.5
+- Prediabetes: 5.6–6.9
+- Diabetes: ≥7.0
+
+Diagnostic rule:
+- Diabetes diagnosis requires **two abnormal FPG readings on separate days**
+- Exception: Clear symptoms + very high values
+
+-----------------------------------
+4. WHEN FPG IS USED
+-----------------------------------
+
+FPG is used for:
+
+1. Routine screening in adults
+2. Diagnosis of Type 2 diabetes
+3. Follow-up testing after abnormal random glucose
+4. Monitoring disease progression
+5. Assessing response to lifestyle changes or medications
+
+FPG is NOT ideal for:
+- Acute symptomatic hyperglycemia
+- Gestational diabetes diagnosis
+- Diagnosing Type 1 diabetes alone
+
+-----------------------------------
+5. TEST PROCEDURE (PATIENT VIEW)
+-----------------------------------
+
+Step-by-step:
+
+1. Patient fasts overnight (8–12 hours)
+2. Only plain water allowed
+3. Blood sample taken from vein or finger
+4. Sample analyzed in laboratory
+
+Time of test:
+- Usually between 7:00–10:00 AM
+
+-----------------------------------
+6. FASTING RULES — COMMON PATIENT QUESTIONS
+-----------------------------------
+
+Allowed during fasting:
+- Plain water
+- Essential medications (unless doctor advises otherwise)
+
+Not allowed:
+- Tea, coffee, milk
+- Sugar-free drinks
+- Chewing gum
+- Smoking
+- Alcohol
+
+Exercise:
+- Avoid strenuous exercise before test
+
+Sleep:
+- Poor sleep can mildly elevate glucose
+
+-----------------------------------
+7. COMMON MISTAKES THAT INVALIDATE FPG
+-----------------------------------
+
+- Eating late night meals
+- Tea/coffee before test
+- Chewing gum
+- Smoking
+- Stress or illness
+- Recent infection or fever
+- Heavy exercise before test
+
+Chatbot must clarify:
+"Was the test truly fasting?"
+
+-----------------------------------
+8. INTERPRETING FPG RESULTS (CHATBOT LOGIC)
+-----------------------------------
+
+Case 1: FPG < 100
+- Normal glucose regulation
+- Advise routine screening if risk factors present
+
+Case 2: FPG 100–125
+- Prediabetes
+- High future diabetes risk
+- Recommend lifestyle changes
+- Repeat test or HbA1c in 3–6 months
+
+Case 3: FPG ≥126
+- Possible diabetes
+- Repeat FPG or confirm with HbA1c / OGTT
+- Refer to physician
+
+Case 4: FPG ≥300
+- Severe hyperglycemia
+- Assess symptoms
+- Urgent medical attention
+
+-----------------------------------
+9. FPG IN DIFFERENT POPULATIONS
+-----------------------------------
+
+Children:
+- High FPG + symptoms → suspect Type 1 diabetes
+
+Pregnant women:
+- FPG alone insufficient
+- OGTT preferred
+
+Elderly:
+- Stress, illness may elevate FPG
+
+Obese individuals:
+- Often elevated fasting glucose first
+
+-----------------------------------
+10. CONDITIONS AFFECTING FPG ACCURACY
+-----------------------------------
+
+False elevation:
+- Stress
+- Steroids
+- Infection
+- Cushing’s syndrome
+- Sleep deprivation
+
+False lowering:
+- Excess insulin
+- Prolonged fasting
+- Liver disease
+
+-----------------------------------
+11. FPG VS OTHER TESTS
+-----------------------------------
+
+FPG vs Random Glucose:
+- FPG requires fasting
+- Random useful in emergencies
+
+FPG vs HbA1c:
+- FPG reflects current status
+- HbA1c reflects long-term average
+
+FPG vs OGTT:
+- OGTT more sensitive for early diabetes
+- FPG simpler and cheaper
+
+-----------------------------------
+12. LAB REPORT TERMINOLOGY
+-----------------------------------
+
+Common report names:
+- Fasting Blood Sugar (FBS)
+- Fasting Plasma Glucose (FPG)
+- Fasting Glucose
+
+Units:
+- mg/dL or mmol/L
+
+-----------------------------------
+13. CHATBOT RESPONSE STRATEGY
+-----------------------------------
+
+When user asks:
+"My fasting sugar is 112"
+
+Chatbot should:
+1. Identify category (Prediabetes)
+2. Explain meaning in simple language
+3. Ask risk factors
+4. Recommend next step
+5. Avoid diagnosis panic
+
+-----------------------------------
+14. ESCALATION & SAFETY RULES
+-----------------------------------
+
+Immediate escalation if:
+- FPG ≥300
+- FPG ≥126 with symptoms
+- Vomiting, confusion, dehydration present
+
+-----------------------------------
+15. INDEXING TAGS
+-----------------------------------
+
+- intent: diagnosis / tests
+- test_type: FPG / FBS
+- severity: normal / prediabetes / diabetes / emergency
+- action: reassure / repeat / refer / escalate
+
+-----------------------------------
+16. SUMMARY
+-----------------------------------
+
+Fasting Plasma Glucose is:
+- Simple
+- Widely available
+- Cost-effective
+- Foundational for diabetes diagnosis
+
+Limitations:
+- Misses post-meal hyperglycemia
+- Requires strict fasting
+
+Best used with:
+- HbA1c
+- OGTT (when needed)
+- Clinical context
+
+
+
+DOCUMENT 3
+ADVANCED, CONFIRMATORY & DIFFERENTIAL TESTS IN DIABETES
+(Used when basic tests are unclear, conflicting, or special cases exist)
+
+PURPOSE OF ADVANCED TESTS
+Basic tests (FPG, PPBS, HbA1c) diagnose most cases.
+Advanced tests are needed when:
+Diagnosis is uncertain or borderline
+Symptoms exist but routine tests are normal
+To differentiate diabetes type (Type 1 vs Type 2 vs LADA vs MODY)
+In children, lean adults, pregnancy, or atypical cases
+To understand insulin production and resistance
+To explain unexplained hypoglycemia or hyperglycemia
+Before starting insulin or changing long-term therapy
+A chatbot must know why these tests exist, not just what they are.
+
+ORAL GLUCOSE TOLERANCE TEST (OGTT) – COMPLETE DETAIL
+This test evaluates how the body handles a glucose load over time.
+
+2.1 When OGTT is used
+Suspected diabetes with normal fasting glucose
+Diagnosis of prediabetes
+Diagnosis of gestational diabetes
+Unexplained post-meal symptoms
+Lean adults with symptoms
+Borderline HbA1c cases
+PCOS patients
+Children and adolescents
+
+2.2 Test procedure
+Patient fasts for 8–12 hours
+Baseline fasting glucose measured
+Patient drinks 75 g anhydrous glucose dissolved in water
+Blood glucose measured at:
+0 hour (fasting)
+1 hour (optional)
+2 hours (mandatory)
+For pregnancy, a different protocol is used.
+
+2.3 Diagnostic cut-offs (2-hour value)
+Normal: < 140 mg/dL
+Prediabetes (Impaired Glucose Tolerance): 140–199 mg/dL
+Diabetes: ≥ 200 mg/dL
+
+2.4 What OGTT reveals that fasting test cannot
+Early insulin resistance
+Delayed insulin secretion
+Post-prandial hyperglycemia
+Gut-insulin axis dysfunction
+Beta cell exhaustion pattern
+
+2.5 Limitations
+Time consuming
+Poor reproducibility
+Affected by stress, illness, drugs
+Not ideal for routine follow-up
+Chatbot rule: OGTT is a diagnostic tool, not a monitoring tool.
+
+C-PEPTIDE TEST – INSULIN PRODUCTION MARKER
+
+3.1 What C-peptide is
+When insulin is produced, C-peptide is released in equal amounts
+Exogenous (injected) insulin does NOT produce C-peptide
+Therefore, C-peptide reflects body’s own insulin production
+
+3.2 Why it is critical
+It answers the question: “Is the pancreas still producing insulin or not?”
+
+3.3 Indications
+Differentiating Type 1 vs Type 2 diabetes
+Suspected LADA (Latent Autoimmune Diabetes in Adults)
+Long-standing diabetes on insulin
+Recurrent hypoglycemia
+Suspected insulinoma
+Unclear diabetes classification
+
+3.4 Interpretation
+Low C-peptide:
+Type 1 diabetes
+Advanced Type 2 with beta cell failure
+Autoimmune destruction
+Normal C-peptide:
+Early Type 2
+Prediabetes
+High C-peptide:
+Insulin resistance
+Early Type 2 diabetes
+Obesity-related diabetes
+
+3.5 Fasting vs stimulated C-peptide
+Fasting: baseline insulin secretion
+Stimulated (after glucose or meal): reserve capacity
+Chatbot insight:
+Low sugar + high insulin = danger
+Low sugar + low C-peptide = insulin overdose unlikely
+
+INSULIN LEVEL TEST
+
+4.1 What it measures
+Amount of insulin present in blood
+
+4.2 Why it is rarely used alone
+Insulin fluctuates rapidly
+Affected by stress, food, exercise
+
+4.3 Where it is useful
+Assessing insulin resistance
+PCOS
+Metabolic syndrome
+Unexplained hypoglycemia
+
+4.4 Insulin resistance pattern
+High insulin + normal glucose = early insulin resistance
+High insulin + high glucose = failed compensation
+Chatbot warning: Insulin level alone cannot diagnose diabetes.
+
+AUTOANTIBODY TESTS – AUTOIMMUNE DIABETES CONFIRMATION
+These tests identify immune destruction of beta cells.
+
+5.1 Major autoantibodies
+GAD65 antibodies
+IA-2 antibodies
+ZnT8 antibodies
+Islet Cell Antibodies (ICA)
+
+5.2 When they are ordered
+Young patient with diabetes
+Lean adult with rapid progression
+Early insulin requirement
+Poor response to oral drugs
+Suspected LADA
+
+5.3 Interpretation
+Positive antibodies:
+Type 1 diabetes
+LADA
+Negative antibodies:
+Likely Type 2 or MODY
+Chatbot rule: Autoantibodies = immune attack, not lifestyle diabetes.
+
+HOMA-IR & INSULIN RESISTANCE INDICES
+
+6.1 HOMA-IR
+Calculated using fasting glucose and fasting insulin
+Higher value = more insulin resistance
+
+6.2 Clinical relevance
+Research settings
+Early metabolic syndrome
+Obesity-related diabetes
+
+6.3 Limitations
+Not standardized
+Not diagnostic alone
+
+CONTINUOUS GLUCOSE MONITORING (CGM) – DIAGNOSTIC USE
+Although primarily a monitoring tool, CGM can aid diagnosis.
+
+7.1 What CGM shows
+24-hour glucose trends
+Night-time hypoglycemia
+Post-meal spikes
+Dawn phenomenon
+
+7.2 Diagnostic clues
+Normal fasting but high post-meal spikes
+Asymptomatic hypoglycemia
+Glycemic variability
+Chatbot insight: CGM diagnoses patterns, not disease labels.
+
+URINE C-PEPTIDE & KETONE ANALYSIS (SPECIAL CASES)
+
+8.1 Urine C-peptide
+Used when blood sampling is difficult
+Reflects average insulin secretion
+
+8.2 Ketone testing
+Blood ketones preferred over urine
+Indicates insulin deficiency
+High ketones + high glucose = medical emergency
+
+DIFFERENTIAL DIAGNOSIS TESTING
+To rule out conditions mimicking diabetes:
+Steroid-induced hyperglycemia
+Pancreatic disease
+Endocrine disorders (Cushing’s, acromegaly)
+Drug-induced diabetes
+Tests may include:
+Cortisol
+Growth hormone
+Imaging studies
+
+CHATBOT-LEVEL DECISION LOGIC
+If basic tests are positive → diagnosis likely
+If symptoms + normal tests → OGTT / CGM
+If insulin required early → C-peptide + antibodies
+If hypoglycemia → insulin + C-peptide
+If unclear type → advanced testing
+
+
+DOCUMENT 4
+INTERPRETATION OF DIABETES TEST REPORTS
+(How to read, understand, explain, and contextualize lab results for chatbot responses)
+
+PURPOSE OF THIS DOCUMENT
+This document teaches the chatbot how to interpret diabetes-related test reports in a human, contextual, and medically accurate way. Most users do not ask “what is HbA1c?” but instead ask “my HbA1c is 6.8, what does it mean?” This document bridges raw numbers to real-world meaning, risk level, urgency, and next steps.
+
+The chatbot must:
+Explain numbers in simple language
+Identify normal vs abnormal vs dangerous values
+Understand trends, not just single values
+Adjust interpretation based on age, pregnancy, anemia, medications, and illness
+Avoid false reassurance and avoid unnecessary panic
+
+--------------------------------------------------
+
+GENERAL PRINCIPLES OF REPORT INTERPRETATION
+
+Never interpret a value in isolation.
+Always consider:
+Fasting vs non-fasting state
+Symptoms present or absent
+Single reading vs repeated readings
+Lab method variability
+Patient context (age, pregnancy, anemia, kidney disease)
+
+Numbers diagnose disease.
+Trends predict complications.
+
+--------------------------------------------------
+
+FASTING PLASMA GLUCOSE (FPG) REPORT INTERPRETATION
+
+WHAT THE TEST REPRESENTS
+FPG reflects baseline glucose control after at least 8 hours of fasting.
+It mainly reflects overnight hepatic glucose output and insulin effectiveness.
+
+REFERENCE RANGES
+Normal: less than 100 mg/dL
+Prediabetes: 100–125 mg/dL
+Diabetes: 126 mg/dL or higher (on two occasions)
+
+HOW TO INTERPRET VALUES
+
+FPG 70–99 mg/dL
+Normal glucose regulation.
+If symptoms exist, do not dismiss; consider OGTT or CGM.
+
+FPG 100–109 mg/dL
+Early insulin resistance likely.
+Lifestyle modification strongly advised.
+High risk of progression.
+
+FPG 110–125 mg/dL
+Established prediabetes.
+Beta-cell stress present.
+Needs structured intervention.
+
+FPG ≥126 mg/dL
+Diagnostic of diabetes if confirmed.
+If symptoms present, diagnosis can be made immediately.
+
+FPG ≥180 mg/dL
+Poor glycemic control.
+High risk for acute symptoms.
+
+FPG ≥250–300 mg/dL
+Possible insulin deficiency.
+Assess for ketones and dehydration.
+
+COMMON PITFALLS
+Stress, illness, steroids can falsely elevate FPG.
+Prolonged fasting can falsely lower FPG.
+Lab error must be ruled out with repeat testing.
+
+--------------------------------------------------
+
+POST-PRANDIAL BLOOD SUGAR (PPBS / 2-HOUR POST-MEAL)
+
+WHAT THE TEST REPRESENTS
+Measures glucose handling after a meal.
+Reflects insulin response and peripheral insulin sensitivity.
+
+REFERENCE RANGES
+Normal: less than 140 mg/dL
+Prediabetes: 140–199 mg/dL
+Diabetes: 200 mg/dL or higher
+
+INTERPRETATION LOGIC
+
+Normal FPG + High PPBS
+Early diabetes or isolated post-prandial hyperglycemia.
+High cardiovascular risk.
+Often missed if only fasting is tested.
+
+High FPG + Normal PPBS
+Hepatic insulin resistance predominant.
+Often seen in early Type 2 diabetes.
+
+High FPG + High PPBS
+Established diabetes with poor control.
+
+PPBS >300 mg/dL
+High risk for osmotic symptoms and dehydration.
+
+--------------------------------------------------
+
+RANDOM BLOOD SUGAR (RBS) INTERPRETATION
+
+WHAT IT REPRESENTS
+Glucose value at any random time.
+
+INTERPRETATION
+RBS ≥200 mg/dL with classic symptoms confirms diabetes.
+RBS ≥300 mg/dL is dangerous even without symptoms.
+RBS <70 mg/dL indicates hypoglycemia.
+
+CHATBOT RULE
+Random sugar without symptoms is suggestive, not diagnostic.
+
+--------------------------------------------------
+
+HbA1c REPORT INTERPRETATION
+
+WHAT HbA1c REPRESENTS
+Average blood glucose over past 8–12 weeks.
+Weighted toward recent 4 weeks.
+
+REFERENCE RANGES
+Normal: below 5.7%
+Prediabetes: 5.7–6.4%
+Diabetes: 6.5% or higher
+
+INTERPRETATION BY RANGE
+
+HbA1c 5.0–5.6%
+Normal but rising trend matters.
+
+HbA1c 5.7–5.9%
+Early prediabetes.
+Reversible stage.
+
+HbA1c 6.0–6.4%
+High-risk prediabetes.
+Microvascular damage may already begin.
+
+HbA1c 6.5–7.0%
+Early diabetes.
+Good prognosis if controlled early.
+
+HbA1c 7.0–8.0%
+Suboptimal control.
+Complication risk rising.
+
+HbA1c 8.0–9.0%
+Poor control.
+High complication risk.
+
+HbA1c >9.0%
+Severe uncontrolled diabetes.
+Urgent treatment escalation needed.
+
+IMPORTANT LIMITATIONS
+HbA1c is unreliable in:
+Anemia
+Hemoglobinopathies
+Chronic kidney disease
+Recent blood loss
+Pregnancy
+
+CHATBOT RULE
+Never rely on HbA1c alone if clinical picture disagrees.
+
+--------------------------------------------------
+
+OGTT REPORT INTERPRETATION
+
+2-HOUR VALUE MEANING
+<140 mg/dL: normal glucose tolerance
+140–199 mg/dL: impaired glucose tolerance
+≥200 mg/dL: diabetes
+
+SPECIAL INTERPRETATION
+Normal fasting + abnormal OGTT = early diabetes.
+High 1-hour spike predicts future diabetes and heart disease.
+
+--------------------------------------------------
+
+C-PEPTIDE REPORT INTERPRETATION
+
+WHAT IT ANSWERS
+Is the pancreas producing insulin?
+
+INTERPRETATION
+
+Low C-peptide
+Insulin deficiency.
+Type 1 diabetes or advanced Type 2.
+
+Normal C-peptide
+Partial insulin production.
+Early Type 2 or prediabetes.
+
+High C-peptide
+Insulin resistance.
+Obesity-related diabetes.
+
+CHATBOT SAFETY LOGIC
+Low sugar + high insulin → emergency
+Low sugar + low C-peptide → consider adrenal or liver causes
+
+--------------------------------------------------
+
+INSULIN REPORT INTERPRETATION
+
+High insulin + normal glucose
+Early insulin resistance.
+
+High insulin + high glucose
+Beta-cell failure beginning.
+
+Low insulin + high glucose
+Absolute insulin deficiency.
+
+--------------------------------------------------
+
+AUTOANTIBODY REPORT INTERPRETATION
+
+Positive antibodies
+Autoimmune diabetes (Type 1 or LADA).
+
+Multiple antibodies positive
+Rapid beta-cell destruction likely.
+
+Negative antibodies
+Type 2 diabetes or MODY more likely.
+
+--------------------------------------------------
+
+URINE REPORT INTERPRETATION
+
+Urine glucose positive
+Blood glucose exceeded renal threshold (~180 mg/dL).
+
+Urine ketones positive
+Insulin deficiency.
+If glucose is high → medical emergency.
+
+Urine protein positive
+Possible diabetic kidney disease.
+
+--------------------------------------------------
+
+CGM REPORT INTERPRETATION
+
+WHAT TO LOOK FOR
+Time in range
+Post-meal spikes
+Night hypoglycemia
+Glucose variability
+
+KEY INSIGHTS
+Normal average with high variability = hidden risk.
+Night lows increase cardiac risk.
+Post-meal spikes drive complications.
+
+--------------------------------------------------
+
+REPORT TREND INTERPRETATION
+
+Single abnormal value
+Needs confirmation.
+
+Worsening trend
+Disease progression.
+
+Improving trend
+Treatment effective.
+
+--------------------------------------------------
+
+CHATBOT RESPONSE FRAMEWORK
+
+Step 1: Acknowledge the value
+Step 2: Classify (normal / prediabetes / diabetes / danger)
+Step 3: Explain meaning in plain language
+Step 4: Assess urgency
+Step 5: Suggest next step (repeat test, lifestyle, doctor visit)
+
+--------------------------------------------------
+
+END OF DOCUMENT 4
+INTENT: DIAGNOSIS / TESTS / REPORT INTERPRETATION
+
+
+DOCUMENT 5
+GESTATIONAL DIABETES MELLITUS (GDM)
+TESTS, DIAGNOSIS, REPORT INTERPRETATION & CHATBOT LOGIC
+
+PURPOSE OF THIS DOCUMENT
+This document equips the chatbot to handle all questions related to gestational diabetes mellitus (GDM). GDM is a unique form of diabetes occurring during pregnancy, with different physiology, testing protocols, diagnostic thresholds, risks, and interpretation rules compared to Type 1 and Type 2 diabetes. The chatbot must clearly distinguish GDM from pre-existing diabetes and provide safe, pregnancy-specific guidance.
+
+--------------------------------------------------
+
+WHAT IS GESTATIONAL DIABETES
+
+Gestational diabetes mellitus is glucose intolerance first recognized during pregnancy, usually in the second or third trimester. It results from pregnancy-induced insulin resistance caused by placental hormones such as human placental lactogen, estrogen, progesterone, cortisol, and growth hormone. GDM is not autoimmune and is not caused by lifestyle alone, although risk factors influence severity.
+
+--------------------------------------------------
+
+WHY GDM IS DIFFERENT FROM OTHER DIABETES TYPES
+
+Physiological insulin resistance increases naturally in pregnancy.
+Fasting glucose may remain normal while post-meal glucose rises.
+HbA1c is unreliable due to increased red blood cell turnover.
+Diagnostic thresholds are lower to protect the fetus.
+Even mild hyperglycemia can harm fetal development.
+
+--------------------------------------------------
+
+WHO SHOULD BE SCREENED FOR GDM
+
+Universal screening is recommended in most populations.
+
+HIGH-RISK EARLY SCREENING (FIRST TRIMESTER)
+Previous GDM
+Obesity
+Strong family history of diabetes
+PCOS
+Previous macrosomic baby
+History of unexplained stillbirth
+Known impaired glucose tolerance
+
+ROUTINE SCREENING
+All pregnant women between 24 and 28 weeks of gestation.
+
+--------------------------------------------------
+
+SCREENING AND DIAGNOSTIC TESTS FOR GDM
+
+TWO MAIN APPROACHES ARE USED GLOBALLY
+
+ONE-STEP APPROACH (WHO / IADPSG)
+
+75 g oral glucose tolerance test performed after overnight fasting.
+
+Blood glucose measured at:
+Fasting
+1 hour
+2 hours
+
+DIAGNOSTIC CUT-OFFS (ANY ONE VALUE ABNORMAL)
+
+Fasting ≥92 mg/dL
+1-hour ≥180 mg/dL
+2-hour ≥153 mg/dL
+
+If any one value is abnormal, GDM is diagnosed.
+
+--------------------------------------------------
+
+TWO-STEP APPROACH (COMMON IN USA)
+
+STEP 1: GLUCOSE CHALLENGE TEST (NON-FASTING)
+50 g glucose load
+Blood glucose measured at 1 hour
+If ≥140 mg/dL → proceed to step 2
+
+STEP 2: 100 g OGTT (FASTING)
+Blood glucose measured at:
+Fasting
+1 hour
+2 hours
+3 hours
+
+DIAGNOSTIC CUT-OFFS (TWO OR MORE ABNORMAL)
+
+Fasting ≥95 mg/dL
+1-hour ≥180 mg/dL
+2-hour ≥155 mg/dL
+3-hour ≥140 mg/dL
+
+--------------------------------------------------
+
+INTERPRETATION OF GDM REPORTS
+
+NORMAL SCREEN
+All values below cut-offs.
+Routine antenatal care continues.
+
+BORDERLINE RESULTS
+Single mildly elevated value.
+Repeat testing or close monitoring required.
+
+CONFIRMED GDM
+Any value meeting diagnostic threshold.
+Immediate dietary and glucose monitoring advised.
+
+--------------------------------------------------
+
+ROLE OF FASTING AND POST-MEAL VALUES IN GDM
+
+Fasting glucose reflects hepatic glucose production.
+Post-meal glucose reflects placental hormone-induced insulin resistance.
+Post-meal hyperglycemia is more harmful to fetus than fasting elevation.
+
+--------------------------------------------------
+
+WHY HbA1c IS NOT RELIABLE IN GDM
+
+Shortened red blood cell lifespan in pregnancy.
+Rapid glycemic changes.
+Fails to capture post-meal spikes.
+HbA1c may appear normal despite significant hyperglycemia.
+
+CHATBOT RULE
+Never use HbA1c alone to diagnose or exclude GDM.
+
+--------------------------------------------------
+
+MATERNAL RISKS OF UNCONTROLLED GDM
+
+Preeclampsia
+Gestational hypertension
+Polyhydramnios
+Increased cesarean delivery
+Progression to Type 2 diabetes postpartum
+
+--------------------------------------------------
+
+FETAL AND NEONATAL RISKS
+
+Macrosomia (large baby)
+Birth trauma
+Shoulder dystocia
+Neonatal hypoglycemia
+Respiratory distress syndrome
+Future obesity and diabetes in child
+
+--------------------------------------------------
+
+POST-DIAGNOSIS MONITORING TESTS
+
+Self-monitoring blood glucose:
+Fasting
+1-hour or 2-hour post-meal
+
+Target values (typical):
+Fasting <95 mg/dL
+1-hour post-meal <140 mg/dL
+2-hour post-meal <120 mg/dL
+
+--------------------------------------------------
+
+POSTPARTUM TESTING
+
+6–12 weeks after delivery:
+75 g OGTT recommended.
+
+INTERPRETATION
+Normal → routine screening every 1–3 years.
+Prediabetes → lifestyle intervention.
+Diabetes → treat as Type 2 diabetes.
+
+--------------------------------------------------
+
+DIFFERENTIATING GDM FROM PRE-EXISTING DIABETES
+
+Diabetes diagnosed in first trimester with:
+FPG ≥126 mg/dL
+HbA1c ≥6.5%
+Random glucose ≥200 mg/dL with symptoms
+
+This is considered overt diabetes, not GDM.
+
+--------------------------------------------------
+
+CHATBOT SAFETY AND RESPONSE LOGIC
+
+If pregnant and weeks <24 with risk factors → early screening advice.
+If pregnant 24–28 weeks → explain OGTT clearly.
+If report shows any abnormal value → do not reassure falsely.
+If high glucose with symptoms → urgent obstetric referral.
+Avoid giving medication advice unless under doctor supervision.
+
+--------------------------------------------------
+
+COMMON USER QUESTIONS CHATBOT MUST HANDLE
+
+Is GDM permanent?
+Will insulin harm my baby?
+Can diet alone control GDM?
+Will GDM affect future pregnancies?
+Can GDM occur without symptoms?
+
+--------------------------------------------------
+
+KEY CHATBOT PRINCIPLES
+
+Use reassuring but factual language.
+Emphasize fetal safety.
+Encourage compliance without fear.
+Never minimize abnormal values.
+
+--------------------------------------------------
+
+END OF DOCUMENT 5
+INTENT: DIAGNOSIS / TESTS / REPORTS – GESTATIONAL DIABETES
+
+
+DOCUMENT 6
+PEDIATRIC DIABETES (CHILDREN & ADOLESCENTS)
+TESTS, DIAGNOSIS, REPORT INTERPRETATION & CHATBOT LOGIC
+
+INTENT TAGS
+intent:test
+intent:diagnosis
+population:pediatric
+
+PURPOSE OF THIS DOCUMENT
+This document enables the chatbot to accurately handle diabetes-related test results, diagnosis logic, and safety decisions for children and adolescents (0–18 years). Pediatric diabetes differs significantly from adult diabetes in cause, progression, urgency, and risk. The chatbot must prioritize early detection, emergency recognition, and correct classification.
+
+--------------------------------------------------
+
+WHAT IS PEDIATRIC DIABETES
+
+Pediatric diabetes refers to diabetes diagnosed in infants, children, or adolescents. It includes multiple types, with Type 1 diabetes being the most common, followed by Type 2 diabetes (increasing in adolescents), and rare monogenic forms.
+
+--------------------------------------------------
+
+TYPES OF PEDIATRIC DIABETES
+
+1. TYPE 1 DIABETES (MOST COMMON)
+Autoimmune destruction of pancreatic beta cells.
+Absolute insulin deficiency.
+Rapid onset.
+High risk of diabetic ketoacidosis (DKA).
+
+2. TYPE 2 DIABETES (INCREASING)
+Insulin resistance with relative insulin deficiency.
+Strongly associated with obesity and puberty.
+Slower onset than Type 1.
+
+3. MONOGENIC DIABETES (RARE)
+Single-gene mutation.
+Often misdiagnosed as Type 1 or Type 2.
+Includes neonatal diabetes and MODY.
+
+--------------------------------------------------
+
+WHY PEDIATRIC DIABETES IS DIFFERENT
+
+Faster progression to emergencies.
+Children may not recognize or report symptoms.
+Higher risk of DKA at diagnosis.
+Growth, puberty, and hormones affect glucose control.
+Diagnostic thresholds are same as adults, but interpretation differs.
+
+--------------------------------------------------
+
+COMMON SYMPTOMS IN CHILDREN
+
+Classic symptoms:
+Frequent urination (bedwetting in toilet-trained child)
+Excessive thirst
+Increased hunger
+Unexplained weight loss
+
+Other symptoms:
+Fatigue
+Blurred vision
+Recurrent infections
+Irritability
+Poor school performance
+
+EMERGENCY SYMPTOMS (DKA):
+Vomiting
+Abdominal pain
+Rapid breathing
+Fruity breath
+Altered consciousness
+
+--------------------------------------------------
+
+WHEN TO SUSPECT PEDIATRIC DIABETES
+
+Any child with:
+Polyuria + polydipsia
+Weight loss
+Persistent hyperglycemia
+DKA features
+Family history of diabetes
+Obesity with acanthosis nigricans (Type 2 risk)
+
+--------------------------------------------------
+
+DIAGNOSTIC CRITERIA (SAME AS ADULTS)
+
+Diabetes is diagnosed if ANY ONE of the following is present:
+
+Fasting Plasma Glucose (FPG) ≥126 mg/dL
+OR
+Random Plasma Glucose ≥200 mg/dL with symptoms
+OR
+2-hour Plasma Glucose ≥200 mg/dL during OGTT
+OR
+HbA1c ≥6.5% (use cautiously in children)
+
+--------------------------------------------------
+
+IMPORTANT CHATBOT RULE
+
+If child has symptoms AND random glucose ≥200 mg/dL,
+DO NOT delay diagnosis for confirmatory tests.
+
+--------------------------------------------------
+
+FASTING PLASMA GLUCOSE INTERPRETATION (CHILDREN)
+
+Normal: <100 mg/dL
+Prediabetes: 100–125 mg/dL
+Diabetes: ≥126 mg/dL
+
+--------------------------------------------------
+
+ORAL GLUCOSE TOLERANCE TEST (OGTT)
+
+Used mainly for:
+Type 2 diabetes suspicion
+Prediabetes evaluation
+Unclear fasting glucose
+
+Procedure:
+Overnight fasting
+Glucose dose: 1.75 g/kg body weight (max 75 g)
+2-hour plasma glucose measured
+
+Interpretation:
+<140 mg/dL → Normal
+140–199 mg/dL → Prediabetes
+≥200 mg/dL → Diabetes
+
+--------------------------------------------------
+
+HbA1c IN PEDIATRIC DIABETES
+
+Advantages:
+Reflects long-term glucose
+Useful for monitoring
+
+Limitations:
+Less sensitive for early Type 1 diabetes
+May miss rapid-onset disease
+Affected by anemia, hemoglobinopathies
+
+CHATBOT RULE
+HbA1c alone should not rule out diabetes in symptomatic children.
+
+--------------------------------------------------
+
+DISTINGUISHING TYPE 1 VS TYPE 2 IN CHILDREN
+
+TYPE 1 CLUES:
+Younger age
+Lean body
+Rapid symptom onset
+Ketosis or DKA
+Autoimmune history
+
+TYPE 2 CLUES:
+Adolescents
+Overweight or obese
+Family history of Type 2 diabetes
+Acanthosis nigricans
+No ketosis initially
+
+--------------------------------------------------
+
+AUTOANTIBODY TESTS (TYPE 1 CONFIRMATION)
+
+GAD65 antibodies
+IA-2 antibodies
+Insulin autoantibodies (IAA)
+ZnT8 antibodies
+
+Presence confirms autoimmune Type 1 diabetes.
+Absence does not completely exclude it.
+
+--------------------------------------------------
+
+C-PEPTIDE TEST
+
+Low or undetectable → Type 1 diabetes
+Normal or high → Type 2 or monogenic diabetes
+
+--------------------------------------------------
+
+MONOGENIC DIABETES (SPECIAL CASE)
+
+Suspect if:
+Diagnosis before 6 months of age
+Strong family history across generations
+Mild stable fasting hyperglycemia
+No autoantibodies
+Preserved C-peptide
+
+Requires genetic testing.
+Management differs from Type 1 and Type 2.
+
+--------------------------------------------------
+
+DIABETIC KETOACIDOSIS (DKA) – EMERGENCY
+
+Diagnostic Criteria:
+Blood glucose >200 mg/dL
+AND
+Ketones present (blood or urine)
+AND
+Metabolic acidosis (pH <7.3 or bicarbonate <15)
+
+CHATBOT EMERGENCY RULE
+If DKA suspected → IMMEDIATE HOSPITAL REFERRAL
+
+--------------------------------------------------
+
+SCREENING FOR TYPE 2 DIABETES IN CHILDREN
+
+Recommended for:
+Age ≥10 years or puberty onset
+Overweight or obese
+Plus one or more risk factors
+
+Screening tests:
+FPG
+HbA1c
+OGTT if needed
+
+--------------------------------------------------
+
+INTERPRETING BORDERLINE RESULTS
+
+Mild elevation without symptoms:
+Repeat testing required.
+Lifestyle intervention advised.
+
+Symptoms present:
+Treat as diabetes until proven otherwise.
+
+--------------------------------------------------
+
+POST-DIAGNOSIS BASELINE TESTS
+
+Blood ketones or urine ketones
+Electrolytes
+Renal function
+Thyroid function (Type 1)
+Celiac screening (Type 1)
+
+--------------------------------------------------
+
+CHATBOT SAFETY AND RESPONSE LOGIC
+
+Never reassure if glucose ≥200 mg/dL with symptoms.
+Always flag possible Type 1 diabetes urgently.
+Avoid suggesting oral drugs without diagnosis.
+Encourage pediatric endocrinologist referral.
+Emphasize that early treatment prevents complications.
+
+--------------------------------------------------
+
+COMMON USER QUESTIONS CHATBOT MUST HANDLE
+
+Can children get Type 2 diabetes?
+Is diabetes lifelong in children?
+Can diabetes be cured in kids?
+Is insulin mandatory?
+Will growth be affected?
+
+--------------------------------------------------
+
+KEY CHATBOT PRINCIPLES
+
+Children deteriorate faster than adults.
+When in doubt, escalate.
+Use simple, calm language for parents.
+Prioritize safety over reassurance.
+
+--------------------------------------------------
+
+END OF DOCUMENT 6
+INTENT: TEST / DIAGNOSIS – PEDIATRIC DIABETES
+
+
+DOCUMENT 7
+EMERGENCY LAB PATTERNS IN DIABETES
+DKA (DIABETIC KETOACIDOSIS) & HHS (HYPEROSMOLAR HYPERGLYCEMIC STATE)
+
+INTENT TAGS
+intent:test
+intent:reports
+intent:diagnosis
+severity:emergency
+
+PURPOSE OF THIS DOCUMENT
+This document trains the chatbot to recognize life-threatening diabetic emergencies using laboratory patterns, symptoms, and decision logic. The chatbot must detect emergencies instantly, avoid reassurance, and direct the user to urgent hospital care.
+
+--------------------------------------------------
+
+WHY EMERGENCY LAB PATTERNS MATTER
+
+DKA and HHS can be fatal if delayed.
+Symptoms may appear vague initially.
+Lab patterns often reveal severity before symptoms.
+Chatbot must act as an early warning system.
+
+--------------------------------------------------
+
+OVERVIEW OF DIABETIC EMERGENCIES
+
+1. DIABETIC KETOACIDOSIS (DKA)
+Primarily Type 1 diabetes (can occur in Type 2).
+Absolute or severe insulin deficiency.
+Rapid onset (hours to days).
+High ketones and metabolic acidosis.
+
+2. HYPEROSMOLAR HYPERGLYCEMIC STATE (HHS)
+Usually Type 2 diabetes.
+Relative insulin deficiency.
+Slow onset (days to weeks).
+Extreme hyperglycemia and dehydration.
+Minimal or absent ketosis.
+
+--------------------------------------------------
+
+COMMON TRIGGERS FOR BOTH DKA AND HHS
+
+Missed insulin doses
+Undiagnosed diabetes
+Infections
+Surgery or trauma
+Myocardial infarction
+Stroke
+Steroids or other drugs
+Severe dehydration
+
+--------------------------------------------------
+
+DIABETIC KETOACIDOSIS (DKA)
+
+CORE PATHOPHYSIOLOGY
+Insulin deficiency → fat breakdown
+Fat breakdown → ketone production
+Ketones → metabolic acidosis
+Acidosis + dehydration → shock risk
+
+--------------------------------------------------
+
+DKA DIAGNOSTIC LAB CRITERIA
+
+Blood glucose:
+>200 mg/dL (children)
+>250 mg/dL (adults)
+
+Ketones:
+Positive blood ketones (β-hydroxybutyrate preferred)
+or positive urine ketones
+
+Metabolic acidosis:
+Arterial pH <7.3
+OR
+Serum bicarbonate <15 mEq/L
+
+--------------------------------------------------
+
+DKA SEVERITY CLASSIFICATION
+
+MILD DKA
+pH: 7.25–7.30
+Bicarbonate: 15–18 mEq/L
+Mental status: alert
+
+MODERATE DKA
+pH: 7.00–7.24
+Bicarbonate: 10–14 mEq/L
+Mental status: drowsy
+
+SEVERE DKA
+pH: <7.00
+Bicarbonate: <10 mEq/L
+Mental status: stupor/coma
+
+--------------------------------------------------
+
+TYPICAL DKA LAB PATTERN
+
+Glucose: high (moderate to very high)
+Ketones: high
+pH: low
+Bicarbonate: low
+Anion gap: high
+Potassium: normal or high initially (total body depleted)
+Sodium: low or normal (pseudo-hyponatremia)
+Creatinine: elevated (dehydration)
+
+--------------------------------------------------
+
+KEY CLINICAL FEATURES OF DKA
+
+Polyuria
+Polydipsia
+Vomiting
+Abdominal pain
+Rapid deep breathing (Kussmaul respiration)
+Fruity (acetone) breath
+Altered consciousness
+
+--------------------------------------------------
+
+CHATBOT DKA EMERGENCY RULES
+
+If glucose >200 mg/dL + ketones + vomiting → EMERGENCY
+If pH <7.3 or bicarbonate <15 → EMERGENCY
+Never advise home management
+Immediate hospital referral required
+
+--------------------------------------------------
+
+HYPEROSMOLAR HYPERGLYCEMIC STATE (HHS)
+
+CORE PATHOPHYSIOLOGY
+Relative insulin deficiency
+Extreme hyperglycemia
+Severe dehydration
+High plasma osmolality
+Minimal ketosis
+
+--------------------------------------------------
+
+HHS DIAGNOSTIC LAB CRITERIA
+
+Blood glucose:
+≥600 mg/dL
+
+Serum osmolality:
+>320 mOsm/kg
+
+Ketones:
+Absent or mild
+
+pH:
+>7.30
+
+Bicarbonate:
+>18 mEq/L
+
+--------------------------------------------------
+
+TYPICAL HHS LAB PATTERN
+
+Glucose: extremely high
+Ketones: absent or trace
+pH: normal or mildly low
+Bicarbonate: normal or mildly reduced
+Sodium: often high (severe dehydration)
+Creatinine: high
+Urea: high
+Osmolality: very high
+
+--------------------------------------------------
+
+KEY CLINICAL FEATURES OF HHS
+
+Profound dehydration
+Extreme thirst
+Dry skin and mucosa
+Neurological signs:
+Confusion
+Seizures
+Coma
+
+--------------------------------------------------
+
+DKA VS HHS – KEY DIFFERENCES
+
+Onset:
+DKA – rapid
+HHS – slow
+
+Glucose:
+DKA – moderately high
+HHS – extremely high
+
+Ketones:
+DKA – high
+HHS – minimal
+
+Acidosis:
+DKA – severe
+HHS – mild or absent
+
+Typical patient:
+DKA – Type 1, children/young adults
+HHS – Type 2, elderly
+
+--------------------------------------------------
+
+MIXED DKA–HHS STATES
+
+Some patients show overlapping features:
+Very high glucose + ketosis + mild acidosis
+These are also medical emergencies.
+
+--------------------------------------------------
+
+ELECTROLYTE DISTURBANCES (BOTH STATES)
+
+Potassium:
+May appear high initially
+Drops rapidly after insulin therapy
+Life-threatening arrhythmia risk
+
+Sodium:
+Often falsely low due to hyperglycemia
+
+Phosphate:
+Low during treatment
+
+--------------------------------------------------
+
+ANION GAP METABOLIC ACIDOSIS
+
+High anion gap indicates ketone accumulation.
+Used to track resolution of DKA.
+
+--------------------------------------------------
+
+URINE VS BLOOD KETONES
+
+Blood ketones preferred (β-hydroxybutyrate).
+Urine ketones may lag behind clinical status.
+
+--------------------------------------------------
+
+CHATBOT SAFETY MESSAGES (MANDATORY)
+
+These conditions are medical emergencies.
+Do not delay hospital care.
+Do not attempt home treatment.
+Immediate IV fluids and insulin required.
+
+--------------------------------------------------
+
+CHATBOT DECISION LOGIC
+
+If glucose ≥600 mg/dL → suspect HHS
+If ketones positive + acidosis → suspect DKA
+If mental status altered → emergency
+If unsure → treat as emergency
+
+--------------------------------------------------
+
+COMMON USER INPUT PATTERNS CHATBOT MUST FLAG
+
+"vomiting + high sugar"
+"breathing fast"
+"fruity breath"
+"confusion + very high glucose"
+"child with high sugar"
+
+--------------------------------------------------
+
+IMPORTANT CHATBOT PRINCIPLES
+
+Never downplay emergency labs.
+Escalation is mandatory.
+Speed saves lives.
+Clarity over comfort.
+
+--------------------------------------------------
+
+END OF DOCUMENT 7
+INTENT: TEST / REPORTS / DIAGNOSIS – DIABETIC EMERGENCIES
+
+
+DOCUMENT 3
+RANDOM PLASMA GLUCOSE (RPG / RBS)
+(INTENT: TEST / REPORTS / DIAGNOSIS)
+
+--------------------------------------------------
+DEFINITION
+
+Random Plasma Glucose (RPG), also called Random Blood Sugar (RBS),
+measures the concentration of glucose in blood at any random time
+of the day, irrespective of the last meal.
+
+No fasting is required.
+No meal timing restriction exists.
+
+--------------------------------------------------
+WHY RPG IS IMPORTANT
+
+RPG is the fastest laboratory test to:
+Detect undiagnosed diabetes
+Identify dangerous hyperglycemia
+Support emergency diagnosis
+Correlate acute symptoms with glucose levels
+
+It is especially useful when waiting for fasting tests is unsafe.
+
+--------------------------------------------------
+WHAT RPG MEASURES PHYSIOLOGICALLY
+
+Represents:
+Current circulating blood glucose
+Balance between insulin action and glucose intake
+Acute metabolic state
+
+Does NOT measure:
+Long-term glucose control
+Average glucose over time
+
+--------------------------------------------------
+DIAGNOSTIC INTERPRETATION
+
+RPG ≥200 mg/dL (11.1 mmol/L)
+WITH classic symptoms of hyperglycemia
+→ DIAGNOSTIC OF DIABETES
+
+Classic symptoms include:
+Polyuria (frequent urination)
+Polydipsia (excessive thirst)
+Polyphagia (excessive hunger)
+Unexplained weight loss
+Fatigue
+Blurred vision
+
+--------------------------------------------------
+IMPORTANT RULE
+
+RPG ≥200 mg/dL WITHOUT symptoms
+→ NOT sufficient alone for diagnosis
+→ Requires confirmation with:
+Fasting Plasma Glucose (FPG)
+OR
+HbA1c
+OR
+OGTT
+
+--------------------------------------------------
+NORMAL AND ABNORMAL RANGES (CONTEXTUAL)
+
+<140 mg/dL
+Likely normal (context dependent)
+
+140–199 mg/dL
+Possible impaired glucose regulation
+Needs further testing
+
+≥200 mg/dL
+Highly suspicious
+Diagnostic only if symptoms present
+
+--------------------------------------------------
+WHEN RPG IS USED (CLINICAL SCENARIOS)
+
+Acute hyperglycemia symptoms
+Emergency department evaluation
+Severely ill patients
+Patients unable to fast
+Opportunistic screening
+Suspected DKA or HHS
+Initial triage in clinics
+
+--------------------------------------------------
+RPG IN EMERGENCY SETTINGS
+
+RPG is often the FIRST test done in:
+Vomiting + dehydration
+Altered mental status
+Rapid breathing
+Suspected diabetic emergencies
+
+Very high RPG values (>300–400 mg/dL)
+→ Immediate escalation
+→ Check ketones, electrolytes, ABG
+
+--------------------------------------------------
+RPG AND DIABETIC EMERGENCIES
+
+RPG >250 mg/dL
+→ Check ketones (DKA risk)
+
+RPG ≥600 mg/dL
+→ Strongly suspect HHS
+
+--------------------------------------------------
+LIMITATIONS OF RPG
+
+Affected by:
+Recent meals
+Stress
+Infection
+Medications (steroids)
+IV glucose
+
+Cannot:
+Differentiate Type 1 vs Type 2
+Assess chronic control
+Replace HbA1c
+
+--------------------------------------------------
+CHATBOT-SPECIFIC INTERPRETATION LOGIC
+
+IF RPG ≥200 mg/dL AND symptoms present
+→ Diagnose diabetes
+→ Advise confirmatory baseline tests
+→ Provide urgency guidance
+
+IF RPG ≥300 mg/dL
+→ Flag possible emergency
+→ Ask about vomiting, breathing, confusion
+→ Recommend immediate medical care
+
+IF RPG 140–199 mg/dL
+→ Advise fasting glucose or HbA1c
+→ Educate about prediabetes risk
+
+--------------------------------------------------
+CHATBOT SAFETY RULES
+
+Never reassure if RPG is very high
+Never delay emergency referral
+Always assess symptoms with RPG value
+Always suggest follow-up testing
+
+--------------------------------------------------
+FOLLOW-UP TESTS AFTER RPG
+
+Fasting Plasma Glucose (FPG)
+HbA1c
+OGTT (if needed)
+Ketone testing (if symptomatic)
+
+--------------------------------------------------
+PATIENT-FRIENDLY EXPLANATION (CHATBOT USE)
+
+"This test shows your sugar level right now.
+Because it is high and you have symptoms,
+it strongly suggests diabetes.
+We still confirm with fasting or HbA1c tests,
+but treatment should not be delayed."
+
+--------------------------------------------------
+COMMON USER PHRASES CHATBOT MUST MAP
+
+"My random sugar is 240"
+"I checked sugar after lunch"
+"Doctor did random sugar test"
+"Suddenly sugar came very high"
+
+--------------------------------------------------
+INDEXING TAGS (FOR RAG)
+
+test:RPG
+test:RBS
+diagnosis:diabetes
+severity:moderate/high
+context:emergency/triage
+
+--------------------------------------------------
+END OF DOCUMENT 3
+RANDOM PLASMA GLUCOSE (RPG / RBS)
+
+
+DOCUMENT 9
+ORAL GLUCOSE TOLERANCE TEST (OGTT)
+(INTENT: TEST / REPORTS / DIAGNOSIS)
+
+--------------------------------------------------
+DEFINITION
+
+The Oral Glucose Tolerance Test (OGTT) measures how efficiently
+the body processes a fixed glucose load over time.
+
+It evaluates:
+Post-meal glucose handling
+Insulin secretion timing
+Insulin resistance
+Early beta-cell dysfunction
+
+Standard adult test uses:
+75 grams of anhydrous glucose dissolved in water.
+
+--------------------------------------------------
+WHY OGTT EXISTS (CLINICAL PURPOSE)
+
+OGTT is used when routine tests fail to explain symptoms.
+
+It detects:
+Early diabetes missed by fasting glucose
+Prediabetes (impaired glucose tolerance)
+Post-prandial hyperglycemia
+Gestational diabetes
+Atypical diabetes patterns
+
+OGTT answers:
+"Can the body handle sugar after a meal?"
+
+--------------------------------------------------
+WHEN OGTT IS INDICATED
+
+Normal fasting glucose but symptoms present
+Borderline HbA1c
+Suspected prediabetes
+Unexplained post-meal fatigue, sweating, dizziness
+Lean adults with diabetes symptoms
+PCOS patients
+Children or adolescents
+Gestational diabetes screening
+Suspected reactive hypoglycemia
+
+--------------------------------------------------
+WHEN OGTT IS NOT ROUTINELY USED
+
+Routine diabetes monitoring
+Follow-up of known diabetes
+Acutely ill patients
+Hospitalized or stressed patients
+
+--------------------------------------------------
+TEST PREPARATION (VERY IMPORTANT)
+
+Patient must:
+Fast for 8–12 hours (only water allowed)
+Eat normal carbohydrates for 3 days before test
+Avoid alcohol for 24 hours
+Avoid smoking on test day
+Avoid caffeine on test day
+Avoid heavy exercise before and during test
+Avoid acute illness
+
+Medications affecting glucose should be discussed with doctor.
+
+--------------------------------------------------
+STEP-BY-STEP PROCEDURE
+
+Step 1:
+Fasting blood glucose sample taken (0 hour)
+
+Step 2:
+Patient drinks 75 g glucose dissolved in water
+Consumed within 5 minutes
+
+Step 3:
+Patient rests quietly
+No eating, drinking (except water), smoking, or exercise
+
+Step 4:
+Blood glucose measured at:
+2 hours (mandatory)
+
+Optional:
+1-hour value (research or special cases)
+
+--------------------------------------------------
+DIAGNOSTIC INTERPRETATION (2-HOUR VALUE)
+
+Normal glucose tolerance:
+<140 mg/dL (7.8 mmol/L)
+
+Prediabetes (Impaired Glucose Tolerance):
+140–199 mg/dL (7.8–11.0 mmol/L)
+
+Diabetes mellitus:
+≥200 mg/dL (11.1 mmol/L)
+
+--------------------------------------------------
+IMPORTANT DIAGNOSTIC RULE
+
+A single abnormal OGTT should be:
+Confirmed on another day
+UNLESS classic symptoms are present
+
+--------------------------------------------------
+WHAT OGTT REVEALS THAT FASTING TEST CANNOT
+
+Delayed insulin secretion
+Early insulin resistance
+Post-prandial hyperglycemia
+Beta-cell exhaustion
+Gut–insulin axis dysfunction
+
+Fasting glucose may be normal
+But OGTT can already be diabetic.
+
+--------------------------------------------------
+OGTT IN GESTATIONAL DIABETES (SPECIAL NOTE)
+
+Pregnancy uses different protocols:
+50 g screening test
+100 g or 75 g diagnostic test
+Different cut-off values
+
+Chatbot rule:
+Never apply non-pregnant OGTT cut-offs to pregnancy.
+
+--------------------------------------------------
+LIMITATIONS OF OGTT
+
+Time-consuming (2–3 hours)
+Patient discomfort
+Poor reproducibility
+Affected by stress or illness
+Affected by drugs (steroids, beta-agonists)
+
+Not suitable for routine follow-up.
+
+--------------------------------------------------
+COMMON SIDE EFFECTS DURING TEST
+
+Nausea
+Dizziness
+Sweating
+Weakness
+Headache
+
+Rare:
+Vomiting (test may need rescheduling)
+
+--------------------------------------------------
+CHATBOT SAFETY & EDUCATION RULES
+
+Explain preparation clearly
+Warn patient not to exercise during test
+Explain symptoms during test are temporary
+Do not diagnose based on fasting value alone
+Always use 2-hour value for interpretation
+
+--------------------------------------------------
+CHATBOT DECISION LOGIC
+
+IF fasting normal + symptoms present
+→ Recommend OGTT
+
+IF OGTT ≥200 mg/dL
+→ Diagnose diabetes
+→ Recommend baseline evaluation
+
+IF OGTT 140–199 mg/dL
+→ Diagnose prediabetes
+→ Advise lifestyle intervention
+
+IF OGTT normal
+→ Reassure
+→ Evaluate other causes of symptoms
+
+--------------------------------------------------
+OGTT VS OTHER TESTS (CHATBOT CONTEXT)
+
+OGTT → Best for early and post-meal abnormalities
+FPG → Best for baseline screening
+HbA1c → Best for long-term control
+CGM → Best for glucose patterns
+
+--------------------------------------------------
+PATIENT-FRIENDLY CHATBOT EXPLANATION
+
+"This test checks how your body handles sugar after drinking it.
+Some people have normal fasting sugar but high sugar after meals.
+That is why this test is needed."
+
+--------------------------------------------------
+COMMON USER QUERIES CHATBOT MUST MAP
+
+"OGTT test meaning"
+"2 hour sugar test"
+"Glucose tolerance test"
+"Why fasting sugar is normal but OGTT high"
+"Is OGTT compulsory?"
+
+--------------------------------------------------
+INDEXING TAGS (FOR RAG)
+
+test:OGTT
+test:glucose_tolerance
+diagnosis:prediabetes
+diagnosis:diabetes
+context:postprandial
+severity:low/moderate
+
+--------------------------------------------------
+END OF DOCUMENT 4
+ORAL GLUCOSE TOLERANCE TEST (OGTT)
+
+

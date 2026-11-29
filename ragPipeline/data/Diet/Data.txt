@@ -1,0 +1,1009 @@
+ID|Fruit_Name|Regional_Name|GI_Approx|Fiber_g|Sugar_g|Diabetes_Suitability
+001|Jamun|Black Plum|25|0.9|5.8|Excellent: Contains jamboline.
+002|Guava|Amrood|12|5.4|8.9|Excellent: High fiber, low GI.
+003|Amla|Indian Gooseberry|15|4.3|4.0|Excellent: Rich in Vitamin C.
+004|Bael|Wood Apple|35|2.9|10.0|Good: High medicinal value.
+005|Kamrakh|Star Fruit|30|2.8|4.0|Good: Low calorie and sugar.
+006|Ber|Indian Jujube|28|3.0|10.0|Good: High in antioxidants.
+007|Phalsa|Indian Sherbet Berry|30|1.9|6.0|Good: Low glycemic load.
+008|Sitaphal|Custard Apple|54|4.4|12.9|Moderate: Watch portion size.
+009|Nasphati|Pear|38|3.1|9.8|Good: High fiber (Pectin).
+010|Santra|Orange|40|2.4|9.4|Good: Best consumed whole.
+011|Seb|Apple|39|2.4|10.4|Good: Eat with skin for fiber.
+012|Anaar|Pomegranate|35|4.0|13.7|Moderate: High in polyphenols.
+013|Papita (Raw)|Raw Papaya|35|1.7|4.0|Good: Low sugar, high enzymes.
+014|Aam (Raw)|Kairi|40|1.6|6.0|Good: Lower sugar than ripe mango.
+015|Chikoo|Sapota|58|5.3|20.0|Limit: High sugar density.
+016|Kela (Small)|Elaichi Banana|51|2.6|12.2|Moderate: Limit to one small.
+017|Tarbuj|Watermelon|72|0.4|6.2|Avoid: High GI spike.
+018|Ananas|Pineapple|59|1.4|9.9|Moderate: Limit portion.
+019|Angoor|Grapes|53|0.9|16.0|Moderate: Limit to 10-12 pieces.
+020|Kathal (Raw)|Raw Jackfruit|25|1.5|3.0|Excellent: Great rice substitute.
+021|Kaitha|Elephant Apple|35|5.0|8.0|Good: Very fibrous.
+022|Karaunda|Natal Plum|30|2.5|4.5|Good: Often used in pickles.
+023|Shahtoot|Mulberry|25|1.7|8.1|Good: Low GI berry.
+024|Anjeer (Fresh)|Fig|51|2.9|16.0|Moderate: High fiber but sugary.
+025|Khubani (Fresh)|Apricot|34|2.0|9.0|Good: Low GI.
+026|Aadu|Peach|42|1.5|8.0|Good: High water content.
+027|Aloo Bukhara|Plum|40|1.4|9.9|Good: Low calorie.
+028|Litchi|Lychee|50|1.3|15.0|Moderate: Eat in moderation.
+029|Kiwi|Kiwi|50|3.0|9.0|Good: High Vitamin C and fiber.
+030|Kharbuja|Muskmelon|65|0.9|8.0|Moderate: High GI, low GL.
+031|Nimbu|Lemon|20|2.8|2.5|Excellent: Very low sugar.
+032|Mosambi|Sweet Lime|40|0.5|8.0|Good: High Vitamin C.
+033|Chakotra|Pomelo|30|1.0|9.0|Good: Low GI citrus.
+034|Dragon Fruit|Kamalam|48|3.1|7.6|Good: Low sugar content.
+035|Passion Fruit|Krishna Phal|30|10.4|11.0|Excellent: Extreme fiber.
+036|Avocado|Makhanphal|15|6.7|0.7|Excellent: Healthy fats, no sugar.
+037|Strawberry|Strawberry|40|2.0|4.9|Excellent: Low sugar berry.
+038|Blueberry|Blueberry|53|2.4|10.0|Good: High antioxidants.
+039|Raspberry|Raspberry|32|6.5|4.4|Excellent: Very high fiber.
+040|Cranberry|Cranberry|45|4.6|4.0|Good: Best if unsweetened.
+041|Blackberry|Jamun (English)|25|5.0|4.9|Excellent: Low GI.
+042|Bilberry|Bilberry|50|2.8|10.0|Good: Vision health benefits.
+043|Elderberry|Elderberry|50|7.0|7.0|Good: Immune support.
+044|Goji Berry|Goji Berry|29|13.0|45.0|Moderate: High fiber, high sugar.
+045|Blackcurrant|Blackcurrant|45|3.0|10.0|Good: High Vitamin C.
+046|Quince|Bahi|35|1.9|8.9|Good: Very tart, low sugar.
+047|Loquat|Lokat|45|1.7|9.0|Moderate: High Vitamin A.
+048|Persimmon|Tendu Phal|50|3.6|12.5|Moderate: High fiber.
+049|Imli|Tamarind|60|5.1|30.0|Limit: High sugar concentration.
+050|Khajur (Fresh)|Dates|62|6.7|63.0|Limit: Very high sugar density.
+051|Nariyal|Coconut Meat|45|9.0|6.0|Good: High fat, low GI.
+052|Singhara|Water Chestnut|60|3.0|4.8|Moderate: High starch.
+053|Kamal Kakri|Lotus Root|33|4.9|0.5|Excellent: Very low sugar.
+054|Rambutan|Rambutan|50|0.9|14.0|Moderate: High sugar.
+055|Mangosteen|Mangosteen|45|1.8|15.0|Moderate: High antioxidants.
+056|Durian|Durian|50|3.8|20.0|Moderate: Very high calorie.
+057|Longan|Longan|50|1.1|15.0|Moderate: Watch portions.
+058|Salak|Snake Fruit|45|1.0|15.0|Moderate: High tannins.
+059|Langsat|Langsat|45|1.0|12.0|Moderate: Regional favorite.
+060|Hanuman Phal|Soursop|32|3.3|13.5|Good: Anti-inflammatory.
+061|Breadfruit|Bakri-Chajja|40|4.9|11.0|Good: Complex carb.
+062|Ackee|Ackee|15|0.8|0.1|Good: High fat fruit.
+063|Feijoa|Pineapple Guava|50|6.4|8.0|Good: High fiber.
+064|Jabuticaba|Jabuticaba|45|0.6|12.0|Moderate: Grape-like berry.
+065|Kiwano|Horned Melon|35|1.2|3.0|Excellent: Mostly water.
+066|Mirabelle|Mirabelle Plum|40|1.5|10.0|Good: Low GI plum.
+067|Damson|Damson Plum|40|1.5|9.0|Good: High skin fiber.
+068|Greengage|Greengage Plum|40|1.5|10.0|Good: Tart plum variety.
+069|Medlar|Medlar|35|5.0|10.0|Good: Very fibrous.
+070|Jamrul|Rose Apple|30|1.5|4.5|Excellent: Very high water.
+071|Pani Amrood|Water Apple|30|1.5|4.0|Excellent: High hydration.
+072|Tadgola|Ice Apple|35|1.0|5.0|Excellent: Low sugar coolant.
+073|Chalta|Elephant Apple|35|4.0|5.0|Excellent: Sour and fibrous.
+074|Lakoocha|Monkey Fruit|35|2.0|7.0|Good: Rare regional fruit.
+075|Jangli Khajur|Wild Date|50|5.0|15.0|Moderate: Fibrous skin.
+076|Bilimbi|Bilimbi|20|1.0|3.0|Excellent: Very acidic/sour.
+077|Jungli Jalebi|Madras Thorn|25|1.2|5.0|Excellent: Low sugar pod.
+078|Kair|Wild Caper|15|5.0|2.0|Excellent: Used in Rajasthan.
+079|Gunda|Glue Berry|30|3.0|5.0|Good: High fiber berry.
+080|Lasora|Indian Cherry|30|2.0|6.0|Good: Slimy fiber helps.
+081|Kerda|Kerda Berry|20|4.0|3.0|Excellent: Very low GI.
+082|Kachri|Wild Melon|30|2.0|4.0|Good: Used in deserts.
+083|Tendu|Persimmon (Indian)|45|3.5|12.0|Moderate: Local forest fruit.
+084|Khirni|Rayal|40|2.0|12.0|Moderate: Sweet forest berry.
+085|Mahua|Mahua|50|2.5|15.0|Limit: High sugar when dried.
+086|Chironji|Cuddapah Almond|15|2.0|1.0|Excellent: Low sugar seed/fruit.
+087|Kokum|Garcinia|25|2.0|4.0|Excellent: Weight management aid.
+088|Badhal|Monkey Jack|35|2.0|7.0|Good: Regional/Forest fruit.
+089|Galgal|Hill Lemon|20|2.5|3.0|Excellent: Citric acid rich.
+090|Bijora|Citron|20|3.0|3.0|Excellent: Mostly rind/fiber.
+091|Khasi Mandarin|Soh Niamtra|45|2.0|9.0|Good: Regional orange.
+092|Kachai Lemon|Manipur Lemon|20|2.8|2.5|Excellent: High juice content.
+093|Naga Orange|Naga Orange|45|2.2|9.5|Good: Low GI citrus.
+094|Soh-Phlang|Soh-Phlang|30|4.0|3.0|Excellent: Tuberous fruit.
+095|Soh-Shang|Soh-Shang|35|2.0|5.0|Good: Tart regional fruit.
+096|Soh-Ot|Indian Chestnut|30|5.0|4.0|Excellent: High starch/fiber.
+097|Soh-Iadei|Soh-Iadei|35|2.0|6.0|Good: Wild berry.
+098|Bignay|Salamander Tree|30|2.0|6.0|Good: Sour berry.
+099|Governor's Plum|Ramontchi|35|2.0|7.0|Good: Forest plum.
+100|Barbados Cherry|Acerola|20|1.1|4.0|Excellent: Vitamin C bomb.
+101|Surinam Cherry|Makhmali Phal|30|1.0|7.0|Good: High Vitamin A.
+102|Sea Buckthorn|Sibu|30|4.0|5.0|Excellent: Omega fatty acids.
+103|Prickly Pear|Nagfani Phal|35|3.6|6.0|Good: High fiber cactus.
+104|Nance|Nance|40|7.0|8.0|Good: High fiber content.
+105|Mamey Sapote|Mamey Sapote|50|5.4|20.0|Limit: High calorie density.
+106|Star Apple|Caimito|35|2.0|10.0|Good: Low sugar fruit.
+107|Canistel|Egg Fruit|50|2.0|15.0|Moderate: High starch.
+108|Lucuma|Lucuma|35|2.0|14.0|Good: Low GI sweetener.
+109|White Sapote|White Sapote|45|2.0|15.0|Moderate: Creamy fruit.
+110|Black Sapote|Chocolate Pudding Fruit|45|2.0|13.0|Moderate: Low fat.
+111|Boysenberry|Boysenberry|35|5.0|6.0|Excellent: High fiber.
+112|Loganberry|Loganberry|35|5.0|5.0|Excellent: Cross-breed berry.
+113|Tayberry|Tayberry|35|5.0|5.0|Excellent: High fiber.
+114|Marionberry|Marionberry|35|5.0|5.0|Excellent: Low sugar.
+115|Cloudberry|Cloudberry|40|1.0|6.0|Good: Rare arctic berry.
+116|Dewberry|Dewberry|35|5.0|4.0|Excellent: Low GI.
+117|Salmonberry|Salmonberry|35|2.0|4.0|Excellent: Low calorie.
+118|Thimbleberry|Thimbleberry|35|3.0|5.0|Excellent: Wild berry.
+119|Wineberry|Wineberry|35|4.0|5.0|Excellent: Tart flavor.
+120|Huckleberry|Huckleberry|45|3.0|8.0|Good: Rich in Vitamin C.
+121|Lingonberry|Lingonberry|40|4.0|6.0|Good: Anti-bacterial.
+122|Serviceberry|Juneberry|45|5.0|10.0|Good: High iron.
+123|Chokeberry|Aronia|25|5.0|4.0|Excellent: High antioxidants.
+124|Buffaloberry|Buffaloberry|35|3.0|5.0|Good: Tart berry.
+125|Sea Grape|Sea Grape|35|2.0|5.0|Good: Salty/Sweet berry.
+126|Juniper Berry|Juniper Berry|15|5.0|1.0|Excellent: Low sugar spice.
+127|Aronia|Aronia Berry|25|5.3|4.2|Excellent: Best for BP.
+128|White Mulberry|Safed Shahtoot|30|1.7|8.0|Good: Kidney support.
+129|Red Mulberry|Lal Shahtoot|30|1.7|8.0|Good: Blood health.
+130|Cantaloupe|Kharbuja|65|0.9|8.0|Moderate: High GI but low GL.
+131|Casaba Melon|Casaba|65|0.9|6.0|Moderate: Winter melon.
+132|Honeydew Melon|Honeydew|62|0.8|8.0|Moderate: Watch portions.
+133|Canary Melon|Canary Melon|62|0.8|8.0|Moderate: Yellow melon.
+134|Galia Melon|Galia Melon|65|0.8|7.0|Moderate: Hybrid melon.
+135|Persian Melon|Persian Melon|65|1.0|8.0|Moderate: Large melon.
+136|Santa Claus Melon|Christmas Melon|65|1.0|9.0|Moderate: Very sweet.
+137|Winter Melon|Pethakaddu|20|2.9|0.5|Excellent: Very low sugar.
+138|Bitter Melon|Karela|15|2.8|1.0|Excellent: Anti-diabetic fruit.
+139|Lauki|Bottle Gourd|15|1.2|2.0|Excellent: Low sugar fruit.
+140|Turiya|Ridge Gourd|15|0.5|2.0|Excellent: Very low GI.
+141|Pethakaddu|Ash Gourd|15|2.9|0.5|Excellent: High hydration.
+142|Tindora|Ivy Gourd|20|1.4|1.0|Excellent: Natural sugar lowerer.
+143|Parwal|Pointed Gourd|20|3.0|1.0|Excellent: High fiber.
+144|Chichinda|Snake Gourd|15|0.6|1.0|Excellent: Mostly water.
+145|Kantola|Spiny Gourd|20|3.0|1.0|Excellent: Seasonal favorite.
+146|Gilki|Sponge Gourd|15|0.5|1.5|Excellent: Low GI.
+147|Chayote|Chow Chow|20|1.7|1.7|Excellent: Good for heart.
+148|Kaddu|Pumpkin|75|0.5|2.8|Moderate: High GI, low GL.
+149|Butternut Squash|Squash|51|2.0|2.2|Good: High Vitamin A.
+150|Pawpaw|Pawpaw|50|2.6|10.0|Moderate: Tropical flavor.
+151|Kachcha Kela|Raw Plantain|30|2.3|1.0|Excellent: Resistant starch.
+152|Red Banana|Lal Kela|45|3.0|12.0|Good: Higher fiber than yellow.
+153|Blue Java Banana|Vanilla Banana|50|2.6|12.0|Moderate: Creamy.
+154|Burro Banana|Chunky Banana|48|2.6|11.0|Good: Tangy.
+155|Manzano Banana|Apple Banana|48|2.6|12.0|Moderate: Small.
+156|Mysore Banana|Mysore Kela|50|2.6|13.0|Moderate: Common in South.
+157|Cavendish Banana|Yellow Banana|51|2.6|12.2|Moderate: Limit to one.
+158|Lady Finger Banana|Lady Finger|50|2.6|12.0|Moderate: Thin skin.
+159|Pisang Raja|Pisang Raja|50|2.6|14.0|Moderate: Dessert banana.
+160|Finger Lime|Citrus Caviar|20|2.0|1.0|Excellent: Low GI garnish.
+161|Key Lime|Chota Nimbu|20|2.8|1.5|Excellent: High acidity.
+162|Kaffir Lime|Kaffir Nimbu|20|2.8|1.0|Excellent: Used for leaves/zest.
+163|Rangpur Lime|Rangpur|20|2.8|2.0|Excellent: Mandarin cross.
+164|Calamondin|Calamansi|20|2.0|2.0|Excellent: Small citrus.
+165|Kumquat|Kumquat|35|6.5|9.0|Excellent: High skin fiber.
+166|Tangelo|Tangelo|42|2.0|9.0|Good: Tangerine-Pomelo cross.
+167|Ugli Fruit|Ugli Fruit|42|2.0|8.0|Good: High Vitamin C.
+168|Clementine|Clementine|45|2.0|9.0|Good: Seedless.
+169|Satsuma|Satsuma|45|2.0|9.0|Good: Easy peel citrus.
+170|Blood Orange|Blood Orange|40|2.4|9.0|Good: High anthocyanins.
+171|Seville Orange|Bitter Orange|35|2.4|8.0|Good: Low sugar, bitter.
+172|Bergamot|Bergamot|20|2.4|5.0|Excellent: Heart health.
+173|Meyer Lemon|Meyer Lemon|20|2.8|3.0|Excellent: Sweeter lemon.
+174|Ponderosa Lemon|Big Lemon|20|3.0|3.0|Excellent: Giant lemon.
+175|Rough Lemon|Jambhiri|20|3.0|2.5|Excellent: Hardy citrus.
+176|Karna Khatta|Karna Orange|30|2.5|5.0|Good: Sour orange.
+177|Gajanimma|Gajanimma|25|2.0|4.0|Good: Used in pickles.
+178|Adajamir|Adajamir|25|2.0|4.0|Good: Aromatic lemon.
+179|Shaddock|Pampalimas|30|1.0|9.0|Good: Largest citrus.
+180|Natsudaidai|Natsudaidai|40|2.0|9.0|Good: Japanese citrus.
+181|Hassaku|Hassaku Orange|40|2.0|9.0|Good: Tart citrus.
+182|Hyuganatsu|Hyuganatsu|40|2.0|8.0|Good: Refreshing.
+183|Iyokan|Iyokan|45|2.0|10.0|Moderate: Sweet orange.
+184|Kabosu|Kabosu|20|2.0|2.0|Excellent: Acidic juice.
+185|Sudachi|Sudachi|20|2.0|1.5|Excellent: High juice.
+186|Yuzu|Yuzu|20|2.0|2.0|Excellent: High flavor.
+187|Breadnut|Breadnut|40|5.0|5.0|Good: Nut-like fruit.
+188|Pulasan|Pulasan|50|1.0|15.0|Moderate: Rambutan relative.
+189|Sapodilla|Pala|58|5.3|20.0|Limit: High sugar content.
+190|Bignay|Salamander Tree Berry|30|2.0|6.0|Good: High in Vitamin C.
+191|Cape Gooseberry|Rasbhari|45|4.8|3.9|Good: Low sugar, high fiber.
+192|Jungle Jalebi|Kodukkapuli|25|1.2|5.0|Excellent: Rare bean-fruit.
+193|Damson Plum|Damson|40|1.5|9.0|Good: Tart plum.
+194|Grewia|Phalsa|30|1.9|6.0|Good: Antioxidant rich.
+195|Star Apple|Caimito|35|2.0|10.0|Good: Low calorie.
+196|Prickly Pear|Nagfani|35|3.6|6.0|Good: Cactus fruit.
+197|Tamarillo|Tree Tomato|40|3.0|4.0|Good: Low sugar.
+198|Water Apple|Jamrul|30|1.5|4.0|Excellent: High water.
+199|Wood Apple|Bael|35|2.9|10.0|Good: Best for digestion.
+200|Indian Gooseberry|Amla|15|4.3|4.0|Excellent: Best for Diabetics.
+
+ID|Veg_Name|Regional_Name|GI_Approx|Fiber_g|Carbs_g|Diabetes_Suitability
+001|Bitter Gourd|Karela|15|2.8|3.7|Excellent: Contains polypeptide-p to lower sugar.
+002|Spinach|Palak|15|2.2|3.6|Excellent: High magnesium improves insulin usage.
+003|Okra|Bhindi|20|3.2|7.5|Excellent: Mucilage binds to excess glucose.
+004|Fenugreek Leaves|Methi|15|2.2|5.8|Excellent: Slows sugar absorption in blood.
+005|Bottle Gourd|Lauki|15|1.2|3.3|Excellent: 92% water; very low glycemic load.
+006|Ivy Gourd|Tindora|15|1.4|3.1|Excellent: Proven anti-hyperglycemic properties.
+007|Cabbage|Patta Gobhi|15|2.5|5.8|Excellent: Low calorie, high vitamin K.
+008|Cauliflower|Phool Gobhi|10|2.0|5.0|Excellent: Best low-carb rice substitute.
+009|Broccoli|Broccoli|10|2.6|6.6|Excellent: Protects against diabetic vascular damage.
+010|Eggplant|Baingan|15|3.0|6.0|Excellent: Rich in phenols for sugar control.
+011|Ridge Gourd|Turai|15|0.5|3.4|Excellent: Highly digestible and cooling.
+012|Snake Gourd|Chichinda|15|0.6|3.9|Excellent: Very low calorie and carb.
+013|Pointed Gourd|Parwal|15|3.0|2.2|Excellent: High fiber, skin is beneficial.
+014|French Beans|Farasbi|15|3.4|7.0|Excellent: Good source of plant protein.
+015|Drumstick|Moringa Pods|10|2.0|3.7|Excellent: Significantly reduces post-meal spikes.
+016|Tomato|Tamatar|15|1.2|3.9|Good: Rich in lycopene; heart healthy.
+017|Cucumber|Kheera|15|0.5|3.6|Excellent: Zero-fat, high-hydration snack.
+018|Radish|Mooli|15|1.6|3.4|Excellent: Contains glucosinolates.
+019|Ash Gourd|Pethakaddu|15|2.9|4.0|Excellent: Best for detox and sugar management.
+020|Bell Peppers|Shimla Mirch|15|1.7|6.0|Excellent: Rich in Vitamin C and antioxidants.
+021|Cluster Beans|Gawar Phali|15|3.3|10.8|Excellent: High in guar gum fiber.
+022|Asparagus|Shatavari|15|2.1|3.9|Excellent: Boosts insulin production.
+023|Zucchini|Zucchini|15|1.0|3.1|Excellent: Very low carb profile.
+024|Artichoke|Artichoke|20|5.4|10.5|Excellent: High prebiotic fiber content.
+025|Brussels Sprouts|Brussels Sprouts|15|3.8|9.0|Excellent: Contains alpha-lipoic acid.
+026|Kale|Kale|15|3.6|4.4|Excellent: Nutrient-dense leafy green.
+027|Amaranth Leaves|Chaulai|15|2.3|4.0|Excellent: High in calcium and protein.
+028|Mustard Greens|Sarson|15|2.0|4.7|Excellent: Traditional winter superfood.
+029|Colocasia Leaves|Arbi Patta|15|3.7|6.7|Excellent: High in dietary fiber.
+030|Turnip|Shalgam|30|1.8|6.0|Good: Healthy low-GI starch alternative.
+031|Beetroot|Chukandar|64|2.8|9.6|Moderate: Eat raw in salads, limit portions.
+032|Carrot|Gajar|35|2.8|9.6|Good: Low GI if raw; contains beta-carotene.
+033|Sweet Potato|Shakarkand|54|3.0|20.1|Moderate: High fiber, but limit to 100g.
+034|Green Peas|Matar|51|5.7|14.4|Moderate: High fiber but monitor starch.
+035|Potato|Aloo|78|2.2|17.0|Limit: High GI; can cause glucose spikes.
+036|Tapioca|Sabudana|81|1.8|38.0|Avoid: Extremely high in refined starch.
+037|Yam|Jimikand|54|4.1|27.0|Moderate: Use as a boiled preparation.
+038|Colocasia Root|Arbi|53|4.1|26.0|Moderate: High starch; limit quantity.
+039|Pumpkin|Kaddu|75|0.5|7.0|Moderate: High GI but very low GL.
+040|Jackfruit (Raw)|Kathal|25|1.5|9.0|Excellent: Best meat/rice alternative.
+041|Garlic|Lahsun|10|2.1|33.0|Excellent: Improves insulin sensitivity.
+042|Onion|Pyaz|10|1.7|9.3|Excellent: Contains quercetin.
+043|Spring Onion|Hara Pyaz|15|2.6|7.3|Excellent: Low calorie and high fiber.
+044|Shallots|Sambar Onion|15|3.2|16.0|Excellent: High in antioxidants.
+045|Leeks|Leeks|15|1.8|14.0|Excellent: Heart-friendly sulfur compounds.
+046|Celery|Ajwain Patta|15|1.6|3.0|Excellent: Very low GI.
+047|Bok Choy|Bok Choy|15|1.0|2.2|Excellent: Rich in Vitamin A and C.
+048|Swiss Chard|Swiss Chard|15|1.6|3.7|Excellent: Low calorie leafy green.
+049|Lettuce|Salad Patta|15|1.3|2.9|Excellent: Ideal for weight loss.
+050|Arugula|Jarjeer|15|1.6|3.7|Excellent: High in nitrates.
+051|Watercress|Watercress|15|0.5|1.3|Excellent: Anti-cancer properties.
+052|Radicchio|Radicchio|15|0.9|4.5|Excellent: Bitter greens aid digestion.
+053|Endive|Endive|15|3.1|3.4|Excellent: High in folate.
+054|Escarole|Escarole|15|2.8|3.4|Excellent: High fiber content.
+055|Chicory|Chicory|15|4.0|4.7|Excellent: Contains inulin (prebiotic).
+056|Parsley|Ajmoda|15|3.3|6.3|Excellent: Blood sugar regulating herb.
+057|Cilantro|Dhaniya|15|2.8|3.7|Excellent: Traditional garnish.
+058|Mint|Pudina|15|8.0|14.9|Excellent: High fiber in dried form.
+059|Curry Leaves|Kadi Patta|10|6.4|18.7|Excellent: Significantly lowers blood sugar.
+060|Dill|Shepu|15|2.1|7.0|Excellent: Known to reduce serum lipids.
+061|Bamboo Shoots|Baans|20|2.2|5.2|Excellent: High in potassium.
+062|Baby Corn|Baby Corn|15|2.0|5.0|Excellent: Much lower GI than sweet corn.
+063|Sweet Corn|Makka|55|2.7|18.7|Moderate: High sugar for a veg; limit intake.
+064|Spiny Gourd|Kantola|20|3.0|1.0|Excellent: Seasonal diabetic superfood.
+065|Sponge Gourd|Gilki|15|0.5|1.5|Excellent: Very easy to digest.
+066|Apple Gourd|Tinda|15|1.0|3.0|Excellent: High water, low GI.
+067|Elephant Foot Yam|Suran|50|4.1|25.0|Moderate: Better starch option than potato.
+068|Kohlrabi|Ganth Gobhi|20|3.6|6.2|Excellent: High Vitamin C content.
+069|Red Cabbage|Lal Gobhi|15|2.1|7.0|Excellent: High anthocyanins.
+070|Savoy Cabbage|Savoy|15|3.1|6.0|Excellent: Very high fiber.
+071|Napa Cabbage|Chinese Cabbage|15|1.2|2.2|Excellent: Low calorie.
+072|Broccolini|Broccolini|10|2.0|6.0|Excellent: Nutrient dense.
+073|Romanesco|Romanesco|10|2.5|5.0|Excellent: Low carb.
+074|Kohlrabi Leaves|Ganth Gobhi Patta|15|3.0|4.0|Excellent: Edible and fibrous.
+075|Beet Greens|Beet Leaves|15|3.7|4.3|Excellent: High in Vitamin K.
+076|Turnip Greens|Shalgam Patta|15|3.2|4.4|Excellent: Very high calcium.
+077|Radish Greens|Mooli Patta|15|3.0|4.0|Excellent: More nutritious than the root.
+078|Purslane|Kulfa|15|1.0|3.4|Excellent: High Omega-3 fatty acids.
+079|Sorrel|Ambat Chuka|15|2.9|3.2|Excellent: Tangy and low GI.
+080|Malabar Spinach|Pui Saag|15|2.0|3.0|Excellent: Thick leafy green.
+081|Yardlong Beans|Lobia Phali|15|3.0|8.0|Excellent: High fiber pods.
+082|Broad Beans|Sem Phali|15|4.8|10.0|Excellent: Good plant protein source.
+083|Soybeans (Green)|Edamame|15|5.2|11.0|Excellent: High protein, low GI.
+084|Black-eyed Peas|Green Lobia|15|6.0|15.0|Excellent: High satiety.
+085|Chickpeas (Green)|Choliya|15|7.6|20.0|Good: Low GI pulse-vegetable.
+086|Winged Beans|Winged Beans|15|5.0|10.0|Excellent: High nutrient density.
+087|Sword Beans|Sword Beans|15|4.5|10.0|Excellent: Regional bean.
+088|Lima Beans|Lima Beans|32|7.0|20.0|Good: High soluble fiber.
+089|Mung Bean Sprouts|Sprouts|15|1.8|5.9|Excellent: Sprouting lowers GI further.
+090|Alfalfa Sprouts|Alfalfa|15|1.9|2.1|Excellent: Very low calorie.
+091|Bamboo Pith|Bamboo Pith|15|2.0|2.0|Excellent: High fiber.
+092|Water Chestnut|Singhara|60|3.0|24.0|Moderate: High starch; watch portions.
+093|Lotus Root|Kamal Kakri|33|4.9|17.0|Good: High fiber regulates sugar.
+094|Agathi Leaves|Agathi|15|2.2|6.0|Excellent: Ayurvedic properties.
+095|Drumstick Leaves|Moringa Leaves|10|2.0|3.7|Excellent: Best for lowering glucose.
+096|Sweet Potato Leaves|Shakarkand Patta|15|3.0|5.0|Excellent: Very high antioxidants.
+097|Pumpkin Leaves|Kaddu Patta|15|2.5|4.0|Excellent: Common in rural diet.
+098|Taro Root|Arbi|53|4.1|26.0|Moderate: Limit portion size.
+099|Jicama|Jicama|17|4.9|8.8|Excellent: Inulin fiber is great for gut.
+100|Parsnip|Parsnip|52|4.9|18.0|Moderate: High fiber but starchy.
+101|Fennel Bulb|Fennel|15|3.1|7.0|Excellent: Aids digestion.
+102|Sunchokes|Jerusalem Artichoke|50|2.0|17.0|Good: Inulin prevents spikes.
+103|Rutabaga|Rutabaga|72|2.3|9.0|Moderate: High GI, use small amounts.
+104|Daikon Radish|White Mooli|15|1.6|4.1|Excellent: Very low calorie.
+105|Black Radish|Black Mooli|15|2.0|4.0|Excellent: Intense flavor.
+106|Horseradish|Horseradish|15|3.3|11.3|Excellent: Spicy condiment.
+107|Wasabi Root|Wasabi|15|7.8|23.0|Excellent: Anti-inflammatory.
+108|Burdock Root|Burdock|15|3.3|17.0|Excellent: Blood purifier.
+109|Galangal|Galangal|15|2.0|15.0|Excellent: Ginger relative.
+110|Turmeric (Raw)|Kacha Haldi|15|21.0|65.0|Excellent: Potent anti-inflammatory.
+111|Ginger (Raw)|Adrak|15|2.0|18.0|Excellent: Improves insulin sensitivity.
+112|Rhubarb|Rhubarb|15|1.8|4.5|Excellent: Very low sugar.
+113|Cardoon|Cardoon|15|1.6|4.0|Excellent: Similar to celery.
+114|Sea Kale|Sea Kale|15|2.0|4.0|Excellent: Coastal vegetable.
+115|Samphire|Samphire|15|2.0|3.0|Excellent: Naturally salty.
+116|Nori|Seaweed|15|0.3|5.1|Excellent: Rich in iodine.
+117|Kombu|Kombu|15|0.5|6.0|Excellent: Low GI.
+118|Wakame|Wakame|15|0.5|9.0|Excellent: Magnesium rich.
+119|Kelp|Kelp|15|1.3|9.6|Excellent: Metabolic support.
+120|Dulse|Dulse|15|2.0|10.0|Excellent: Sea mineral source.
+121|Shiitake Mushroom|Shiitake|15|2.5|6.8|Excellent: Immune boosting.
+122|Button Mushroom|Mushrooms|10|1.0|3.3|Excellent: Very low GI/Carb.
+123|Oyster Mushroom|Oyster Mushroom|10|2.3|6.0|Excellent: High protein.
+124|Portobello|Portobello|10|1.3|3.9|Excellent: Meat substitute.
+125|Enoki|Enoki|10|2.7|7.8|Excellent: Low GI.
+126|Porcini|Porcini|10|2.0|5.0|Excellent: Nutty flavor.
+127|Morel|Guchhi|10|2.8|5.1|Excellent: Rare and nutritious.
+128|Truffle|Truffle|10|2.0|10.0|Excellent: Low calorie garnish.
+129|Wood Ear Mushroom|Wood Ear|10|7.0|13.0|Excellent: High fiber.
+130|Straw Mushroom|Straw Mushroom|10|2.5|4.6|Excellent: Common in Asian diet.
+131|Maitake|Maitake|10|2.7|7.0|Excellent: Anti-diabetic properties.
+132|Shimeji|Shimeji|10|2.0|5.0|Excellent: Low carb.
+133|King Oyster|King Oyster|10|2.3|6.0|Excellent: Thick fiber.
+134|Cremini|Cremini|10|0.6|4.3|Excellent: High antioxidants.
+135|Chanterelle|Chanterelle|10|3.8|6.9|Excellent: High Vitamin D.
+136|Lion's Mane|Lion's Mane|10|2.0|5.0|Excellent: Brain health benefits.
+137|Reishi|Reishi|10|2.0|70.0|Good: Used in powdered form.
+138|Turkey Tail|Turkey Tail|10|2.0|5.0|Excellent: Medicinal.
+139|Lobster Mushroom|Lobster Mushroom|10|2.0|5.0|Excellent: High protein.
+140|Cloud Ear|Cloud Ear|10|7.0|13.0|Excellent: Very high fiber.
+141|Green Chili|Hari Mirch|15|2.0|9.0|Excellent: Capsaicin boosts metabolism.
+142|Red Chili|Lal Mirch|15|2.0|9.0|Excellent: Anti-obesity.
+143|Bird's Eye Chili|Bird's Eye|15|2.0|9.0|Excellent: Very spicy, low carb.
+144|Jalapeno|Jalapeno|15|2.8|6.0|Excellent: Low GI snack.
+145|Habanero|Habanero|15|2.0|9.0|Excellent: High capsaicin.
+146|Serrano|Serrano|15|2.0|7.0|Excellent: Hot and healthy.
+147|Poblano|Poblano|15|1.7|6.0|Excellent: Mild and low GI.
+148|Thai Chili|Thai Chili|15|2.0|9.0|Excellent: Low carb seasoning.
+149|Naga Morich|Naga Morich|15|2.0|9.0|Excellent: World's hottest.
+150|Bhut Jolokia|Ghost Pepper|15|2.0|9.0|Excellent: Medicinal in tiny doses.
+151|Shishito|Shishito|15|2.0|5.0|Excellent: Low calorie.
+152|Banana Pepper|Banana Pepper|15|2.0|5.0|Excellent: Mild.
+153|Pimento|Pimento|15|2.0|6.0|Excellent: Sweet pepper.
+154|Peppercorn (Green)|Hara Kali Mirch|15|25.0|64.0|Excellent: Improves digestion.
+155|Galangal Root|Galangal|15|2.0|15.0|Excellent: Thai cooking staple.
+156|Lemongrass|Lemongrass|15|2.0|25.0|Excellent: Used for tea/flavor.
+157|Pandan Leaf|Pandan|15|2.0|5.0|Excellent: Low GI flavor.
+158|Perilla|Perilla|15|2.0|4.0|Excellent: Leafy herb.
+159|Chayote Squash|Chow Chow|20|1.7|4.5|Excellent: High in potassium.
+160|Acorn Squash|Acorn Squash|51|3.5|15.0|Moderate: Watch portions.
+161|Spaghetti Squash|Spaghetti Squash|20|1.5|7.0|Excellent: Low carb pasta swap.
+162|Hubbard Squash|Hubbard Squash|51|3.5|15.0|Moderate: High fiber.
+163|Delicata Squash|Delicata Squash|51|3.5|15.0|Moderate: Edible skin.
+164|Kabocha Squash|Kabocha|51|3.5|12.0|Moderate: High Vitamin A.
+165|Pattypan Squash|Pattypan|20|1.0|3.8|Excellent: Very low GI.
+166|Crookneck Squash|Crookneck|20|1.0|3.8|Excellent: Summer squash.
+167|Winter Melon|Safed Kaddu|20|2.9|0.5|Excellent: Hydrating.
+168|Bitter Apple|Indrayan|15|3.0|3.0|Excellent: Wild anti-diabetic.
+169|Calabash|Bottle Gourd|15|1.2|3.3|Excellent: Standard Indian diet.
+170|Gem Squash|Gem Squash|20|1.5|7.0|Excellent: Low carb.
+171|Chowa|Chowa|20|2.0|4.0|Excellent: Regional gourd.
+172|Snake Bean|Snake Bean|15|3.0|8.0|Excellent: High protein bean.
+173|Guar|Cluster Bean|15|3.3|10.8|Excellent: Soluble fiber champion.
+174|Val Papdi|Flat Beans|15|4.0|10.0|Excellent: High plant protein.
+175|Double Beans|Lima Beans|32|7.0|20.0|Good: Low GI.
+176|Cowpea Pods|Lobia Pods|15|3.0|8.0|Excellent: Nutritious pods.
+177|Pigeon Pea (Green)|Tuvar Phali|15|5.0|15.0|Excellent: Low GI.
+178|Fava Beans|Fava Beans|40|5.4|18.0|Good: High in L-dopa.
+179|Water Spinach|Kalmi Saag|15|2.1|3.1|Excellent: Rich in iron.
+180|Gongura|Roselle Leaves|15|2.5|6.0|Excellent: High in Vitamin C.
+181|Bathua|Chenopodium|15|4.0|7.0|Excellent: Winter leafy green.
+182|Gendola|Basella|15|2.0|3.0|Excellent: High calcium.
+183|Moringa Flowers|Sahjan Phool|10|2.0|3.7|Excellent: Good for immunity.
+184|Banana Flower|Mocha|20|5.0|9.0|Excellent: High in fiber and iron.
+185|Banana Stem|Thand|15|1.0|3.0|Excellent: High fiber, good for kidneys.
+186|Fern Shoots|Lingri|15|2.0|5.0|Excellent: Himalayan delicacy.
+187|Fiddlehead Ferns|Fiddleheads|15|2.0|5.0|Excellent: High antioxidants.
+188|Sea Beet|Sea Beet|15|2.0|3.0|Excellent: Wild spinach.
+189|Glasswort|Glasswort|15|2.0|3.0|Excellent: Coastal veg.
+190|Orache|Mountain Spinach|15|2.0|3.0|Excellent: High salt tolerance.
+191|Good King Henry|Wild Spinach|15|2.0|3.0|Excellent: Perennial veg.
+192|Fat Hen|Bathua Relative|15|4.0|7.0|Excellent: High fiber.
+193|Chickweed|Chickweed|15|2.0|3.0|Excellent: Early spring green.
+194|Dandelion Greens|Dandelion|15|3.5|9.0|Excellent: Liver support.
+195|Plantain Leaves|Kela Patta|15|2.0|5.0|Excellent: Used medicinally.
+196|Nettle|Bichu Buti|15|6.9|7.1|Excellent: Regulates blood sugar.
+197|Borage|Borage|15|2.0|3.0|Excellent: Cooling herb.
+198|Comfrey|Comfrey|15|2.0|3.0|Excellent: Bone health (small doses).
+199|Chaya|Tree Spinach|15|2.0|3.0|Excellent: Super leafy green.
+200|Cress|Halim|15|1.1|5.5|Excellent: High in iron and fiber.
+201|Agathi|Hummingbird Tree Leaves|15|2.2|6.1|Excellent: Traditional diabetic remedy in South India.
+202|Banana Stem|Vazhaithandu|15|1.0|3.0|Excellent: High fiber; great for flushing kidneys.
+203|Arrowroot|Ararot|85|1.3|13.0|Avoid: Extremely high GI; worse than white potatoes.
+204|Bermuda Grass|Durva|15|1.0|2.0|Excellent: Often juiced to stabilize blood sugar.
+205|Pasalai Keerai|Ceylon Spinach|15|2.0|3.4|Excellent: Very low calorie, high iron.
+206|Manathakkali|Black Nightshade Leaves|15|2.1|5.9|Excellent: Used for stomach ulcers and sugar control.
+207|Mogri|Radish Pods|15|1.6|3.4|Excellent: Crunchy, low-GI snack or stir-fry.
+208|Gongura|Roselle Leaves|15|2.5|6.0|Excellent: High in Vitamin C and iron.
+209|Bathua|Lamb's Quarters|15|4.0|7.0|Excellent: Winter green that improves digestion.
+210|Suran|Elephant Foot Yam|50|4.1|25.0|Moderate: High fiber helps, but limit portion size.
+211|Chaya|Tree Spinach|15|2.0|3.0|Excellent: Must be cooked; higher protein than spinach.
+212|Celeriac|Celery Root|35|1.8|9.2|Good: Low-starch alternative to mashed potatoes.
+213|Jicama|Yam Bean|17|4.9|8.8|Excellent: Contains inulin, a prebiotic for gut health.
+214|Kohlrabi Greens|Ganth Gobhi Patta|15|3.0|4.0|Excellent: More fiber than the bulb itself.
+215|Water Spinach|Kalmi Saag|15|2.1|3.1|Excellent: Very low calorie, common in East India.
+216|Pui Saag|Malabar Spinach|15|2.0|3.0|Excellent: Mucilage helps slow glucose spikes.
+217|Dheki Saag|Fiddlehead Fern|15|2.0|5.0|Excellent: Rich in antioxidants and Omega-3.
+218|Kachi Haldi|Raw Turmeric|15|21.0|65.0|Excellent: Curcumin improves insulin sensitivity.
+219|Adrak|Ginger|15|2.0|18.0|Excellent: Reduces fasting blood sugar levels.
+220|Lahsun|Garlic|10|2.1|33.0|Excellent: Allicin protects diabetic heart health.
+221|Chichinda|Snake Gourd|15|0.6|3.9|Excellent: Hydrating and very low carb.
+222|Tinda|Apple Gourd|15|1.0|3.0|Excellent: High water content; easy on the gut.
+223|Kantola|Spiny Gourd|20|3.0|1.0|Excellent: High protein/fiber for a gourd.
+224|Lobia Phali|Yardlong Beans|15|3.0|8.0|Excellent: High satiety vegetable.
+225|Sem Phali|Broad Beans|15|4.8|10.0|Excellent: High in L-dopa and fiber.
+226|Gawar Phali|Cluster Beans|15|3.3|10.8|Excellent: Source of guar gum; lowers GI of meals.
+227|Shatavari|Asparagus|15|2.1|3.9|Excellent: Supports beta-cell function.
+228|Shimla Mirch|Bell Pepper|15|1.7|6.0|Excellent: Improves metabolism.
+229|Patta Gobhi|Cabbage|15|2.5|5.8|Excellent: Low-cost fiber source.
+230|Phool Gobhi|Cauliflower|10|2.0|5.0|Excellent: Perfect for "cauli-rice" keto diets.
+231|Broccoli|Broccoli|10|2.6|6.6|Excellent: Sulforaphane prevents cell damage.
+232|Kale|Kale|15|3.6|4.4|Excellent: Very low glycemic load.
+233|Brussels Sprouts|Brussels Sprouts|15|3.8|9.0|Excellent: High in Vitamin C and K.
+234|Swiss Chard|Swiss Chard|15|1.6|3.7|Excellent: High in magnesium.
+235|Bok Choy|Bok Choy|15|1.0|2.2|Excellent: Light and very low calorie.
+236|Arugula|Rocket|15|1.6|3.7|Excellent: Peppery green; zero sugar impact.
+237|Endive|Endive|15|3.1|3.4|Excellent: Bitter taste signals insulin release.
+238|Chicory|Chicory|15|4.0|4.7|Excellent: Prebiotic fiber for gut health.
+239|Radicchio|Radicchio|15|0.9|4.5|Excellent: High in antioxidants.
+240|Mustard Greens|Sarson|15|2.0|4.7|Excellent: Essential winter leafy green.
+241|Turnip|Shalgam|30|1.8|6.0|Good: Lower carb than other root veg.
+242|Rutabaga|Swede|72|2.3|9.0|Moderate: Higher GI; eat in small amounts.
+243|Daikon|White Mooli|15|1.6|4.1|Excellent: Helps digest starchy foods.
+244|Parsnip|Parsnip|52|4.9|18.0|Moderate: High fiber but starchy.
+245|Beet Greens|Beet Leaves|15|3.7|4.3|Excellent: High in nitrates for BP.
+246|Turnip Greens|Shalgam Patta|15|3.2|4.4|Excellent: Very high in calcium.
+247|Alfalfa Sprouts|Alfalfa|15|1.9|2.1|Excellent: Nutrient dense snack.
+248|Mung Sprouts|Sprouts|15|1.8|5.9|Excellent: Protein-rich; low starch.
+249|Soy Sprouts|Soy Sprouts|15|1.1|6.0|Excellent: High in isoflavones.
+250|Bamboo Pith|Bamboo Pith|15|2.0|2.0|Excellent: Used in soups; high fiber.
+251|Shiitake|Shiitake|15|2.5|6.8|Excellent: Helps lower cholesterol.
+252|Oyster Mushroom|Dhingri|10|2.3|6.0|Excellent: High in protein and fiber.
+253|Button Mushroom|Kumbh|10|1.0|3.3|Excellent: Nearly zero glycemic impact.
+254|Portobello|Portobello|10|1.3|3.9|Excellent: Low-carb "burger bun" swap.
+255|Enoki|Enoki|10|2.7|7.8|Excellent: Great for low-GI soups.
+256|Morels|Guchhi|10|2.8|5.1|Excellent: High Vitamin D; low calorie.
+257|Wood Ear|Wood Ear|10|7.0|13.0|Excellent: Extremely high fiber.
+258|Lion's Mane|Lion's Mane|10|2.0|5.0|Excellent: Neuro-protective properties.
+259|Maitake|Maitake|10|2.7|7.0|Excellent: Studies show glucose lowering.
+260|Chanterelle|Chanterelle|10|3.8|6.9|Excellent: High fiber and flavor.
+261|Karela (Small)|Gherkin Karela|15|2.8|3.5|Excellent: Concentrated bitter compounds.
+262|Raw Papaya|Kacha Papita|35|1.7|9.0|Good: Contains papain; aids digestion.
+263|Raw Banana|Kacha Kela|30|2.3|23.0|Good: Resistant starch is good for gut.
+264|Plantain Flower|Vazhaipoo|20|5.0|9.0|Excellent: Used for PCOS and diabetes.
+265|Lotus Root|Kamal Kakri|33|4.9|17.0|Good: High fiber slows sugar release.
+266|Water Chestnut|Singhara|60|3.0|24.0|Moderate: High starch; avoid in flour form.
+267|Kamal Kakri (Dried)|Lotus Chips|50|5.0|30.0|Limit: High calorie when dried/fried.
+268|Garlic Chives|Hara Lahsun|15|2.1|4.4|Excellent: High sulfur and flavor.
+269|Leeks|Leeks|15|1.8|14.0|Excellent: Good for heart and glucose.
+270|Spring Onion|Hara Pyaz|15|2.6|7.3|Excellent: Very low calorie.
+271|Shallots|Sambar Onion|15|3.2|16.0|Excellent: Rich in quercetin.
+272|Pearl Onion|Sirka Pyaz|15|1.5|9.0|Excellent: Small, low GI.
+273|Celery|Celery|15|1.6|3.0|Excellent: Negative calorie food.
+274|Fennel Bulb|Saunf Veg|15|3.1|7.0|Excellent: Reduces bloating/inflammation.
+275|Zucchini|Zucchini|15|1.0|3.1|Excellent: Ideal low-carb pasta swap.
+276|Yellow Squash|Squash|20|1.0|3.8|Excellent: Summer vegetable.
+277|Pattypan Squash|Pattypan|20|1.0|3.8|Excellent: Low calorie.
+278|Spaghetti Squash|Squash|20|1.5|7.0|Excellent: Natural noodle replacement.
+279|Acorn Squash|Acorn Squash|51|3.5|15.0|Moderate: High fiber but count carbs.
+280|Butternut Squash|Butternut|51|2.0|11.7|Moderate: High Vitamin A.
+281|Kabocha Squash|Kabocha|51|3.5|12.0|Moderate: Dense nutrition.
+282|Pumpkin Shoots|Kaddu Phali|15|2.5|4.0|Excellent: Leafy vine greens.
+283|Purslane|Kulfa|15|1.0|3.4|Excellent: Highest Omega-3 in greens.
+284|Amaranth Red|Lal Saag|15|2.3|4.0|Excellent: Iron and fiber powerhouse.
+285|Amaranth Green|Chaulai|15|2.3|4.0|Excellent: High protein for a leaf.
+286|Poi Saag|Basella|15|2.0|3.0|Excellent: High calcium.
+287|Shepu|Dill Leaves|15|2.1|7.0|Excellent: Helps lower lipids/cholesterol.
+288|Pudina|Mint|15|8.0|14.9|Excellent: Low sugar, high flavor.
+289|Dhaniya|Cilantro|15|2.8|3.7|Excellent: Heavy metal detoxifier.
+290|Kadi Patta|Curry Leaves|10|6.4|18.7|Excellent: Essential for sugar management.
+291|Tulsi|Holy Basil|15|1.0|2.0|Excellent: Adaptogen; reduces cortisol spikes.
+292|Ajwain Patta|Mexican Mint|15|1.5|3.0|Excellent: Helps with digestion.
+293|Lemongrass|Lemongrass|15|2.0|25.0|Excellent: Used in tea; antioxidant.
+294|Bok Choy (Baby)|Bok Choy|15|1.0|2.2|Excellent: Very tender fiber.
+295|Napa Cabbage|Chinese Cabbage|15|1.2|2.2|Excellent: Low calorie stir-fry veg.
+296|Seaweed (Nori)|Nori|15|0.3|5.1|Excellent: High iodine for metabolism.
+297|Wakame|Seaweed|15|0.5|9.0|Excellent: Magnesium rich.
+298|Kelp Noodles|Kelp|15|1.0|1.0|Excellent: Near zero carb pasta swap.
+299|Samphire|Sea Asparagus|15|2.0|3.0|Excellent: Salty, low-GI green.
+300|Artichoke|Globe Artichoke|20|5.4|10.5|Excellent: High prebiotic fiber.
+301|Sunchokes|Jerusalem Artichoke|50|2.0|17.0|Good: Contains inulin for gut health.
+302|Jalapeno|Jalapeno|15|2.8|6.0|Excellent: Metabolism booster.
+303|Hari Mirch|Green Chili|15|2.0|9.0|Excellent: Capsaicin reduces fat storage.
+304|Shimla Mirch (Red)|Red Pepper|15|2.1|6.0|Excellent: More Vitamin C than oranges.
+305|Shimla Mirch (Yellow)|Yellow Pepper|15|2.1|6.0|Excellent: High antioxidants.
+306|Bird's Eye Chili|Thai Chili|15|2.0|9.0|Excellent: Intense capsaicin.
+307|Poblano|Poblano|15|1.7|6.0|Excellent: Mild and low GI.
+308|Serrano|Serrano|15|2.0|7.0|Excellent: High flavor, no sugar.
+309|Mogri (Purple)|Purple Pods|15|1.6|3.4|Excellent: Anthocyanin rich.
+310|Yardlong Bean (Red)|Red Beans|15|3.0|8.0|Excellent: Colorful fiber.
+311|French Beans (Yellow)|Wax Beans|15|3.4|7.0|Excellent: Low calorie protein.
+312|Snow Peas|Snow Peas|50|2.6|7.5|Good: Edible pod increases fiber.
+313|Sugar Snap Peas|Snap Peas|51|2.0|7.5|Good: Sweeter but high fiber.
+314|Edamame|Green Soy|15|5.2|11.0|Excellent: High protein; prevents spikes.
+315|Lima Beans|Double Beans|32|7.0|20.0|Good: High soluble fiber.
+316|Fava Beans|Fava|40|5.4|18.0|Good: Nutrient dense.
+317|Garbanzo (Green)|Hara Chana|15|7.6|20.0|Good: High satiety.
+318|Winged Beans|Goa Beans|15|5.0|10.0|Excellent: High protein legume.
+319|Caper Berries|Capers|15|3.2|5.0|Excellent: Low GI garnish.
+320|Bamboo Shoots (Fresh)|Baans|20|2.2|5.2|Excellent: Must boil to remove toxins
+321|Agathi Flowers|Hummingbird Tree Flower|15|2.0|6.0|Excellent: Low-calorie floral edible.
+322|Moringa Flowers|Sahjan Phool|10|2.0|3.7|Excellent: Rich in potassium and antioxidants.
+323|Squash Blossoms|Kaddu Phool|15|0.5|3.3|Excellent: Very light; avoid deep frying in batter.
+324|Hibiscus Leaves|Gudhal Patta|15|2.0|4.0|Excellent: Often used in teas to manage BP.
+325|Clover|Clover Greens|15|2.0|2.1|Excellent: Contains isoflavones.
+326|Dandelion Greens|Dandelion|15|3.5|9.2|Excellent: Natural diuretic; supports liver.
+327|Purslane (Winter)|Miner's Lettuce|15|1.0|2.0|Excellent: Highest plant source of Omega-3.
+328|Sea Beet|Wild Spinach|15|2.0|3.0|Excellent: Ancestor of beetroot; zero sugar.
+329|Orache|Mountain Spinach|15|2.0|3.0|Excellent: Salty, spinach-like profile.
+330|Good King Henry|Poor-man's Asparagus|15|2.0|3.0|Excellent: High-fiber perennial green.
+331|Chickweed|Chickweed|15|2.0|3.0|Excellent: Cooling and anti-inflammatory.
+332|Fat Hen|Bathua Relative|15|4.0|7.0|Excellent: High in Vitamin A and protein.
+333|Nettle|Bichu Buti|15|6.9|7.1|Excellent: Known to lower blood glucose levels.
+334|Borage|Borage Greens|15|2.0|3.1|Excellent: High in gamma-linolenic acid.
+335|Comfrey|Comfrey Leaves|15|2.0|3.0|Excellent: Use in small amounts for minerals.
+336|Chaya|Tree Spinach|15|2.0|3.0|Excellent: Higher nutrition than regular spinach.
+337|Halim (Cress)|Garden Cress|15|1.1|5.5|Excellent: Extremely high in iron.
+338|Sorrel|Sour Dock|15|2.9|3.2|Excellent: Tart flavor; high in Vitamin C.
+339|Ambat Chuka|Khatta Palak|15|2.9|3.2|Excellent: Tangy Indian green; aids digestion.
+340|Gongura|Roselle Leaves|15|2.5|6.0|Excellent: High acidity helps iron absorption.
+341|Wasabi Root|Wasabi|15|7.8|23.5|Excellent: Anti-microbial; high fiber.
+342|Horseradish|Horseradish|15|3.3|11.3|Excellent: Boosts metabolism.
+343|Black Radish|Black Mooli|15|2.0|4.0|Excellent: Stronger medicinal value than white.
+344|Korean Radish|Mu|15|1.6|4.1|Excellent: Very crisp; low GI.
+345|Daikon Pods|Mogri|15|1.6|3.4|Excellent: Great for salads and stir-fries.
+346|Watercress|Watercress|15|0.5|1.3|Excellent: Highest nutrient density score.
+347|Garden Cress|Chandrashoor|15|1.1|5.5|Excellent: Good for postpartum and diabetes.
+348|Upland Cress|Yellow Rocket|15|1.5|3.0|Excellent: Peppery, high-vitamin green.
+349|Land Cress|Land Cress|15|1.5|3.0|Excellent: Similar to watercress.
+350|Rock Samphire|Sea Fennel|15|2.0|3.0|Excellent: Salty, wild coastal green.
+351|Sea Fennel|Sea Fennel|15|2.0|3.0|Excellent: High in Vitamin C and E.
+352|Glasswort|Sea Asparagus|15|2.0|3.0|Excellent: Naturally salty; eat raw or steamed.
+353|Iceplant|Iceplant|15|1.2|2.5|Excellent: Crunchy texture; very hydrating.
+354|Sea Kale|Sea Kale|15|2.0|4.0|Excellent: Nutty flavor; low carb.
+355|Cardoon|Cardone|15|1.6|4.0|Excellent: Celery-artichoke hybrid taste.
+356|Burdock Root|Gobo|15|3.3|17.4|Excellent: Inulin content prevents sugar spikes.
+357|Salsify|Oyster Plant|30|3.3|18.0|Good: Root vegetable with seafood flavor.
+358|Scorzonera|Black Salsify|30|3.3|18.0|Good: High in potassium and iron.
+359|Hamburg Parsley|Root Parsley|35|4.3|12.0|Good: Low-GI alternative to parsnips.
+360|Skirret|Skirret|35|2.0|12.0|Good: Sweet, fibrous root.
+361|Elephant Ear Stem|Taro Stem|15|1.0|3.0|Excellent: Spongy texture; absorbs flavors.
+362|Colocasia Stem|Arbi Thand|15|1.0|3.0|Excellent: Very high in dietary fiber.
+363|Banana Stem|Vazhaithandu|15|1.0|3.0|Excellent: Legendary for kidney and sugar health.
+364|Lotus Stem|Kamal Kakri|33|4.9|17.2|Good: Excellent crunch; very filling.
+365|Bamboo Stem|Bamboo Shoots|20|2.2|5.2|Excellent: High in cellulose fiber.
+366|Sugarcane Shoots|Sugarcane Sprout|20|2.0|5.0|Good: The sprout is low sugar unlike the juice.
+367|Palm Hearts|Palm Hearts|20|2.4|4.6|Excellent: High in zinc and fiber.
+368|Cattail Shoots|Cossack Asparagus|20|1.0|13.0|Good: Foraged wetland vegetable.
+369|Papaya Stem|Papita Thand|15|2.0|4.0|Excellent: Used in traditional medicine.
+370|Agave Nectar|Agave (Avoid)|15|0.0|76.0|Avoid: High fructose; misleadingly low GI.
+371|Cactus Pads|Nopales|15|2.0|3.3|Excellent: Clinical evidence of sugar reduction.
+372|Aloe Vera (Raw)|Ghritkumari|15|0.2|3.3|Excellent: Helps lower fasting blood glucose.
+373|Prickly Pear Pads|Opuntia|15|2.0|3.3|Excellent: High in soluble fiber.
+374|Jicama Root|Yam Bean|17|4.9|8.8|Excellent: Crispy like a potato but safe.
+375|Cassava|Tapioca|81|1.8|38.1|Avoid: High GI; causes significant spikes.
+376|Yuca|Manioc|81|1.8|38.0|Avoid: Same as cassava; very starchy.
+377|Yam (Wild)|Jungle Yam|54|4.1|27.0|Moderate: Limit portion; high fiber.
+378|Jimikand (Roasted)|Yam|45|4.1|25.0|Good: Roasting/boiling is safer than frying.
+379|Arbi (Boiled)|Taro Root|53|4.1|26.0|Moderate: High satiety but high starch.
+380|Sweet Potato (Purple)|Shakarkand|50|3.0|20.0|Good: Anthocyanins make it better than orange.
+381|Microgreens (Sunflower)|Micro-Sunflower|15|2.0|3.0|Excellent: Nutrient density 40x higher than veg.
+382|Microgreens (Radish)|Micro-Radish|15|1.6|3.0|Excellent: Concentrated enzymes.
+383|Microgreens (Mustard)|Micro-Mustard|15|2.0|4.0|Excellent: Sharp flavor; aids metabolism.
+384|Microgreens (Beet)|Micro-Beet|15|2.5|4.0|Excellent: Very high in nitrates.
+385|Microgreens (Arugula)|Micro-Arugula|15|1.5|3.0|Excellent: Pepper flavor without carbs.
+386|Microgreens (Broccoli)|Micro-Broccoli|10|2.6|4.0|Excellent: Highest sulforaphane source.
+387|Microgreens (Kale)|Micro-Kale|15|3.0|4.0|Excellent: Easy-to-digest superfood.
+388|Microgreens (Pea)|Pea Shoots|15|2.0|6.0|Excellent: High protein/fiber microgreen.
+389|Microgreens (Cilantro)|Micro-Dhaniya|15|2.8|3.0|Excellent: Intense flavor; blood purifier.
+390|Wheatgrass|Wheatgrass|15|2.0|1.3|Excellent: Chlorophyll rich; alkalizing.
+391|Barley Grass|Barley Grass|15|2.0|1.5|Excellent: Improves insulin sensitivity.
+392|Spirulina (Fresh)|Algae|10|3.6|24.0|Excellent: Used in small doses for protein.
+393|Chlorella|Algae|10|0.3|23.0|Excellent: Heavy metal detox.
+394|Kelp|Seaweed|15|1.3|9.6|Excellent: High iodine supports thyroid.
+395|Kombu|Seaweed|15|0.5|6.0|Excellent: Used to flavor diabetic soups.
+396|Dulse|Seaweed|15|2.0|10.0|Excellent: Salty snack alternative.
+397|Arame|Seaweed|15|0.5|8.0|Excellent: Mild flavor; mineral dense.
+398|Hijiki|Seaweed|15|0.5|10.0|Excellent: Very high in iron.
+399|Irish Moss|Sea Moss|15|1.3|12.0|Excellent: Used as a thickening agent.
+400|Sea Grape|Green Caviar|15|1.0|2.0|Excellent: High in minerals and hydration.
+[GRAINS_SEEDS_DATASET_START]
+ID|Item_Name|Regional_Name|GI_Approx|Fiber_g|Carbs_g|Diabetes_Suitability
+401|Finger Millet|Ragi/Nachni|54|3.6|72.0|Good: High calcium; slow-release carbs.
+402|Pearl Millet|Bajra|54|1.3|67.0|Good: High in fiber and magnesium.
+403|Sorghum|Jowar|62|2.7|72.0|Moderate: Gluten-free; better than wheat.
+404|Foxtail Millet|Kangni/Kakum|54|8.0|60.0|Excellent: High fiber; low glycemic load.
+405|Little Millet|Kutki|52|9.8|65.0|Excellent: Best for balancing blood sugar.
+406|Kodo Millet|Arke/Kodra|51|9.0|66.0|Excellent: Rich in antioxidants and fiber.
+407|Barnyard Millet|Sanwa/Jhangora|50|10.1|65.0|Excellent: Lowest GI among all millets.
+408|Browntop Millet|Korale|50|12.5|69.0|Excellent: Maximum fiber content.
+409|Buckwheat|Kuttu|45|10.0|71.0|Excellent: Contains chiro-inositol to improve insulin.
+410|Amaranth Grain|Rajgira|70|6.7|65.0|Moderate: High protein but high GI; mix with other grains.
+411|Barley|Jau|28|17.3|73.0|Excellent: Highest soluble fiber (beta-glucan).
+412|Oats (Steel-cut)|Oats|52|10.6|66.0|Good: Avoid "Instant" oats; stick to steel-cut.
+413|Brown Rice|Bhura Chawal|50|1.8|77.0|Good: Better than white rice; keep portions small.
+414|Black Rice|Karuppu Kavuni|43|4.9|72.0|Excellent: High anthocyanins; very low GI.
+415|Red Rice|Lal Chawal|55|3.2|70.0|Good: Rich in minerals and fiber.
+416|Quinoa|Quinoa|53|7.0|64.0|Good: Complete protein; low GI.
+417|Broken Wheat|Dalia|51|1.3|75.0|Good: Slower digestion than refined flour.
+418|Spelt|Spelt|55|10.7|70.0|Good: Ancient wheat variety.
+419|Emmer Wheat|Khapli Wheat|50|4.5|70.0|Excellent: Traditionally recommended for diabetics in India.
+420|Wild Rice|Wild Rice|45|6.2|74.0|Excellent: Higher protein than standard rice.
+421|Chickpeas|Kabuli Chana|28|17.4|60.0|Excellent: High satiety and very low GI.
+422|Bengal Gram|Kala Chana|11|17.0|58.0|Excellent: One of the lowest GI foods available.
+423|Red Lentils|Masoor Dal|25|10.8|60.0|Excellent: Quick cooking and diabetic friendly.
+424|Green Gram|Moong Dal|29|16.0|60.0|Excellent: Easy to digest; stable glucose.
+425|Black Gram|Urad Dal|43|18.0|58.0|Good: High fiber; standard for Dosa/Idli.
+426|Pigeon Peas|Arhar/Tur Dal|29|15.0|62.0|Excellent: Stable Indian staple.
+427|Kidney Beans|Rajma|19|24.0|60.0|Excellent: High soluble fiber.
+428|Black-eyed Peas|Lobia|33|10.0|60.0|Excellent: High protein/fiber ratio.
+429|Horse Gram|Kulthi Dal|25|5.0|57.0|Excellent: Known to reduce insulin resistance.
+430|Soybeans|Soya|15|9.0|30.0|Excellent: Lowest carb legume; very high protein.
+431|Flax Seeds|Alsi|10|27.0|1.6|Excellent: Omega-3s help insulin sensitivity.
+432|Chia Seeds|Chia|10|34.0|7.0|Excellent: Fiber gelling slows sugar absorption.
+433|Pumpkin Seeds|Kaddu Beej|10|6.0|10.0|Excellent: High magnesium for glucose control.
+434|Sunflower Seeds|Surajmukhi Beej|20|8.6|20.0|Good: High Vitamin E.
+435|Sesame Seeds|Til|35|11.8|23.0|Good: Beneficial fats.
+436|Fenugreek Seeds|Methi Dana|15|24.0|44.0|Excellent: Clinical use for glucose reduction.
+437|Almonds|Badam|10|12.5|21.0|Excellent: Reduces post-meal sugar rise.
+438|Walnuts|Akhrot|15|6.7|13.0|Excellent: Improves heart health in diabetics.
+439|Pistachios|Pista|15|10.3|27.0|Good: Stick to unsalted.
+440|Cashews|Kaju|25|3.3|30.0|Moderate: High fat; count calories.
+441|Garden Cress Seeds|Halim|15|1.1|5.5|Excellent: High iron and protein.
+442|Hemp Seeds|Hemp|10|4.0|8.0|Excellent: Complete plant protein.
+443|Watermelon Seeds|Tarbuj Beej|15|1.0|15.0|Good: High in zinc and magnesium.
+444|Muskmelon Seeds|Kharbuja Beej|15|1.0|15.0|Good: Healthy fat source.
+445|Poppy Seeds|Posto/Khus Khus|35|19.5|28.0|Good: Calming effect; high fiber.
+446|Basil Seeds|Sabja|10|42.0|42.0|Excellent: Extreme fiber; lowers body heat.
+447|Pine Nuts|Chilgoza|15|3.7|13.0|Good: Suppresses appetite.
+448|Peanuts|Moongfali|14|8.5|16.0|Excellent: Low GI; high protein snack.
+449|Hazelnuts|Hazelnuts|15|9.7|17.0|Good: Heart healthy fats.
+450|Pecans|Pecans|10|9.6|14.0|Excellent: Very low carb.
+451|Brazil Nuts|Brazil Nuts|10|7.5|12.0|Excellent: High selenium.
+452|Macadamia|Macadamia|10|8.6|14.0|Excellent: High monounsaturated fats.
+453|Fox Nuts|Makhana|55|0.5|77.0|Moderate: High GI but low GL; limit portions.
+454|Teff Grain|Teff|57|8.0|73.0|Good: Gluten-free; iron rich.
+455|Freekeh|Freekeh|43|12.0|70.0|Excellent: Young green wheat; high fiber.
+456|Bulgur|Bulgur Wheat|48|12.5|76.0|Good: Lower GI than white rice.
+457|Bamboo Rice|Moongil Arisi|20|5.0|70.0|Excellent: Low GI rice from forest.
+458|Fonio|Fonio|50|1.0|75.0|Good: Fast cooking; low GI.
+459|Job's Tears|Adlay|50|5.0|70.0|Good: Grain with medicinal roots.
+460|Triticale|Triticale|50|14.0|70.0|Good: Hybrid of wheat and rye.
+461|Moth Beans|Matki|25|4.0|60.0|Excellent: High fiber Indian bean.
+462|Broad Beans|Val|15|4.8|10.0|Excellent: Great protein source.
+463|Lima Beans|Double Beans|32|7.0|20.0|Good: High soluble fiber.
+464|Adzuki Beans|Lal Moong|25|13.0|63.0|Excellent: Low sugar impact.
+465|Mung Beans (Whole)|Sabut Moong|29|16.0|60.0|Excellent: Stable blood sugar.
+466|Soya Chunks|Nutrela|15|13.0|33.0|Excellent: High protein; very low GI.
+467|Paneer Dodi|Indian Rennet|10|5.0|10.0|Excellent: Herb used to treat diabetes.
+468|Nigella Seeds|Kalonji|15|10.5|52.0|Excellent: Anti-diabetic spice.
+469|Mustard Seeds|Sarson/Rai|15|12.0|28.0|Excellent: Metabolism booster.
+470|Cumin Seeds|Jeera|15|10.5|44.0|Excellent: Improves digestion/insulin.
+471|Coriander Seeds|Dhania|15|41.0|55.0|Excellent: High fiber spice.
+472|Fennel Seeds|Saunf|15|40.0|52.0|Excellent: Natural mouth freshener.
+473|Carom Seeds|Ajwain|15|39.0|43.0|Excellent: Prevents bloating.
+474|Cardamom|Elaichi|15|28.0|68.0|Excellent: Anti-inflammatory.
+475|Cinnamon|Dalchini|10|53.0|80.0|Excellent: Proven to lower sugar.
+476|Cloves|Laung|15|33.0|65.0|Excellent: High antioxidants.
+477|Star Anise|Chakra Phool|15|15.0|50.0|Excellent: Flavor enhancer.
+478|Nutmeg|Jaiphal|15|20.0|49.0|Excellent: Metabolic support.
+479|Mace|Javitri|15|20.0|50.0|Excellent: Warm spice.
+480|Black Pepper|Kali Mirch|15|25.0|64.0|Excellent: Increases nutrient absorption.
+481|Soy Flour|Soya Atta|15|9.3|30.0|Excellent: Use to fortify wheat flour.
+482|Besan|Gram Flour|35|10.0|57.0|Excellent: High protein flour.
+483|Sattu|Roasted Gram Flour|35|12.0|60.0|Excellent: High fiber energy drink base.
+484|Ragi Flour|Ragi Atta|54|3.6|72.0|Good: High calcium.
+485|Bajra Flour|Bajra Atta|54|1.3|67.0|Good: Winter heating flour.
+486|Jowar Flour|Jowar Atta|62|2.7|72.0|Moderate: Mix with Besan for lower GI.
+487|Buckwheat Flour|Kuttu Atta|45|10.0|71.0|Excellent: Fasting flour.
+488|Almond Flour|Almond Flour|10|12.0|20.0|Excellent: Best keto flour substitute.
+489|Coconut Flour|Nariyal Atta|35|38.0|59.0|Excellent: Very high fiber.
+490|Psyllium Husk|Isabgol|10|71.0|0.0|Excellent: Pure fiber; zero GI.
+491|Wheat Bran|Wheat Bran|15|43.0|65.0|Excellent: Add to dough for fiber.
+492|Rice Bran|Rice Bran|15|21.0|50.0|Excellent: High in oryzanol.
+493|Oat Bran|Oat Bran|15|15.0|66.0|Excellent: Lowers cholesterol/sugar.
+494|Corn Bran|Corn Bran|15|79.0|85.0|Excellent: High insoluble fiber.
+495|Lupin Beans|Lupin|15|19.0|40.0|Excellent: Ultra high protein legume.
+496|Green Peas (Dried)|Vatana|22|25.0|60.0|Excellent: High satiety pulse.
+497|Split Peas (Yellow)|Peeli Dal|25|25.0|60.0|Excellent: High protein.
+498|Marrowfat Peas|Marrowfat|25|20.0|60.0|Excellent: Large, fibrous peas.
+499|Beluga Lentils|Black Lentils|30|15.0|60.0|Excellent: High in antioxidants.
+500|Puy Lentils|French Lentils|30|15.0|60.0|Excellent: Peppery, firm lentil.
+501|Sprouted Fenugreek|Sprouted Methi|10|25.0|30.0|Excellent: Maximum sugar reduction.
+502|Sprouted Moong|Sprouted Moong|15|18.0|45.0|Excellent: Live enzymes aid digestion.
+503|Sprouted Kala Chana|Sprouted Chana|10|18.0|40.0|Excellent: High protein; low GI.
+504|Sprouted Wheat|Sprouted Wheat|35|5.0|60.0|Good: Better than dry wheat.
+505|Sprouted Ragi|Sprouted Ragi|40|5.0|60.0|Good: Increases iron availability.
+506|Sprouted Bajra|Sprouted Bajra|40|3.0|60.0|Good: Easier to digest.
+507|Sprouted Jowar|Sprouted Jowar|45|4.0|60.0|Good: Lower starch impact.
+508|Sprouted Quinoa|Sprouted Quinoa|40|8.0|55.0|Excellent: Higher protein availability.
+509|Sprouted Barley|Sprouted Jau|25|18.0|60.0|Excellent: High beta-glucan.
+510|Sprouted Flax|Sprouted Alsi|10|28.0|1.0|Excellent: Activated Omega-3s.
+511|Sprouted Chia|Sprouted Chia|10|35.0|5.0|Excellent: Maximum hydration.
+512|Sprouted Sunflower|Sprouted Sunflower|15|10.0|15.0|Excellent: Nutritious snack.
+513|Sprouted Pumpkin|Sprouted Kaddu Beej|10|8.0|8.0|Excellent: Zinc rich.
+514|Sprouted Soy|Sprouted Soya|10|10.0|25.0|Excellent: Highest protein sprout.
+515|Sprouted Moth|Sprouted Matki|15|6.0|45.0|Excellent: High satiety.
+516|Sprouted Lobia|Sprouted Lobia|20|12.0|45.0|Excellent: High folate.
+517|Sprouted Rajma|Sprouted Kidney Bean|15|25.0|45.0|Excellent: Slower starch release.
+518|Sprouted Masoor|Sprouted Masoor|15|12.0|45.0|Excellent: Light on stomach.
+519|Sprouted Tur|Sprouted Arhar|20|16.0|45.0|Excellent: High fiber.
+520|Sprouted Urad|Sprouted Urad|30|20.0|45.0|Good: High protein.
+521|Oat Milk (Unsweet)|Oat Milk|30|2.0|7.0|Good: Ensure zero added sugar.
+522|Soy Milk (Unsweet)|Soy Milk|15|1.0|4.0|Excellent: High protein; low GI.
+523|Almond Milk (Unsweet)|Badam Milk|10|1.0|2.0|Excellent: Best dairy alternative.
+524|Cashew Milk (Unsweet)|Kaju Milk|20|0.5|5.0|Good: Creamy texture.
+525|Coconut Milk|Nariyal Doodh|40|0.0|6.0|Moderate: High fat; use for cooking.
+526|Flax Milk|Flax Milk|10|1.0|1.0|Excellent: Zero carb impact.
+527|Hemp Milk|Hemp Milk|15|1.0|1.0|Excellent: High Omega fats.
+528|Rice Milk|Rice Milk|85|0.0|25.0|Avoid: Extremely high GI liquid sugar.
+529|Macadamia Milk|Macadamia Milk|10|1.0|1.0|Excellent: Heart healthy.
+530|Pea Milk|Pea Milk|15|1.0|2.0|Excellent: High protein.
+531|Quinoa Milk|Quinoa Milk|40|1.0|10.0|Good: Nutrient dense.
+532|Sesame Milk|Sesame Milk|30|1.0|5.0|Good: High calcium liquid.
+533|Walnut Milk|Walnut Milk|15|1.0|3.0|Excellent: Good for brain health.
+534|Hazelnut Milk|Hazelnut Milk|15|1.0|4.0|Good: Tasty alternative.
+535|Peanut Milk|Peanut Milk|15|1.0|6.0|Good: Affordable protein.
+536|Sunflower Seed Milk|Sunflower Milk|20|1.0|5.0|Good: High Vitamin E.
+537|Pumpkin Seed Milk|Pumpkin Milk|15|1.0|4.0|Excellent: Magnesium rich.
+538|Spelt Milk|Spelt Milk|45|1.0|12.0|Moderate: Higher carbs.
+539|Amaranth Milk|Rajgira Milk|60|1.0|15.0|Moderate: Watch sugar levels.
+540|Teff Milk|Teff Milk|50|2.0|15.0|Good: High iron.
+541|Durum Wheat Semolina|Suji/Rawa|65|3.9|73.0|Moderate: Better than Maida, still high.
+542|Couscous|Couscous|65|5.0|77.0|Moderate: Semolina based.
+543|Polenta|Polenta|68|2.0|74.0|Moderate: High GI corn meal.
+544|Cornmeal|Makki Atta|68|7.0|77.0|Moderate: Traditional but high GI.
+545|Pearl Barley|Pearl Jau|35|15.0|78.0|Good: Partially refined barley.
+546|Pot Barley|Pot Jau|25|17.0|78.0|Excellent: Whole grain barley.
+547|Oat Groats|Whole Oats|45|10.0|66.0|Excellent: Least processed oats.
+548|Rye Berries|Rye|45|15.0|75.0|Excellent: High satiety.
+549|Wheat Berries|Wheat Berries|45|12.0|70.0|Good: Whole wheat kernels.
+550|Kamut Berries|Khorasan|45|11.0|70.0|Good: High protein ancient wheat.
+551|Farro|Farro|45|10.0|70.0|Good: Nutty flavor; high fiber.
+552|Einkorn|Einkorn|45|9.0|70.0|Good: Original wheat species.
+553|Rye Flour|Rye Atta|45|15.0|70.0|Excellent: For dark, low-GI breads.
+554|Soy Grits|Soy Grits|15|10.0|30.0|Excellent: High protein crunch.
+555|Wheat Germ|Wheat Germ|15|13.0|52.0|Excellent: Nutrient powerhouse.
+556|Rice Germ|Rice Germ|15|10.0|50.0|Excellent: High Vitamin B.
+557|Corn Germ|Corn Germ|15|15.0|50.0|Excellent: High in minerals.
+558|Defatted Soy Flour|Soy Flour|15|15.0|35.0|Excellent: Highest protein flour.
+559|High-Protein Soy Flour|Soy Flour|15|12.0|32.0|Excellent: Best for fortification.
+560|Roasted Soy Flour|Kinako|15|10.0|30.0|Excellent: Nutty, high-protein flour.
+561|Mung Bean Pasta|Moong Pasta|20|15.0|55.0|Excellent: Low-carb noodle swap.
+562|Chickpea Pasta|Chana Pasta|25|12.0|60.0|Excellent: High protein pasta.
+563|Lentil Pasta|Masoor Pasta|25|11.0|60.0|Excellent: Quick energy, low GI.
+564|Edamame Pasta|Soy Pasta|15|20.0|30.0|Excellent: Best low-GI pasta.
+565|Black Bean Pasta|Black Bean Pasta|20|18.0|40.0|Excellent: Rich in fiber.
+566|Quinoa Pasta|Quinoa Pasta|50|7.0|64.0|Good: Gluten-free.
+567|Shirataki Noodles|Konjac Noodles|0|4.0|0.5|Excellent: Zero net carbs; zero GI.
+568|Kelp Noodles|Kelp Noodles|0|1.0|1.0|Excellent: Minerals with zero sugar.
+569|Soy Noodles|Soy Noodles|15|12.0|30.0|Excellent: High protein satiety.
+570|Brown Rice Vermicelli|Rice Noodles|50|2.0|75.0|Moderate: Portion control is key.
+571|Buckwheat Noodles|Soba|45|5.0|70.0|Excellent: High manganese.
+572|Konjac Flour|Konjac Powder|0|75.0|0.0|Excellent: Use to thicken soups safely.
+573|Xanthan Gum|Thickener|0|80.0|0.0|Excellent: Soluble fiber.
+574|Guar Gum|Guar Gum|0|80.0|0.0|Excellent: Lowers blood glucose response.
+575|Locust Bean Gum|Thickener|0|75.0|0.0|Excellent: Dietary fiber.
+576|Pectin|Pectin|0|90.0|0.0|Excellent: Found in fruits; aids sugar.
+577|Inulin Powder|Prebiotic|0|90.0|0.0|Excellent: Feeds good gut bacteria.
+578|Green Banana Flour|Resistant Starch|30|15.0|70.0|Excellent: High resistant starch.
+579|Raw Potato Starch|Potato Starch|30|0.0|80.0|Excellent: Only if raw; feeds gut bacteria.
+580|Bamboo Fiber|Bamboo Fiber|0|95.0|0.0|Excellent: Non-digestible bulk fiber.
+581|Roasted Bengal Gram|Daria/Phutana|35|18.0|58.0|Excellent: The perfect diabetic snack.
+582|Roasted Peanuts|Roasted Moongfali|14|8.5|16.0|Excellent: Low GI satiety.
+583|Roasted Soybeans|Soy Nuts|15|10.0|30.0|Excellent: High protein crunch.
+584|Roasted Makhana|Phool Makhana|55|0.5|77.0|Moderate: Avoid flavored/salted ones.
+585|Roasted Sunflower Seeds|Sunflower Seeds|20|8.6|20.0|Good: Nutritious topping.
+586|Roasted Pumpkin Seeds|Kaddu Beej|10|6.0|10.0|Excellent: High magnesium.
+587|Roasted Flax|Roasted Alsi|10|27.0|1.6|Excellent: High crunch, zero sugar.
+588|Roasted Sesame|Roasted Til|35|11.8|23.0|Good: High calcium.
+589|Roasted Watermelon Seeds|Tarbuj Beej|15|1.0|15.0|Good: Zinc source.
+590|Roasted Muskmelon Seeds|Kharbuja Beej|15|1.0|15.0|Good: Trace minerals.
+591|Roasted Hemp Seeds|Roasted Hemp|10|4.0|8.0|Excellent: Omega-3/6 balance.
+592|Roasted Chia|Roasted Chia|10|34.0|7.0|Excellent: High fiber.
+593|Roasted Basil Seeds|Roasted Sabja|10|42.0|42.0|Excellent: Activated fiber.
+594|Roasted Buckwheat|Kasha|45|10.0|71.0|Excellent: Nutty flavor.
+595|Roasted Barley|Roasted Jau|28|17.0|73.0|Excellent: Use for roasted tea.
+596|Roasted Oats|Roasted Oats|52|10.0|66.0|Good: Increases flavor.
+597|Roasted Quinoa|Roasted Quinoa|53|7.0|64.0|Good: Crunchy salad topper.
+598|Roasted Amaranth|Roasted Rajgira|70|6.0|65.0|Moderate: High GI; eat sparingly.
+599|Roasted Teff|Roasted Teff|57|8.0|73.0|Good: Small grain crunch.
+600|Roasted Sorghum|Jowar Puffs|62|3.0|72.0|Moderate: Healthy popcorn alternative.
+[GRAINS_SEEDS_VOL2_START]
+ID|Item_Name|Regional_Name|GI_Approx|Fiber_g|Carbs_g|Diabetes_Suitability
+601|Black Chickpeas (Whole)|Kala Chana|11|17.0|58.0|Excellent: Extremely low GI; high satiety.
+602|Split Bengal Gram|Chana Dal|8|18.0|59.0|Excellent: Lowest GI of all Indian dals.
+603|Whole Green Gram|Sabut Moong|29|16.0|60.0|Excellent: High protein; prevents sugar spikes.
+604|Split Green Gram|Moong Dhuli|32|12.0|62.0|Excellent: Light on stomach; low GI.
+605|Whole Red Lentils|Sabut Masoor|25|10.8|60.0|Excellent: High in polyphenols.
+606|Split Red Lentils|Masoor Dal|25|10.0|61.0|Excellent: Standard diabetic-friendly dal.
+607|Whole Black Gram|Sabut Urad|43|18.0|58.0|Good: High in calcium and potassium.
+608|Split Black Gram|Urad Chilka|40|15.0|59.0|Good: High fiber from the skin.
+609|White Urad Dal|Urad Dhuli|45|12.0|60.0|Good: Common in idli/dosa; moderate GI.
+610|Cowpeas (Black-eyed)|Lobia|33|10.0|60.0|Excellent: High folate and low GI.
+611|Red Kidney Beans|Rajma (Chitra)|19|24.0|60.0|Excellent: Very high soluble fiber.
+612|Dark Red Kidney Beans|Lal Rajma|19|24.0|60.0|Excellent: Stronger antioxidant profile.
+613|Horse Gram (Whole)|Kulthi|25|5.0|57.0|Excellent: Traditional remedy for insulin resistance.
+614|Field Beans|Val/Pavta|20|14.0|58.0|Excellent: Low GI; common in West India.
+615|Moth Beans (Whole)|Sabut Matki|25|4.0|60.0|Excellent: High in B-vitamins.
+616|Yellow Split Peas|Peeli Matar|25|25.0|60.0|Excellent: Very high fiber.
+617|Green Split Peas|Hari Matar Dal|22|25.0|60.0|Excellent: High satiety; low starch.
+618|Double Beans|Lima Beans|32|7.0|20.0|Good: Creamy texture; low GI.
+619|Soya Chunks|Nutrela|15|13.0|33.0|Excellent: High protein; stabilizes glucose.
+620|Soya Flour (Full Fat)|Soy Flour|15|9.3|30.0|Excellent: Great for fortifying Roti.
+621|Bambara Groundnut|Bambara Nut|35|10.0|60.0|Excellent: Rare drought-resistant legume.
+622|Lupin Flakes|Lupin|15|37.0|10.0|Excellent: Highest fiber/lowest carb grain alternative.
+623|Fava Beans (Dried)|Bakla|40|5.4|18.0|Good: High in iron and fiber.
+624|Broad Bean Flour|Bakla Atta|40|10.0|50.0|Good: High protein flour.
+625|Grass Peas|Khesari Dal|28|15.0|55.0|Good: Use in moderation (contains ODAP).
+626|Turkish Gram|Moth|25|4.0|60.0|Excellent: Similar to Moong; low GI.
+627|Rice Beans|Rice Bean|25|10.0|60.0|Excellent: High protein legume.
+628|Winged Bean Seeds|Goa Bean|15|5.0|10.0|Excellent: Tropical diabetic staple.
+629|Sword Bean Seeds|Sword Bean|20|10.0|50.0|Excellent: High medicinal value.
+630|Cluster Bean Seeds|Gawar Beej|15|3.3|10.8|Excellent: Natural source of Guar Gum.
+631|Sprouted Black Chana|Activated Chana|10|18.0|40.0|Excellent: Sprouting lowers starch further.
+632|Sprouted Green Moong|Activated Moong|12|18.0|45.0|Excellent: Increases Vitamin C and fiber.
+633|Sprouted Methi Seeds|Sprouted Fenugreek|10|25.0|30.0|Excellent: Bitter but highly therapeutic for glucose.
+634|Sprouted Alfalfa|Alfalfa|15|1.9|2.1|Excellent: Very low calorie; high enzymes.
+635|Sprouted Wheat|Sprouted Dalia|35|5.0|60.0|Good: Slower sugar rise than dry grain.
+636|Sprouted Barley|Activated Jau|25|18.0|60.0|Excellent: High in Beta-Glucan.
+637|Sprouted Ragi|Activated Nachni|40|5.0|60.0|Good: Increases bio-available iron.
+638|Sprouted Soybeans|Activated Soya|10|10.0|25.0|Excellent: Highest protein sprout.
+639|Sprouted Sunflower|Activated Seeds|15|10.0|15.0|Excellent: High Vitamin E.
+640|Sprouted Pumpkin|Activated Kaddu Beej|10|8.0|8.0|Excellent: High zinc; activates magnesium.
+641|Sprouted Sesame|Activated Til|30|12.0|20.0|Good: Enhances calcium absorption.
+642|Sprouted Flax|Activated Alsi|10|28.0|1.0|Excellent: Releases Omega-3 fatty acids.
+643|Sprouted Chia|Activated Chia|10|35.0|5.0|Excellent: Maximum soluble fiber.
+644|Sprouted Quinoa|Activated Quinoa|40|8.0|55.0|Good: Complete amino acid profile.
+645|Sprouted Brown Rice|GABA Rice|45|3.0|70.0|Good: Contains GABA for nerve health.
+646|Sprouted Buckwheat|Activated Kuttu|40|11.0|65.0|Excellent: Gluten-free superfood.
+647|Sprouted Amaranth|Activated Rajgira|60|7.0|60.0|Moderate: Use as a topper.
+648|Sprouted Millet (Mix)|Siridhanya Sprouts|45|10.0|60.0|Excellent: Multi-millet benefit.
+649|Sprouted Peas|Activated Matar|20|20.0|40.0|Excellent: Very filling.
+650|Sprouted Lentils|Activated Masoor|15|12.0|45.0|Excellent: High enzyme activity.
+651|Almonds (Mamra)|Mamra Badam|10|12.5|21.0|Excellent: Higher oil content; low GI.
+652|Almonds (Gurbandi)|Chhoti Giri|10|13.0|20.0|Excellent: Bitter notes help insulin.
+653|Walnut (Kashmiri)|Akhrot|15|6.7|13.0|Excellent: Fresh, high Omega-3.
+654|Chilean Walnuts|Akhrot|15|7.0|13.0|Excellent: Heart health focus.
+655|Pecan Nuts|Pecans|10|9.6|14.0|Excellent: Lowest carb nut option.
+656|Brazil Nuts|Brazil Nuts|10|7.5|12.0|Excellent: 1 nut gives daily Selenium.
+657|Macadamia Nuts|Macadamia|10|8.6|14.0|Excellent: Healthy monounsaturated fats.
+658|Hazelnuts|Filberts|15|9.7|17.0|Good: Rich in folate.
+659|Pistachios (Roasted)|Bhuna Pista|15|10.3|27.0|Good: Choose unsalted for BP.
+660|Cashews (Roasted)|Bhuna Kaju|25|3.3|30.0|Moderate: High calorie; limit to 5-7.
+661|Pine Nuts|Chilgoza|15|3.7|13.0|Good: High in pinolenic acid (satiety).
+662|Peanuts (Java)|Moongfali|14|8.5|16.0|Excellent: Small, low GI nuts.
+663|Peanuts (Bold)|Moongfali|14|8.0|17.0|Excellent: Good protein source.
+664|Coconuts (Dried)|Khopra|45|9.0|15.0|Good: High MCTs; watch portion.
+665|Coconut (Fresh)|Gari/Nariyal|45|9.0|15.0|Good: Lower fat than dried.
+666|Apricot Kernels|Badam Giri (Apricot)|15|5.0|10.0|Excellent: Use in small amounts.
+667|Acorns (Processed)|Acorn|30|10.0|40.0|Good: Foraged nut; high fiber.
+668|Chestnuts (Roasted)|Singhade|60|8.1|45.0|Moderate: Higher starch than other nuts.
+669|Butternuts|White Walnut|15|6.0|12.0|Excellent: Rare; heart healthy.
+670|Hickory Nuts|Hickory|15|6.0|15.0|Excellent: Good fatty acid profile.
+671|Sunflower Seeds|Surajmukhi Beej|20|8.6|20.0|Good: High Vitamin E.
+672|Pumpkin Seeds (Green)|Kaddu Beej|10|6.0|10.0|Excellent: Magnesium "king."
+673|Flax Seeds (Brown)|Alsi|10|27.0|1.6|Excellent: High lignan content.
+674|Flax Seeds (Golden)|Pili Alsi|10|28.0|1.5|Excellent: Milder flavor; same benefits.
+675|Chia Seeds (Black)|Chia|10|34.0|7.0|Excellent: Hydration/fiber powerhouse.
+676|Chia Seeds (White)|White Chia|10|34.0|7.0|Excellent: Identical to black chia.
+677|Hemp Seeds (Hulled)|Hemp Hearts|10|4.0|8.0|Excellent: Perfect Omega 6:3 ratio.
+678|Sesame Seeds (Black)|Kala Til|35|11.8|23.0|Good: Higher calcium than white.
+679|Sesame Seeds (White)|Safed Til|35|11.8|23.0|Good: High in sesamin.
+680|Sesame Seeds (Brown)|Un-hulled Til|30|14.0|20.0|Good: Maximum fiber.
+681|Basil Seeds|Sabja|10|42.0|42.0|Excellent: Natural coolant; high fiber.
+682|Poppy Seeds|Khus Khus|35|19.5|28.0|Good: High in oleic acid.
+683|Nigella Seeds|Kalonji|15|10.5|52.0|Excellent: Reduces fasting glucose.
+684|Watermelon Seeds|Tarbuj Magaj|15|1.0|15.0|Good: Rich in Arginine.
+685|Muskmelon Seeds|Kharbuja Magaj|15|1.0|15.0|Good: High magnesium.
+686|Cucumber Seeds|Kheera Beej|15|1.0|10.0|Excellent: Cooling and low calorie.
+687|Pumpkin Seeds (White)|Kaddu Beej|15|5.0|15.0|Excellent: Natural parasite cleanser.
+688|Garden Cress Seeds|Halim/Aliv|15|1.1|5.5|Excellent: Highest iron for diabetics.
+689|Evening Primrose|Primrose Seed|15|20.0|30.0|Excellent: Medicinal seeds.
+690|Milk Thistle Seeds|Milk Thistle|15|20.0|30.0|Excellent: Liver support for diabetics.
+691|Fenugreek Seeds|Methi Dana|15|24.0|44.0|Excellent: Soluble fiber champion.
+692|Cumin Seeds|Jeera|15|10.5|44.0|Excellent: Digestive aid.
+693|Fennel Seeds|Saunf|15|40.0|52.0|Excellent: Zero GI snack.
+694|Coriander Seeds|Dhania|15|41.0|55.0|Excellent: High dietary fiber.
+695|Carom Seeds|Ajwain|15|39.0|43.0|Excellent: Metabolic booster.
+696|Dill Seeds|Suva|15|21.0|55.0|Excellent: Lowers lipids.
+697|Celery Seeds|Ajmoda Beej|15|15.0|40.0|Excellent: Natural diuretic.
+698|Mustard Seeds (Black)|Rai|15|12.0|28.0|Excellent: High selenium.
+699|Mustard Seeds (Yellow)|Sarson|15|10.0|30.0|Excellent: Mild and healthy.
+700|Psyllium Husk|Isabgol|10|71.0|0.0|Excellent: Pure fiber; zero GI.
+[GRAINS_SEEDS_VOL2_PART2_START]
+ID|Item_Name|Regional_Name|GI_Approx|Fiber_g|Carbs_g|Diabetes_Suitability
+701|Teff (Ivory)|Ivory Teff|57|8.0|73.0|Good: High resistant starch; gluten-free.
+702|Teff (Brown)|Brown Teff|55|8.0|73.0|Excellent: Rich in iron and slower GI than ivory.
+703|Fonio (White)|Acha|50|1.0|75.0|Good: Low glycemic load; popular for weight loss.
+704|Fonio (Black)|Black Fonio|48|2.0|73.0|Excellent: More nutritious and fibrous than white.
+705|Job's Tears|Adlay|50|5.0|70.0|Good: Used in traditional medicine for blood sugar.
+706|Bamboo Rice|Moongil Arisi|20|5.0|70.0|Excellent: Rare seed; very low GI for a "rice."
+707|Wild Rice (Grade A)|Manoomin|45|6.2|74.0|Excellent: High protein; prevents insulin spikes.
+708|Red Cargo Rice|Red Rice|55|3.2|70.0|Good: Non-glutinous; high in antioxidants.
+709|Black Jasmine Rice|Black Rice|43|4.9|72.0|Excellent: High anthocyanins; heart protective.
+710|Forbidden Rice|Black Rice|42|4.9|72.0|Excellent: Superior fiber; low glucose impact.
+711|Spelt (Whole)|Whole Spelt|55|10.7|70.0|Good: Higher protein than modern wheat.
+712|Emmer (Khapli)|Paigambari Wheat|50|4.5|70.0|Excellent: Low-gluten; the diabetic choice for rotis.
+713|Einkorn (Whole)|Einkorn|45|9.0|70.0|Excellent: Easiest grain for the gut to process.
+714|Khorasan (Kamut)|Kamut|45|11.0|70.0|Excellent: High in zinc and selenium.
+715|Freekeh (Cracked)|Green Wheat|43|12.0|70.0|Excellent: High prebiotic fiber content.
+716|Bulgur (Coarse)|Dalia (Large)|48|12.5|76.0|Good: Lowest GI among cracked wheats.
+717|Bulgur (Fine)|Dalia (Small)|52|12.0|76.0|Good: Quick cooking; portion control needed.
+718|Rye Berries|Rye|45|15.0|75.0|Excellent: High satiety; keeps you full longer.
+719|Triticale|Hybrid Grain|50|14.0|70.0|Good: Fiber-dense wheat/rye cross.
+720|Wheat Bran|Gehu Chokar|15|43.0|65.0|Excellent: Add to flours to lower Glycemic Load.
+721|Oat Bran|Oat Bran|15|15.0|66.0|Excellent: High beta-glucan lowers cholesterol.
+722|Rice Bran|Rice Bran|15|21.0|50.0|Excellent: Rich in Vitamin B and oryzanol.
+723|Corn Bran|Corn Bran|15|79.0|85.0|Excellent: Nearly pure insoluble fiber.
+724|Barley Bran|Jau Bran|15|18.0|60.0|Excellent: Best for improving insulin sensitivity.
+725|Rye Bran|Rye Bran|15|15.0|70.0|Excellent: Very high satiety rating.
+726|Millet Bran|Millet Bran|15|15.0|60.0|Excellent: Use to fortify millet rotis.
+727|Sorghum Bran|Jowar Bran|15|15.0|65.0|Excellent: High antioxidant capacity.
+728|Soy Bran|Soy Bran|15|15.0|35.0|Excellent: High protein/fiber mix.
+729|Pea Fiber|Pea Fiber|0|90.0|5.0|Excellent: Zero GI; improves gut motility.
+730|Bamboo Fiber|Bamboo Fiber|0|95.0|0.0|Excellent: Ideal for keto/low-carb baking.
+731|Sugarcane Fiber|Bagasse (Edible)|0|95.0|0.0|Excellent: High-purity insoluble fiber.
+732|Lupin Bran|Lupin Hull|10|80.0|10.0|Excellent: Highest fiber among legume brans.
+733|Buckwheat Groats|Kuttu Giri|45|10.0|71.0|Excellent: Great for breakfast porridge.
+734|Oat Groats|Whole Oats|45|10.0|66.0|Excellent: Least spiked glucose response of oats.
+735|Barley Groats|Whole Jau|25|17.3|73.0|Excellent: Superior slow-carb source.
+736|Rye Groats|Rye Kernels|45|15.0|75.0|Excellent: Perfect for savory salads.
+737|Wheat Germ|Wheat Germ|15|13.0|52.0|Excellent: Nutrient density booster.
+738|Corn Germ|Corn Germ|15|15.0|50.0|Excellent: Healthy fats and fiber.
+739|Rice Germ|Rice Germ|15|10.0|50.0|Excellent: High in Gamma-oryzanol.
+740|Soy Germ|Soy Germ|15|12.0|32.0|Excellent: Contains phytoestrogens.
+741|Soy Milk (Unsweet)|Soy Milk|15|1.0|4.0|Excellent: High protein; low GI liquid.
+742|Almond Milk (Unsweet)|Badam Milk|10|1.0|2.0|Excellent: Safest dairy alternative.
+743|Flax Milk|Flax Milk|10|1.0|1.0|Excellent: Anti-inflammatory fats.
+744|Hemp Milk|Hemp Milk|15|1.0|1.0|Excellent: Low carb; balanced omegas.
+745|Walnut Milk|Akhrot Milk|15|1.0|3.0|Excellent: Brain health support.
+746|Cashew Milk|Kaju Milk|20|0.5|5.0|Good: Low carb but calorie dense.
+747|Pea Milk|Pea Milk|15|1.0|2.0|Excellent: High protein; zero lactose.
+748|Macadamia Milk|Macadamia Milk|10|1.0|1.0|Excellent: Very heart healthy.
+749|Hazelnut Milk|Hazelnut Milk|15|1.0|4.0|Good: High Vitamin E content.
+750|Pumpkin Seed Milk|Pumpkin Milk|15|1.0|4.0|Excellent: Magnesium-rich drink.
+751|Sunflower Seed Milk|Sunflower Milk|20|1.0|5.0|Good: Nutrient dense.
+752|Sesame Milk|Sesame Milk|30|1.0|5.0|Good: Excellent calcium source.
+753|Oat Milk (High Fiber)|Oat Milk|30|3.5|7.0|Good: Better than standard oat milk.
+754|Quinoa Milk|Quinoa Milk|40|1.0|10.0|Good: Light and nutritious.
+755|Teff Milk|Teff Milk|50|2.0|15.0|Good: Iron-rich dairy swap.
+756|Amaranth Milk|Rajgira Milk|60|1.0|15.0|Moderate: Watch out for starch levels.
+757|Spelt Milk|Spelt Milk|45|1.0|12.0|Moderate: High satiety but count carbs.
+758|Coconut Milk (Light)|Nariyal Doodh|40|0.0|3.0|Moderate: Low carb but high saturated fat.
+759|Lupine Milk|Lupin Milk|10|3.0|1.0|Excellent: High protein; zero starch.
+760|Chia Milk|Chia Milk|10|4.0|2.0|Excellent: Very low GI; hydrating.
+761|Soy Flour|Soya Atta|15|9.3|30.0|Excellent: Highest protein veg flour.
+762|Besan|Gram Flour|35|10.0|57.0|Excellent: Essential low-GI Indian staple.
+763|Sattu|Roasted Gram Flour|35|12.0|60.0|Excellent: High satiety; cooling food.
+764|Ragi Flour|Nachni Atta|54|3.6|72.0|Good: Slow release starch.
+765|Bajra Flour|Pearl Millet Flour|54|1.3|67.0|Good: Warming winter grain.
+766|Jowar Flour|Sorghum Flour|62|2.7|72.0|Moderate: Best mixed with chickpea flour.
+767|Buckwheat Flour|Kuttu Ka Atta|45|10.0|71.0|Excellent: Ideal for fasting rotis.
+768|Almond Flour|Badam Atta|10|12.0|20.0|Excellent: The best low-carb baking flour.
+769|Coconut Flour|Nariyal Atta|35|38.0|59.0|Excellent: Absorbs moisture; very high fiber.
+770|Lupin Flour|Lupin Flour|15|37.0|10.0|Excellent: Amazing flour for low-carb bread.
+771|Amaranth Flour|Rajgira Atta|70|6.7|65.0|Moderate: Limit portion; high protein.
+772|Quinoa Flour|Quinoa Atta|53|7.0|64.0|Good: Complete protein flour.
+773|Teff Flour|Teff Atta|57|8.0|73.0|Good: High mineral content.
+774|Green Banana Flour|Raw Kela Atta|30|15.0|70.0|Excellent: High in resistant starch.
+775|Konjac Flour|Glucomannan|0|75.0|0.0|Excellent: Zero calories; aids weight loss.
+776|Oat Flour (Whole)|Whole Oat Flour|45|10.0|66.0|Good: Use for pancakes/savory crepes.
+777|Barley Flour|Jau Ka Atta|35|17.3|73.0|Excellent: High fiber; very cooling.
+778|Rye Flour|Rye Atta|45|15.0|70.0|Excellent: Dense and filling.
+779|Soy Protein Isolate|Soy Protein|10|1.0|1.0|Excellent: Pure protein supplement.
+780|Whey (Unsweet)|Whey Protein|10|0.0|2.0|Excellent: Stabilizes blood sugar post-meal.
+781|Roasted Chana (No Salt)|Phutana|35|18.0|58.0|Excellent: The gold standard for snacks.
+782|Roasted Moongfali|Peanuts|14|8.5|16.0|Excellent: High satiety; no sugar.
+783|Roasted Soynuts|Soy Nuts|15|10.0|30.0|Excellent: High protein; prevents cravings.
+784|Roasted Makhana (Raw)|Fox Nuts|55|0.5|77.0|Moderate: Eat with nuts to lower GL.
+785|Roasted Sunflower Seeds|Sunflower Seeds|20|8.6|20.0|Good: Heart healthy snack.
+786|Roasted Pumpkin Seeds|Kaddu Beej|10|6.0|10.0|Excellent: High magnesium.
+787|Roasted Flax (Alsi)|Roasted Alsi|10|27.0|1.6|Excellent: High fiber; zero starch.
+788|Roasted Sesame (Til)|Roasted Til|35|11.8|23.0|Good: High calcium snack.
+789|Roasted Watermelon Seeds|Tarbuj Magaj|15|1.0|15.0|Good: Rich in zinc.
+790|Roasted Muskmelon Seeds|Kharbuja Magaj|15|1.0|15.0|Good: Mineral source.
+791|Roasted Hemp Seeds|Roasted Hemp|10|4.0|8.0|Excellent: Omega-3 rich snack.
+792|Roasted Chia|Roasted Chia|10|34.0|7.0|Excellent: High fiber crunch.
+793|Roasted Basil Seeds|Roasted Sabja|10|42.0|42.0|Excellent: Digestive support.
+794|Roasted Buckwheat|Kasha|45|10.0|71.0|Excellent: Savory nutty taste.
+795|Roasted Barley|Roasted Jau|28|17.0|73.0|Excellent: Great as a tea or snack.
+796|Roasted Oats|Roasted Oats|52|10.0|66.0|Good: Savory oats snack.
+797|Roasted Quinoa|Roasted Quinoa|53|7.0|64.0|Good: Crunchy topper.
+798|Roasted Amaranth|Roasted Rajgira|70|6.0|65.0|Moderate: Limit to small bites.
+799|Roasted Teff|Roasted Teff|57|8.0|73.0|Good: Nutritious tiny crunch.
+800|Roasted Sorghum|Jowar Puffs|62|3.0|72.0|Moderate: Low-calorie alternative to popcorn.
