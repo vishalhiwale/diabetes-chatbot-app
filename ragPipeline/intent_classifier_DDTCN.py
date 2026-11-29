@@ -6,6 +6,8 @@ from transformers import AutoModel, AutoTokenizer
 import os
 from .DDTCN_model import DDTCN
 import joblib
+from pathlib import Path
+from huggingface_hub import snapshot_download
 
 device = "cuda" if torch.cuda.is_available() else "cpu"
 
@@ -21,27 +23,55 @@ INTENT_MAP = {
     "diet": "Lifestyle_and_Diet"
 }
 
-# model paths
-ddtcn = "../savedModels/ddtcn_model.pt"
-selector = "../savedModels/selector.pkl"
-bert_model = "../savedModels/bert_model"
-bert_tokenizer = "../savedModels/bert_tokenizer"
-labelencoder = "../savedModels/label_encoder.joblib"
+# Project directories
+BASE_DIR = Path(__file__).resolve().parent.parent
+MODEL_DIR = BASE_DIR / "savedModels"
 
-# Load tokenizer + BERT
-tokenizer = AutoTokenizer.from_pretrained(bert_tokenizer)
-bert_model = AutoModel.from_pretrained(bert_model).to(device)
+# Hugging Face private repository
+HF_MODEL_REPO = os.getenv(
+    "HF_MODEL_REPO",
+    "Vishal081/diabetes-chatbot-models"
+)
 
-# Load selector
-with open(selector, "rb") as f:
+HF_TOKEN = os.getenv("HF_TOKEN")
+
+snapshot_download(
+    repo_id=HF_MODEL_REPO,
+    repo_type="model",
+    local_dir=str(MODEL_DIR),
+    token=HF_TOKEN
+)
+
+print("[INFO] Models downloaded successfully!")
+
+# Model paths
+ddtcn_path = MODEL_DIR / "ddtcn_model.pt"
+selector_path = MODEL_DIR / "selector.pkl"
+bert_model_path = MODEL_DIR / "bert_model"
+bert_tokenizer_path = MODEL_DIR / "bert_tokenizer"
+labelencoder_path = MODEL_DIR / "label_encoder.joblib"
+
+# Load BERT tokenizer and model
+tokenizer = AutoTokenizer.from_pretrained(str(bert_tokenizer_path))
+bert_model = AutoModel.from_pretrained(str(bert_model_path)).to(device)
+
+# Load feature selector
+with open(selector_path, "rb") as f:
     selector = pickle.load(f)
-    
+
+# Load DDTCN model
 model = DDTCN(input_dim=256, num_classes=7).to(device)
-model.load_state_dict(torch.load(ddtcn))
+
+model.load_state_dict(
+    torch.load(ddtcn_path, map_location=device)
+)
+
 model.eval()
 
-# load labelencoder
-labelencoder = joblib.load(labelencoder)
+# Load label encoder
+labelencoder = joblib.load(labelencoder_path)
+
+print("[SUCCESS] Intent classification models loaded!")
 
 # def predict(query):
 #     inputs = tokenizer(
