@@ -2,6 +2,7 @@ import Navbar from "../components/Navbar";
 import Sidebar from "../components/Sidebar";
 import ChatWindow from "../components/ChatWindow";
 import { useState, useEffect } from "react";
+import { API_BASE_URL } from "../../config";
 
 function Dashboard() {
 
@@ -15,7 +16,7 @@ function Dashboard() {
       const userId = localStorage.getItem("userId");
 
       const res = await fetch(
-        `http://localhost:5000/api/chat/sessions/${userId}`
+        `${API_BASE_URL}/api/chat/sessions/${userId}`
       );
 
       const data = await res.json();
@@ -37,7 +38,7 @@ function Dashboard() {
 
     const userId = localStorage.getItem("userId");
 
-    const res = await fetch("http://localhost:5000/api/chat/session", {
+    const res = await fetch(`${API_BASE_URL}/api/chat/session`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
@@ -70,7 +71,7 @@ function Dashboard() {
 
   // };
   const deleteSession = async (sessionId) => {
-    await fetch(`http://localhost:5000/api/chat/session/${sessionId}`, {
+    await fetch(`${API_BASE_URL}/api/chat/session/${sessionId}`, {
       method: "DELETE"
     });
 

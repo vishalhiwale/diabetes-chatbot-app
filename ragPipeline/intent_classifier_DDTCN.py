@@ -35,6 +35,9 @@ HF_MODEL_REPO = os.getenv(
 
 HF_TOKEN = os.getenv("HF_TOKEN")
 
+if not HF_TOKEN:
+    raise ValueError("HF_TOKEN environment variable is missing.")
+
 snapshot_download(
     repo_id=HF_MODEL_REPO,
     repo_type="model",
@@ -51,6 +54,19 @@ bert_model_path = MODEL_DIR / "bert_model"
 bert_tokenizer_path = MODEL_DIR / "bert_tokenizer"
 labelencoder_path = MODEL_DIR / "label_encoder.joblib"
 
+# Verify required files
+required_paths = [
+    ddtcn_path,
+    selector_path,
+    bert_model_path,
+    bert_tokenizer_path,
+    labelencoder_path
+]
+
+for path in required_paths:
+    if not path.exists():
+        raise FileNotFoundError(f"Missing model file: {path}")
+    
 # Load BERT tokenizer and model
 tokenizer = AutoTokenizer.from_pretrained(str(bert_tokenizer_path))
 bert_model = AutoModel.from_pretrained(str(bert_model_path)).to(device)

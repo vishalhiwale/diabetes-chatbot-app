@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { API_BASE_URL } from "../../config";
 import axios from "axios";
 
 const initialState = {
@@ -27,7 +28,7 @@ export const Profile = () => {
     const fetchProfile = async () => {
       try {
         const res = await axios.get(
-          `http://localhost:5000/api/users/${userId}`
+          `${API_BASE_URL}/api/users/${userId}`
         );
 
         // Merge with initial state (IMPORTANT FIX)
@@ -55,7 +56,7 @@ export const Profile = () => {
   const handleUpdate = async () => {
     try {
       const res = await axios.put(
-        `http://localhost:5000/api/users/${userId}`,
+        `${API_BASE_URL}/api/users/${userId}`,
         data
       );
       // store updates user data

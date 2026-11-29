@@ -1,4 +1,5 @@
 import { useRef, useState, useEffect } from "react";
+import { API_BASE_URL } from "../../config";
 
 function Sidebar({ sessions, setSessions, activeSession, setActiveSession, createSession, deleteSession }) {
 
@@ -7,7 +8,7 @@ function Sidebar({ sessions, setSessions, activeSession, setActiveSession, creat
   const [newTitle, setNewTitle] = useState("");
   const inputRef = useRef({});
   
-  useState(() => {
+  useEffect(() => {
     if(editingId && inputRef.current){
       inputRef.current.focus();
       inputRef.current.select();
@@ -16,7 +17,7 @@ function Sidebar({ sessions, setSessions, activeSession, setActiveSession, creat
 
     const handleRename = async (sessionId) => {
       const res = await fetch(
-        `http://localhost:5000/api/chat/session/${sessionId}`,
+        `${API_BASE_URL}/api/chat/session/${sessionId}`,
         {
           method: "PUT",
           headers: {

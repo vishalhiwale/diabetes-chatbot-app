@@ -1,4 +1,5 @@
 import { useEffect, useState, useRef } from "react";
+import { API_BASE_URL, RAG_API_URL } from "../../config";
 
 function ChatWindow( { sessionId, createSession }  ) {
 
@@ -21,7 +22,7 @@ function ChatWindow( { sessionId, createSession }  ) {
       }
       try{
         
-        const res = await fetch(`http://localhost:5000/api/users/${userId}`);
+        const res = await fetch(`${API_BASE_URL}/api/users/${userId}`);
         const data = await res.json();
 
         // console.log("Fetched profile :", data);
@@ -47,7 +48,7 @@ function ChatWindow( { sessionId, createSession }  ) {
       try {
 
         const res = await fetch(
-          `http://localhost:5000/api/chat/messages/${sessionId}`
+          `${API_BASE_URL}/api/chat/messages/${sessionId}`
         );
 
         const data = await res.json();
@@ -110,7 +111,7 @@ function ChatWindow( { sessionId, createSession }  ) {
   setLoading(true);
 
   if (!isFirstMessage){
-      await fetch("http://localhost:5000/api/chat/message", {
+      await fetch(`${API_BASE_URL}/api/chat/message`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
@@ -124,7 +125,7 @@ function ChatWindow( { sessionId, createSession }  ) {
     });
   }
 
-  const res = await fetch("http://127.0.0.1:8000/chat", {
+  const res = await fetch(`${RAG_API_URL}/chat`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json"
@@ -147,7 +148,7 @@ function ChatWindow( { sessionId, createSession }  ) {
   setMessages([...updatedMessages, botReply]);
 
   if (currentSession) {
-    await fetch("http://localhost:5000/api/chat/message", {
+    await fetch(`${API_BASE_URL}/api/chat/message`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
