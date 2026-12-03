@@ -6,7 +6,7 @@
 !.env.sample
 
 # Model files
-savedModels/
+/savedModels/
 
 # Python
 __pycache__/
