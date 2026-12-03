@@ -18,7 +18,8 @@ class GroqLlama:
 
         self.client = Groq(api_key=api_key)
 
-    def generate(self, prompt, model="llama-3.3-70b-versatile"):
+    # def generate(self, prompt, model="llama-3.3-70b-versatile"):
+    def generate(self, prompt, model="openai/gpt-oss-120b"):
         response = self.client.chat.completions.create(
             model=model,
             messages=[

@@ -7,10 +7,6 @@
 
 # Model files
 savedModels/
-*.pt
-*.pth
-*.joblib
-*.pkl
 
 # Python
 __pycache__/
