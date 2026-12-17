@@ -49,7 +49,3 @@ const startServer = async () => {
 };
 
 startServer();
-
-app.listen(PORT, ()=>{
-  console.log(`Server running on port ${PORT}`);
-});
